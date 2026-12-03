@@ -1,10 +1,11 @@
 ## Interface: 16001
 ## Title: SpeakStone Forever - Main
 ## X-Curse-Project-ID: 1706480
+## IconTexture: Interface\AddOns\SpeakStone_Forever_Main\cs_icon.tga
 ## Notes: Quests, books and gossip read aloud with voices similar to the in-game characters, not a generic narrator. Built for WoW Forever (Classic+). Unofficial; not affiliated with Blizzard Entertainment.
 ## Author: Nerf, SpeakStone@beanw.co.uk
 ## X-Wago-ID: jK8WWq6y
-## Version: 6.1.7
+## Version: 6.1.8
 ## SavedVariables: SpeakStone_ForeverMainDB
 
 
@@ -24,6 +25,7 @@ DynamicGossipNPCs.lua
 GossipTexts.lua
 VoicedLines.lua
 SpeakStone_Main.lua
+SpokenBridge.lua
 Theme.lua
 Fonts.lua
 Inflate.lua
@@ -34,6 +36,7 @@ Subtitles.lua
 DialogueSync.lua
 DialogueUIVoice.lua
 KalielsTracker.lua
+ObjectiveTracker.lua
 SpeakerGaps.lua
 WorkerReceipt.lua
 Harvester.lua
