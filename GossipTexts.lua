@@ -1955,6 +1955,10 @@ SpeakStone_GossipTexts = {
   ["Be prepared. Today, we will teach the quilboar much regret, sorrow, and fear, in the name of our Greatmother."]=1,
   ["Greetings, adventurer, and welcome to Camp Narache. News of your arrival spread quickly among the tribe."]=1,
 },
+[2981]={ -- Chief Hawkwind
+  ["Many are the paths of the Earth Mother. May your ancestors watch over you $c."]=1,
+  ["Hail, hero. In my years I have seen many eager traveler who wish to prove their worth to the tribe. It should not be forgotten that eagerness is no substitute for wisdom and experience."]=1,
+},
 [2988]={ -- Morin Cloudstalker
   ["The Outrunners' duty is to ensure the safety of those who travel across the plains of Mulgore. Those that would threaten the safety of the traveler homeland risk punishment at our hands."]=1,
 },
@@ -2977,6 +2981,7 @@ SpeakStone_GossipTexts = {
   ["What is it you seek at my forge? Is it training? Do you perhaps seek the secrets of steel? The mysteries of the forge? Speak up Grunt!"]=1,
   ["Welcome to my forge, Blacksmith. Let me share with you a little secret. No one, no one in the world can you trust. Not men, not women, not beasts ... this you can trust, Steel."]=2,
   ["This isn't a game you toy with youngling! Go, speak with Snarl outside. He may be a serpent in my lair but he does know his way around an anvil."]=4,
+  ["I see you know more of the secret of steel than I do. That is good, for it is meant to be taken. Now you must travel to the jungle south of the human lands, to the goblin city of Booty Bay. There you will find a Goblin named Brikk Keencraft. I do not like Goblins but his knowledge of the secret of steel is unmatched by any I know of."]=5,
 },
 [3362]={ -- Ogunaro Wolfrunner
   ["Zug zug, brave $c! I have the finest bred wolf mounts for you to peruse. You'll not find another animal with the level of endurance and survival instincts that the wolf has anywhere! Please, inspect them for yourself."]=1,
@@ -3041,6 +3046,9 @@ SpeakStone_GossipTexts = {
   ["Da spirits be strong wit you, mon. What kin dis troll do for ya?"]=1,
   ["May da spirits protect you mon."]=2,
   ["Da spirits be strong wit you, mon. What kin dis traveler do for ya?"]=3,
+  ["If you desire, in addition to training, I have it within my power to erase the knowledge of your talents from your mind. Be warned that every time you undergo this procedure the more difficult it is to perform, and therefore the more expensive it becomes."]=4,
+  ["The Dual Talent Specialization allows you to keep two active talent sets. You will be able to easily switch between these two specializations. When you switch between sets, you will also gain access to a second set of action bars. Switching cannot be performed while in combat, and will consume your available resources."]=5,
+  ["Congratulations, your mind has been expanded."]=6,
 },
 [3406]={ -- Xor'juul
   ["What kin I do for ya, mon?"]=1,
@@ -3874,6 +3882,7 @@ SpeakStone_GossipTexts = {
   ["With Algernon to keep me supplied, I can do all my work here without hunting for a single herb. If I never have to see the wonders of nature again, it won't be too soon."]=1,
   ["I have no more knowledge to bestow upon you. Go through the archway and down the ramp to the southeast, and talk to Doctor Herbert Halsey. He is a Forsaken who can teach you more advanced techniques."]=2,
   ["I'm not amused by your audacity in coming to me for training. Go through the archway and down the ramp to the southeast, and talk to Doctor Martin Felben. He is a Forsaken who can teach you the basics."]=3,
+  ["Here to learn? Very well. I suppose you can't cause our allies much harm if I teach you. Just as long as you actually do manage to harm our enemies."]=4,
 },
 [4611]={ -- Doctor Herbert Halsey
   ["Incredible. Your potions display a knowledge that rivals my own. I cannot train you further, but talk to the orc Rogvar of Stonard in the Swamp of Sorrows. He's known for his cutting-edge experiments."]=2,
@@ -4472,6 +4481,7 @@ SpeakStone_GossipTexts = {
   ["Him's at inner ring of Rogues' Quarter."]=21,
   ["Paladins in War Quarter on outer ring. You find them at main building."]=22,
   ["Tiny goblin cut people in Trade Quarter on upper floor. Us no go there. Chair tiny like goblin."]=23,
+  ["Little forsaken know all weapons. Him Archibald. You find on inner ring of War Quarter."]=24,
 },
 [5641]={ -- Takata Steelblade
   ["The main threat Thrall wishes dealt with is the Burning Blade--members of the Horde that have given their loyalty to the demons. They seek to practice their dark magic and care little for Thrall's vision of the Horde's future here in Kalimdor."]=1,
@@ -4745,6 +4755,7 @@ SpeakStone_GossipTexts = {
 [6018]={ -- Ur'kyo
   ["You be watchin' yerself, $c. Respect our ways, or a curse be on you and yours."]=1,
   ["I do what me can to train you in the priestly ways, if that what you be here for."]=2,
+  ["If you desire, in addition to training, I have it within my power to erase the knowledge of your talents from your mind. Be warned that every time you undergo this procedure the more difficult it is to perform, and therefore the more expensive it becomes."]=3,
 },
 [6026]={ -- Breyk
   ["Where would you like to fly?"]=1,
@@ -5969,6 +5980,7 @@ SpeakStone_GossipTexts = {
 [7804]={ -- Trenton Lighthammer
   ["Sul'thraze... the first time I heard the word uttered I was around your age. It meant nothing to me then, as it means nothing to you now. It was not until a warband of trolls coming from Zul'Farrak laid waste to the land that I understood... and feared. Many will tell you that the Splitblade of Suffering does not exist. That it's a myth; a rumor started to scare children 'straight.' But believe me, $r, it exists. <Trenton loses focus as he runs his hand across the jagged scar on his face.>"]=1,
   ["Sul'thraze... the first time I heard the word uttered I was around your age. It meant nothing to me then, as it means nothing to you now. It was not until a warband of trolls coming from Zul'Farrak laid waste to the land that I understood... and feared. Many will tell you that the Splitblade of Suffering does not exist. That it's a myth; a rumor started to scare children 'straight.' But believe me, skyborne, it exists. Trenton loses focus as he runs his hand across the jagged scar on his face."]=2,
+  ["Sul'thraze... the first time I heard the word uttered I was around your age. It meant nothing to me then, as it means nothing to you now. It was not until a warband of trolls coming from Zul'Farrak laid waste to the land that I understood... and feared. Many will tell you that the Splitblade of Suffering does not exist. That it's a myth; a rumor started to scare children 'straight.' But believe me, skyborne, it exists. <Trenton loses focus as he runs his hand across the jagged scar on his face.>"]=2,
 },
 [7823]={ -- Bera Stonehammer
   ["Where would you like to fly?"]=1,
@@ -6083,6 +6095,7 @@ SpeakStone_GossipTexts = {
 },
 [8126]={ -- Nixx Sprocketspring
   ["Greetings! If you are here to access goblin engineering schemata, please have your goblin engineer membership card ready for verification."]=1,
+  ["Let me break down a little math for you: 'goblin' plus 'engineering' equals KNOW HOW, baby. Anyone who tells you otherwise simply doesn't know how to add."]=2,
 },
 [8139]={ -- Jabbey
   ["What can I do for ya?"]=1,
@@ -6960,6 +6973,7 @@ SpeakStone_GossipTexts = {
   ["Very well, cut another lump of flesh from one of these specimens. Let us test what you've learned so far, and we can progress from there."]=3,
   ["Once it is true, I was human. What might otherwise be a shortcoming works to our advantage adventurer? For I know human weaknesses intimately."]=4,
   ["Once, it is true, I was human. What might otherwise be a shortcoming works to our advantage, adventurer, for I know human weaknesses intimately."]=4,
+  ["Your knowledge of potions has exceeded mine, but you still have much to learn. Go up the stairs to the southeast and see Doctor Marsh. He will teach you true sufferi--ahem. He is a Forsaken who will train you further."]=5,
 },
 [11046]={ -- Whuut
   ["All the bottles on this table are potions I brewed today. And they say a watched pot never boils. Ha!"]=1,
@@ -7307,6 +7321,7 @@ SpeakStone_GossipTexts = {
 },
 [11178]={ -- Borgosh Corebender
   ["Hail, $c!"]=1,
+  ["Hail, hero!"]=2,
 },
 [11185]={ -- Xizzer Fizzbolt
   ["If you need any engineering supplies, I've got you covered."]=1,
@@ -7446,6 +7461,11 @@ SpeakStone_GossipTexts = {
   ["Once a great city of the night elves, the Highborne once ruled there, practicing great and powerful arcane magics. They are cursed now, haunting the lands, and their ruined city has been victimized by the Spitelash naga. I understand that the naga search the ruins for powerful Highborne artifacts."]=4,
   ["A powerful human mage is rumored to live to the north; he keeps watch over the land for some unknown reason. I have not traveled there myself, but it is said that visitors are welcome and can even earn favor with him if they are willing to do errands for him."]=5,
   ["I've seen terrible things happen to the furbolg over the last few years--they were victims on many fronts. But it's unclear to me what's become of this tribe. Are they corrupted by the same plague that's touched Felwood? Or perhaps they are simply angry at what's happened to their once peaceful people and now seek to defend themselves. Either way, most of them appear hostile to those who come into the area."]=6,
+},
+[11554]={ -- Grazle
+  ["We are the last of the furbolg race... The Timbermaw tribe remains uncorrupted, yet we face the same hostility from outsiders; most believe that it is not possible... that there could actually be furbolg that escaped the corruption...$B$BAngry at those that strive to make enemies too quickly, my brethren now attack any that draw near; they trust no one.$B$BBut perhaps, if you strive to make your presence peaceful with them, they might look upon you as an ally."]=1,
+  ["We are the last of the furbolg race... The Timbermaw tribe remains uncorrupted, yet we face the same hostility from outsiders; most believe that it is not possible... that there could actually be furbolg that escaped the corruption... Angry at those that strive to make enemies too quickly, my brethren now attack any that draw near; they trust no one. But perhaps, if you strive to make your presence peaceful with them, they might look upon you as an ally."]=1,
+  ["You must find a way to show that you both are fighting for the same side. Although the Timbermaw may attack you now, if you are diligent, you will find a way. You must remember that any attacks on the Timbermaw furbolg directly will greatly hinder your chances of gaining them as an ally. A good place to start would be the Deadwood furbolg found in many parts of Felwood. These furbolg are the enemy of the Timbermaw tribe, and slaying them would greatly improve your standing with the Timbermaw."]=3,
 },
 [11556]={ -- Salfa
   ["We Timbermaw can grant you safe passage through the hold, however, you must prove yourself worthy of our aid."]=1,
@@ -8172,8 +8192,16 @@ SpeakStone_GossipTexts = {
   ["Burninate's the name, smithin's my game... and, erm... I sell a little food and water on the side. Care for some meat?"]=1,
   ["Burninate's the name, smithin's my game."]=2,
 },
+[14626]={ -- Taskmaster Scrange
+  ["As acting Taskmaster of this here compound, it is my duty to make sure that there is a certain level of tedium involved with all forms of business, work, rest, and relaxation that may take place here.$B$BIf you find anything that you are asked to do to be too easy and hassle free, report to me immediately."]=1,
+  ["As acting Taskmaster of this here compound, it is my duty to make sure that there is a certain level of tedium involved with all forms of business, work, rest, and relaxation that may take place here. If you find anything that you are asked to do to be too easy and hassle free, report to me immediately."]=1,
+},
 [14627]={ -- Hansel Heavyhands
   ["When Lolo doesn't wanna spill any o' his precious ale or get his lil' dress dirty, I'm called in. Yep. Ol' Hansel is the dwarf they use to mete out a lil' bit o' justice an' a whole lotta pain."]=1,
+},
+[14634]={ -- Lookout Captain Lolo Longstriker
+  ["Yesh, it'sh true, I'm blind as a bat! An' drunk as a ... err, drunk as shomething that getsh drunk.$B$BI'll tell you what, $r. It'sh the drink that keeps me shenses sharp. It'sh common knowledge that when you lose a shense, yer other shenses become more alert. My drunk shense is incredible these days."]=1,
+  ["Yesh, it'sh true, I'm blind as a bat! An' drunk as a ... err, drunk as shomething that getsh drunk. I'll tell you what, $r. It'sh the drink that keeps me shenses sharp. It'sh common knowledge that when you lose a shense, yer other shenses become more alert. My drunk shense is incredible these days."]=1,
 },
 [14637]={ -- Zorbin Fandazzle
   ["Maybe this wasn't the best place for a shop after all..."]=1,
@@ -8954,6 +8982,9 @@ SpeakStone_GossipTexts = {
   ["It is the last night of the Lunar Festival. May fortune be with you!"]=2,
   ["They put these lanterns out to commemorate the closing of the Lunar Festival."]=3,
 },
+[16014]={ -- Mux Manascrambler
+  ["Greetings, friend! Can I interest you in some ectoplasmic capacitors? Or perhaps a nice omni-directional spectral assimilator?"]=1,
+},
 [16032]={ -- Falrin Treeshaper
   ["What now? Can't you see I'm rather busy?"]=1,
 },
@@ -9020,6 +9051,7 @@ SpeakStone_GossipTexts = {
 [205729]={ -- Boarton Shadetotem
   ["Most impressive that you have noticed me, $r. You may have a talent for the shadows. I am Boarton Shadetotem, a master of the arts of stealth and subtlety. You may find the idea of a tauren rogue implausible, even impossible. For many years I took pride that my skills were mine alone. But I have seen my people face unimaginable challenges, and I now feel a duty to share my knowledge with the tribe."]=1,
   ["adventurer, my would-be protege. I'm afraid there is nothing more I can teach you. Perhaps our paths will cross again someday."]=2,
+  ["Most impressive that you have noticed me, traveler. You may have a talent for the shadows. I am Boarton Shadetotem, a master of the arts of stealth and subtlety. You may find the idea of a traveler rogue implausible, even impossible. For many years I took pride that my skills were mine alone. But I have seen my people face unimaginable challenges, and I now feel a duty to share my knowledge with the tribe."]=3,
 },
 [210845]={ -- Jixo Madrocket
   ["Yo, $c, what's good?"]=1,
@@ -9958,6 +9990,7 @@ SpeakStone_GossipTexts = {
 },
 [259585]={ -- Master Mycologist Shurome
   ["Interesting. I was just musing about how few distractions there are around here. adventurer, your timing is impeccable!"]=1,
+  ["You want me to teach you alchemy techniques? Do I look like a man with time to spare?"]=2,
 },
 [259620]={ -- Lumina Windsinger
   ["Winds blessings, $c."]=1,
@@ -9968,6 +10001,9 @@ SpeakStone_GossipTexts = {
 },
 [259695]={ -- Renalard
   ["In order to change one's station one must be willing to outwit their opponents! Thankfully in this case, demons aren't nearly as clever as we are so that shouldn't be a problem. They are, however, extremely fun to torment."]=1,
+},
+[259901]={ -- Igthar Forgefury
+  ["We ought not to speak, skyborne. But, eh. I think we're fine for a chat out here."]=1,
 },
 [259961]={ -- Wharfmaster Whizzbuzz
   ["Lemme tell ya, kid. It ain't easy bein' a wharfmaster. If you heard all the logistics involved in gettin' something as simple as a crate of apples shipped across the sea, it'd make your head spin."]=1,
@@ -10063,8 +10099,12 @@ SpeakStone_GossipTexts = {
 [262399]={ -- Gelinda Coppergleam
   ["There's money to be made in these hills. Just you wait and see!"]=1,
 },
+[262492]={ -- Rimblat Earthshatter
+  ["I've been expec... Rimblat coughs. Excuse me, old habit. I am Rimblat of the Earthen Ring."]=1,
+},
 [262502]={ -- Brix Xizzix
   ["Another fresh face! Welcome to Azeroth, pal. Come back and see me if you need help setting yourself up for success. Bring money."]=1,
+  ["When I heard that there was a whole new gaggle of elves literally fallin' from the sky, I said to myself 'THAT'S where I need to be'. A whole new society of impressionable, bright-eyed suckers... er--customers!"]=3,
 },
 [262558]={ -- Palah Thunderhoof
   ["What has brought you to the Earthen Ring?"]=1,
@@ -10237,6 +10277,18 @@ SpeakStone_GossipTexts = {
 [267298]={ -- Violet Riding Raptor
   ["As you approach, this raptor snaps its jaws at you, revealing its long and incredibly sharp teeth. It then growls at you with a challenging gleam in its intelligent eyes. When you do not immediately turn and flee, it looks pleased. It fixes you with its great golden eyes, and it feels as if it is evaluating you. The raptor taps its long scythe-like talons on the ground in a strange rhythm. With a snort, the raptor lowers its head towards you and clicks its teeth together. It seems this raptor is impressed by your ferocity and will accept you as both a friend and rider."]=1,
   ["<As you approach, this raptor snaps its jaws at you, revealing its long and incredibly sharp teeth. It then growls at you with a challenging gleam in its intelligent eyes. When you do not immediately turn and flee, it looks pleased. It fixes you with its great golden eyes, and it feels as if it is evaluating you. The raptor taps its long scythe-like talons on the ground in a strange rhythm. With a snort, the raptor lowers its head towards you and clicks its teeth together. It seems this raptor is impressed by your ferocity and will accept you as both a friend and rider.>"]=1,
+},
+[267299]={ -- Brown Riding Wolf
+  ["The wolf turns its head to regard you as you draw near. It studies you closely with its intelligent sky-blue eyes, its head held high. Its large ears swivel forward, as if it is listening for something you cannot hear. After a long moment the wolf lets out a low, but not unfriendly, growl. It inclines its head slightly, giving you a view of the newly tooled red leather saddle that sits proudly on its back. Something within you stirs, and you sense that this wolf approves of your bravery and would be proud to bear you as its friend and rider."]=1,
+},
+[267300]={ -- Dire Riding Wolf
+  ["This wolf's ears lie flat against its head and it lets out a low, challenging growl as you near. It is clear that it will not accept just any rider. It levels an aggressive stare at you with its piercing green eyes, and lets out an intimidating snarl that shows its great fangs. As you stand before it, the growl turns into a pleased rumble when you do not flee. Small scars trace the lines of its legs and snout. It is clear this wolf has seen battle and has come out victorious. The wolf lets out a small huff and inclines its great head in a small bow. It would seem this wolf is impressed by your tenacity, and approves of you both as a rider and as a companion."]=1,
+},
+[267301]={ -- Timber Riding Wolf
+  ["As you near this wolf, it immediately begins to wag its tail; its golden eyes shine with excitement. It lets out a series of odd whines and grumbles, almost as if it is talking to you. It sniffs the air around you, its eyes gleaming with interest. It seems this excitable wolf is curious about all of the places and things you have seen, and would welcome a new adventure. After a moment it lets out a small but excited growl. You get the sense that this wolf admires your adventurous spirit, and would gladly accept you as a rider and companion."]=1,
+},
+[267302]={ -- Black Riding Wolf
+  ["As you approach, this wolf watches you with striking grey eyes. Its obsidian fur rustles gently in the hot, dry Durotar winds as it calmly stands in front of you. It perks its ears forward and tilts its head to the side as if it is trying to get a better look at you, its grey eyes seemingly evaluating your character. It makes a low noise, something between a whine and a growl, and inclines its great head while still keeping eye contact. You get the overwhelming sense that this wolf approves of your confidence and would be pleased to bear you as its friend and rider."]=1,
 },
 [267304]={ -- Empyrean Galestrider
   ["As you near this strider, it fixes you with golden eyes. The long wispy feathers that stretch over its body have an almost misty quality to them, and it seems like little currents of air are trapped within. This strider has a few scars on its legs and was likely originally part of the Peacekeepers. It clacks its beak gently at you, curious about you and what lies beyond the bounds of Zephras. It would seem this adventurous strider approves of you and would delight in traveling to new worlds with you as its companion and rider."]=1,
@@ -10754,8 +10806,8 @@ SpeakStone_GossipTranscribed = {
   ["Shut inside this little house, I dream of joining the battles that rage outside the city walls. Still, duty compels me to share my knowledge with others who fight in my stead... for now."]=1,
   ["You are beyond my limited abilities. Seek out the night elf Ainethil in the Craftsmen's Terrace of Darnassus. She can teach you more. I only wish that I could go with you."]=2,
   ["My teachings would be too advanced for you at this stage. If you wish to learn more of potions, speak with Tel'Athir here instead."]=3,
-  ["Listen carefully adventurer, for I have much knowledge to impart."]=4,
   ["Listen carefully, adventurer, for I have much knowledge to impart."]=4,
+  ["Listen carefully adventurer, for I have much knowledge to impart."]=4,
 },
 [5500]={
   ["You must choose a more experienced teacher. For you have surpassed my abilities. I advise you to speak with Lalicia Knightbreeze here. She has much knowledge to offer."]=3,
