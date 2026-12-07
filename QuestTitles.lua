@@ -27348,6 +27348,7 @@ SpeakStone_QuestTitles = {
 [59597]="Come On, We're Simpatico!",
 [59598]="Good for the Soul",
 [59603]="In Shadowlands Service",
+[59607]="Takin' Down the Beast",
 [59609]="No Rest For the Dead",
 [59615]="Every Dog Has Its Day",
 [59616]="Army of One",
