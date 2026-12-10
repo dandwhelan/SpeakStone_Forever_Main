@@ -5,7 +5,7 @@
 ## Notes: Quests, books and gossip read aloud with voices similar to the in-game characters, not a generic narrator. Built for WoW Forever (Classic+). Unofficial; not affiliated with Blizzard Entertainment.
 ## Author: Nerf, SpeakStone@beanw.co.uk
 ## X-Wago-ID: jK8WWq6y
-## Version: 6.2.1
+## Version: 6.3.0
 ## SavedVariables: SpeakStone_ForeverMainDB
 
 
@@ -19,6 +19,7 @@ Libs\LibDBIcon-1.0\LibDBIcon-1.0.lua
 SoundLengths.lua
 QuestTitles.lua
 QuestInfo.lua
+GiverDisplays.lua
 QuestTexts.lua
 NPCNames.lua
 DynamicGossipNPCs.lua
@@ -43,6 +44,7 @@ WorkerReceipt.lua
 Harvester.lua
 ZoneLoreData.lua
 ZoneLore.lua
+LoreArt.lua
 Lore.lua
 LoreBook.lua
 SpeakStone_Main_Settings.lua

@@ -2,7 +2,12 @@
 -- scrape data. Quest ID -> title, for quests the client itself does not
 -- know yet (wrong faction, different expansion, or a quest never picked
 -- up). Regenerate with that script rather than hand-editing this file.
+-- Kept as one string per block of quest ids (tools/lua_chunked.py): a table entry per title took 4.1 MB
+-- in game, the blocks take about the file's size. SpeakStone_Main.lua looks titles up in them.
+SpeakStone_QuestTitleChunk = 128
 SpeakStone_QuestTitles = {
+[==[
+
 [1]="Kanrethad's Quest",
 [2]="Sharptalon's Claw",
 [5]="Jitters' Growling Gut",
@@ -124,6 +129,9 @@ SpeakStone_QuestTitles = {
 [125]="The Lost Tools",
 [126]="Howling in the Hills",
 [127]="Selling Fish",
+]==],
+[==[
+
 [128]="Blackrock Bounty",
 [129]="A Free Lunch",
 [130]="Visit the Herbalist",
@@ -251,6 +259,9 @@ SpeakStone_QuestTitles = {
 [253]="Bride of the Embalmer",
 [254]="Digging Through the Dirt",
 [255]="Mercenaries",
+]==],
+[==[
+
 [256]="WANTED: Chok'sul",
 [257]="A Hunter's Boast",
 [258]="A Hunter's Challenge",
@@ -372,6 +383,9 @@ SpeakStone_QuestTitles = {
 [381]="The Scarlet Crusade",
 [382]="The Red Messenger",
 [383]="Vital Intelligence",
+]==],
+[==[
+
 [384]="Beer Basted Boar Ribs",
 [385]="Crocolisk Hunting",
 [386]="What Comes Around...",
@@ -495,6 +509,9 @@ SpeakStone_QuestTitles = {
 [509]="Elixir of Agony",
 [510]="Foreboding Plans",
 [511]="Encrypted Letter",
+]==],
+[==[
+
 [512]="Noble Deaths",
 [513]="Elixir of Agony",
 [514]="Letter to Stormpike",
@@ -621,6 +638,9 @@ SpeakStone_QuestTitles = {
 [637]="Sully Balloo's Letter",
 [638]="Trollbane",
 [639]="Sigil of Strom",
+]==],
+[==[
+
 [640]="The Broken Sigil",
 [641]="Sigil of Thoradin",
 [642]="The Princess Trapped",
@@ -748,6 +768,9 @@ SpeakStone_QuestTitles = {
 [765]="Supervisor Fizsprocket",
 [766]="Mazzranache",
 [767]="Rite of Vision",
+]==],
+[==[
+
 [768]="Gathering Leather",
 [769]="Kodo Hide Bag",
 [770]="The Demon Scarred Cloak",
@@ -859,6 +882,9 @@ SpeakStone_QuestTitles = {
 [893]="Weapons of Choice",
 [894]="Samophlange",
 [895]="WANTED: Baron Longshore",
+]==],
+[==[
+
 [896]="Miner's Fortune",
 [897]="The Harvester",
 [898]="Free From the Hold",
@@ -982,6 +1008,9 @@ SpeakStone_QuestTitles = {
 [1021]="Vile Satyr! Dryads in Danger!",
 [1022]="The Howling Vale",
 [1023]="Raene's Cleansing",
+]==],
+[==[
+
 [1024]="Raene's Cleansing",
 [1025]="An Aggressive Defense",
 [1026]="Raene's Cleansing",
@@ -1108,6 +1137,9 @@ SpeakStone_QuestTitles = {
 [1149]="Test of Faith",
 [1150]="Test of Endurance",
 [1151]="Test of Strength",
+]==],
+[==[
+
 [1152]="Test of Lore",
 [1153]="A New Ore Sample",
 [1154]="Test of Lore",
@@ -1205,6 +1237,9 @@ SpeakStone_QuestTitles = {
 [1277]="<nyi> <TXT> The Centaur Hoofprints",
 [1278]="<nyi> <TXT> The Grim Totem Clan",
 [1279]="<nyi> <TXT>The Centaur Hoofprints",
+]==],
+[==[
+
 [1280]="<nyi> <TXT>The Centaur Hoofprints",
 [1281]="Jim's Song <CHANGE TO GOSSIP>",
 [1282]="They Call Him Smiling Jim",
@@ -1273,6 +1308,9 @@ SpeakStone_QuestTitles = {
 [1395]="Supplies for Nethergarde",
 [1396]="Encroaching Wildlife",
 [1398]="Driftwood",
+]==],
+[==[
+
 [1418]="Neeka Bloodscar",
 [1419]="Coyote Thieves",
 [1420]="Report to Helgrum",
@@ -1381,6 +1419,9 @@ SpeakStone_QuestTitles = {
 [1532]="Call of Air",
 [1534]="Call of Water",
 [1535]="Call of Water",
+]==],
+[==[
+
 [1536]="Call of Water",
 [1537]="<NYI> Call of Air",
 [1558]="The Stonewrought Dam",
@@ -1416,6 +1457,9 @@ SpeakStone_QuestTitles = {
 [1657]="Stinking Up Southshore",
 [1658]="Crashing the Wickerman Festival",
 [1661]="The Tome of Nobility",
+]==],
+[==[
+
 [1665]="Bartleby's Mug",
 [1666]="Marshal Haggard",
 [1667]="Dead-tooth Jack",
@@ -1475,6 +1519,9 @@ SpeakStone_QuestTitles = {
 [1789]="The Symbol of Life",
 [1790]="The Symbol of Life",
 [1791]="The Windwatcher",
+]==],
+[==[
+
 [1792]="Whirlwind Weapon",
 [1793]="The Tome of Valor",
 [1794]="The Tome of Valor",
@@ -1525,6 +1572,9 @@ SpeakStone_QuestTitles = {
 [1899]="The Deathstalkers",
 [1918]="The Befouled Element",
 [1919]="Report to Jennea",
+]==],
+[==[
+
 [1920]="Investigate the Blue Recluse",
 [1921]="Gathering Materials",
 [1938]="Ur's Treatise on Shadow Magic",
@@ -1563,6 +1613,9 @@ SpeakStone_QuestTitles = {
 [2039]="Find Bingles",
 [2040]="Underground Assault",
 [2041]="Speak with Shoni",
+]==],
+[==[
+
 [2078]="Gyromast's Revenge",
 [2098]="Gyromast's Retrieval",
 [2118]="Plagued Lands",
@@ -1572,6 +1625,9 @@ SpeakStone_QuestTitles = {
 [2159]="Dolanaar Delivery",
 [2160]="Supplies to Tannok",
 [2161]="A Peon's Burden",
+]==],
+[==[
+
 [2178]="Easy Strider Living",
 [2198]="The Shattered Necklace",
 [2199]="Lore for a Price",
@@ -1601,6 +1657,9 @@ SpeakStone_QuestTitles = {
 [2298]="Kingly Shakedown",
 [2299]="To Hulfdan!",
 [2300]="SI:7",
+]==],
+[==[
+
 [2318]="Translating the Journal",
 [2338]="Translating the Journal",
 [2339]="Find the Gems and Power Source",
@@ -1620,6 +1679,9 @@ SpeakStone_QuestTitles = {
 [2398]="The Lost Dwarves",
 [2399]="The Sprouted Fronds",
 [2418]="Power Stones",
+]==],
+[==[
+
 [2438]="The Emerald Dreamcatcher",
 [2439]="The Platinum Discs",
 [2440]="The Platinum Discs",
@@ -1640,6 +1702,9 @@ SpeakStone_QuestTitles = {
 [2522]="Kum'isha's Endeavors",
 [2523]="Corrupted Songflower",
 [2541]="The Sleeping Druid",
+]==],
+[==[
+
 [2561]="Druid of the Claw",
 [2581]="Snickerfang Jowls",
 [2582]="Rage of Ages",
@@ -1663,6 +1728,9 @@ SpeakStone_QuestTitles = {
 [2661]="Delivery for Marin",
 [2662]="Noggenfogger Elixir",
 [2681]="The Stones That Bind Us",
+]==],
+[==[
+
 [2701]="Heroes of Old",
 [2702]="Heroes of Old",
 [2721]="Kirith",
@@ -1704,6 +1772,9 @@ SpeakStone_QuestTitles = {
 [2783]="Petty Squabbles",
 [2784]="Fall From Grace",
 [2801]="A Tale of Sorrow",
+]==],
+[==[
+
 [2821]="The Mark of Quality",
 [2822]="The Mark of Quality",
 [2841]="Rig Wars",
@@ -1773,6 +1844,9 @@ SpeakStone_QuestTitles = {
 [2941]="The Borrower",
 [2942]="The Morrow Stone",
 [2943]="Return to Troyas",
+]==],
+[==[
+
 [2944]="The Super Snapper FX",
 [2945]="Grime-Encrusted Ring",
 [2946]="Seeing What Happens",
@@ -1830,6 +1904,9 @@ SpeakStone_QuestTitles = {
 [3063]="Vengeance on the Northspring",
 [3064]="<NYI> <TXT> Pirate Hats",
 [3065]="Simple Tablet",
+]==],
+[==[
+
 [3082]="Etched Tablet",
 [3083]="Encrypted Tablet",
 [3084]="Rune-Inscribed Tablet",
@@ -1882,6 +1959,9 @@ SpeakStone_QuestTitles = {
 [3161]="Gahz'ridian",
 [3181]="The Horn of the Beast",
 [3182]="Proof of Deed",
+]==],
+[==[
+
 [3201]="At Last!",
 [3221]="Speak with Renferrel",
 [3241]="<NYI> <TXT><redux> Dreadmist Peak",
@@ -1889,6 +1969,9 @@ SpeakStone_QuestTitles = {
 [3281]="Stolen Silver",
 [3301]="Mura Runetotem",
 [3321]="Did You Lose This?",
+]==],
+[==[
+
 [3341]="Bring the End",
 [3361]="A Refugee's Quandary",
 [3362]="Thistleshrub Valley",
@@ -1929,6 +2012,9 @@ SpeakStone_QuestTitles = {
 [3452]="The Flame's Casing",
 [3453]="The Torch of Retribution",
 [3454]="The Torch of Retribution",
+]==],
+[==[
+
 [3461]="Return to Tymor",
 [3462]="Squire Maltrake",
 [3463]="Set Them Ablaze!",
@@ -1973,6 +2059,9 @@ SpeakStone_QuestTitles = {
 [3568]="Seeping Corruption",
 [3569]="Seeping Corruption",
 [3570]="Seeping Corruption",
+]==],
+[==[
+
 [3601]="Kim'jael Indeed!",
 [3602]="Azsharite",
 [3621]="The Formation of Felbane",
@@ -2003,6 +2092,9 @@ SpeakStone_QuestTitles = {
 [3681]="Tome of Divinity",
 [3701]="The Smoldering Ruins of Thaurissan",
 [3702]="The Smoldering Ruins of Thaurissan",
+]==],
+[==[
+
 [3721]="An OOX of Your Own",
 [3741]="Hilary's Necklace",
 [3761]="Un'Goro Soil",
@@ -2031,6 +2123,9 @@ SpeakStone_QuestTitles = {
 [3823]="Extinguish the Firegut",
 [3824]="Gor'tesh the Brute Lord",
 [3825]="Ogre Head On A Stick = Party",
+]==],
+[==[
+
 [3841]="An Orphan Looking For a Home",
 [3842]="A Short Incubation",
 [3843]="The Newest Member of the Family",
@@ -2064,6 +2159,9 @@ SpeakStone_QuestTitles = {
 [3942]="Linken's Memory",
 [3961]="Linken's Adventure",
 [3962]="It's Dangerous to Go Alone",
+]==],
+[==[
+
 [3981]="Commander Gor'shak",
 [3982]="What Is Going On?",
 [4001]="What Is Going On?",
@@ -2083,6 +2181,9 @@ SpeakStone_QuestTitles = {
 [4082]="KILL ON SIGHT: High Ranking Dark Iron Officials",
 [4083]="The Spectral Chalice",
 [4084]="Silver Heart",
+]==],
+[==[
+
 [4101]="Cleansing Felwood",
 [4102]="Cleansing Felwood",
 [4103]="Salve via Hunting",
@@ -2138,6 +2239,9 @@ SpeakStone_QuestTitles = {
 [4221]="Corrupted Windblossom",
 [4222]="Corrupted Windblossom",
 [4223]="The True Masters",
+]==],
+[==[
+
 [4224]="The True Masters",
 [4241]="Marshal Windsor",
 [4242]="Abandoned Hope",
@@ -2179,6 +2283,9 @@ SpeakStone_QuestTitles = {
 [4341]="Kharan Mighthammer",
 [4342]="Kharan's Tale",
 [4343]="Corrupted Windblossom",
+]==],
+[==[
+
 [4361]="The Bearer of Bad News",
 [4362]="The Fate of the Kingdom",
 [4363]="The Princess's Surprise",
@@ -2210,6 +2317,9 @@ SpeakStone_QuestTitles = {
 [4465]="Corrupted Songflower",
 [4466]="Corrupted Windblossom",
 [4467]="Corrupted Windblossom",
+]==],
+[==[
+
 [4481]="Libram of Constitution",
 [4482]="Libram of Tenacity",
 [4483]="Libram of Resilience",
@@ -2250,6 +2360,9 @@ SpeakStone_QuestTitles = {
 [4604]="More Sparklematic Action",
 [4605]="The Sparklematic 5200!",
 [4606]="The Sparklematic 5200!",
+]==],
+[==[
+
 [4621]="Avast Ye, Admiral!",
 [4641]="Your Place in the World",
 [4642]="Melding of Influences",
@@ -2271,6 +2384,9 @@ SpeakStone_QuestTitles = {
 [4733]="Beached Sea Creature",
 [4734]="Egg Freezing",
 [4735]="Egg Collection",
+]==],
+[==[
+
 [4736]="In Search of Menara Voidrender",
 [4737]="In Search of Menara Voidrender",
 [4738]="In Search of Menara Voidrender",
@@ -2318,6 +2434,9 @@ SpeakStone_QuestTitles = {
 [4861]="Enraged Wildkin",
 [4862]="En-Ay-Es-Tee-Why",
 [4863]="Enraged Wildkin",
+]==],
+[==[
+
 [4864]="Enraged Wildkin",
 [4865]="Serpent Wild",
 [4866]="Mother's Milk",
@@ -2356,6 +2475,9 @@ SpeakStone_QuestTitles = {
 [4985]="The Wildlife Suffers Too",
 [4986]="Glyphed Oaken Branch",
 [4987]="Glyphed Oaken Branch",
+]==],
+[==[
+
 [5001]="Bijou's Belongings",
 [5002]="Message to Maxwell",
 [5021]="Better Late Than Never",
@@ -2409,6 +2531,9 @@ SpeakStone_QuestTitles = {
 [5101]="Lee's Ultimate Test Quest... of Doom!",
 [5102]="General Drakkisath's Demise",
 [5103]="Hot Fiery Death",
+]==],
+[==[
+
 [5121]="High Chief Winterfall",
 [5122]="The Medallion of Faith",
 [5123]="The Final Piece",
@@ -2489,6 +2614,9 @@ SpeakStone_QuestTitles = {
 [5245]="Troubled Spirits of Kel'Theril",
 [5246]="Fragments of the Past",
 [5247]="Fragments of the Past",
+]==],
+[==[
+
 [5248]="Tormented By the Past",
 [5249]="To Winterspring!",
 [5250]="Starfall",
@@ -2515,6 +2643,9 @@ SpeakStone_QuestTitles = {
 [5343]="Barov Family Fortune",
 [5344]="The Last Barov",
 [5361]="Family Tree",
+]==],
+[==[
+
 [5381]="Hand of Iruxos",
 [5382]="Doctor Theolen Krastinov, the Butcher",
 [5383]="Krastinov's Bag of Horrors",
@@ -2542,6 +2673,9 @@ SpeakStone_QuestTitles = {
 [5501]="Bone Collector",
 [5502]="A Warden of the Horde",
 [5503]="Argent Dawn Commission",
+]==],
+[==[
+
 [5504]="Mantles of the Dawn",
 [5505]="The Key to Scholomance",
 [5507]="Mantles of the Dawn",
@@ -2591,6 +2725,9 @@ SpeakStone_QuestTitles = {
 [5629]="Returning Home",
 [5630]="Returning Home",
 [5631]="Returning Home",
+]==],
+[==[
+
 [5632]="Returning Home",
 [5633]="Returning Home",
 [5634]="Desperate Prayer",
@@ -2665,6 +2802,9 @@ SpeakStone_QuestTitles = {
 [5730]="Hidden Enemies",
 [5741]="Sceptre of Light",
 [5742]="Redemption",
+]==],
+[==[
+
 [5761]="Slaying the Beast",
 [5762]="Hemet Nesingwary",
 [5763]="Hunting in Stranglethorn",
@@ -2693,6 +2833,9 @@ SpeakStone_QuestTitles = {
 [5885]="Salve via Skinning",
 [5886]="Salve via Disenchanting",
 [5887]="Salve via Hunting",
+]==],
+[==[
+
 [5888]="Salve via Mining",
 [5889]="Salve via Gathering",
 [5890]="Salve via Skinning",
@@ -2724,6 +2867,9 @@ SpeakStone_QuestTitles = {
 [6001]="Body and Heart",
 [6002]="Body and Heart",
 [6004]="Unfinished Business",
+]==],
+[==[
+
 [6021]="Zaeldarr the Outcast",
 [6022]="To Kill With Purpose",
 [6023]="Unfinished Business",
@@ -2785,6 +2931,9 @@ SpeakStone_QuestTitles = {
 [6141]="Brother Anton",
 [6142]="Clam Bait",
 [6143]="Other Fish to Fry",
+]==],
+[==[
+
 [6144]="The Call to Command",
 [6145]="The Crimson Courier",
 [6146]="Nathanos' Ruse",
@@ -2803,6 +2952,9 @@ SpeakStone_QuestTitles = {
 [6186]="The Blightcaller Cometh",
 [6187]="Order Must Be Restored",
 [6261]="Dungar Longdrink",
+]==],
+[==[
+
 [6281]="Continue to Stormwind",
 [6282]="Harpies Threaten",
 [6283]="Bloodfury Bloodline",
@@ -2837,6 +2989,9 @@ SpeakStone_QuestTitles = {
 [6393]="Elemental War",
 [6394]="Thazz'ril's Pick",
 [6395]="Marla's Last Wish",
+]==],
+[==[
+
 [6401]="Kaya's Alive",
 [6402]="Stormwind Rendezvous",
 [6403]="The Great Masquerade",
@@ -2854,6 +3009,9 @@ SpeakStone_QuestTitles = {
 [6521]="An Unholy Alliance",
 [6522]="An Unholy Alliance",
 [6523]="Protect Kaya",
+]==],
+[==[
+
 [6541]="Report to Kadrak",
 [6542]="Report to Kadrak",
 [6543]="The Warsong Reports",
@@ -2905,6 +3063,9 @@ SpeakStone_QuestTitles = {
 [6644]="Favor Amongst the Brotherhood, Lava Core",
 [6645]="Favor Amongst the Brotherhood, Core Leather",
 [6646]="Favor Amongst the Brotherhood, Blood of the Mountain",
+]==],
+[==[
+
 [6661]="Deeprun Rat Roundup",
 [6662]="Me Brother, Nipsy",
 [6681]="The Manor, Ravenholdt",
@@ -2920,6 +3081,9 @@ SpeakStone_QuestTitles = {
 [6761]="The New Frontier",
 [6762]="Rabine Saturna",
 [6781]="More Armor Scraps",
+]==],
+[==[
+
 [6801]="Lokholar the Ice Lord",
 [6804]="Poisoned Water",
 [6805]="Stormers and Rumblers",
@@ -2940,6 +3104,9 @@ SpeakStone_QuestTitles = {
 [6862]="Zinfizzlex's Portable Shredder Unit",
 [6881]="Ivus the Forest Lord",
 [6901]="Launch the Attack!",
+]==],
+[==[
+
 [6921]="Amongst the Ruins",
 [6922]="Baron Aquanis",
 [6941]="Call of Air - Vipore's Fleet",
@@ -2966,6 +3133,9 @@ SpeakStone_QuestTitles = {
 [7027]="Empty Stables",
 [7028]="Twisted Evils",
 [7029]="Vyletongue Corruption",
+]==],
+[==[
+
 [7041]="Vyletongue Corruption",
 [7042]="Stolen Winter Veil Treats",
 [7043]="You're a Mean One...",
@@ -2998,6 +3168,9 @@ SpeakStone_QuestTitles = {
 [7165]="Earned Reverence",
 [7166]="Legendary Heroes",
 [7167]="The Eye of Command",
+]==],
+[==[
+
 [7168]="Rise and Be Recognized",
 [7169]="Honored Amongst the Guard",
 [7170]="Earned Reverence",
@@ -3014,6 +3187,9 @@ SpeakStone_QuestTitles = {
 [7261]="The Sovereign Imperative",
 [7281]="Brotherly Love",
 [7282]="Brotherly Love",
+]==],
+[==[
+
 [7301]="Fallen Sky Lords",
 [7302]="Fallen Sky Lords",
 [7321]="Soothing Turtle Bisque",
@@ -3033,6 +3209,9 @@ SpeakStone_QuestTitles = {
 [7386]="Crystal Cluster",
 [7401]="WANTED: Dwarves!",
 [7402]="WANTED: Orcs!",
+]==],
+[==[
+
 [7429]="Free Knot!",
 [7441]="Pusillin and the Elder Azj'Tordin",
 [7461]="The Madness Within",
@@ -3070,6 +3249,9 @@ SpeakStone_QuestTitles = {
 [7521]="Thunderaan the Windseeker",
 [7522]="Examine the Vessel",
 [7541]="Service to the Horde",
+]==],
+[==[
+
 [7561]="Rise, Thunderfury!",
 [7562]="Mor'zul Bloodbringer",
 [7563]="Rage of Blood",
@@ -3139,6 +3321,9 @@ SpeakStone_QuestTitles = {
 [7676]="White Mechanostrider Replacement",
 [7677]="White Stallion Exchange",
 [7678]="Palomino Exchange",
+]==],
+[==[
+
 [7681]="Hunter test quest",
 [7682]="Hunter test quest2",
 [7701]="WANTED: Overseer Maltorius",
@@ -3191,6 +3376,9 @@ SpeakStone_QuestTitles = {
 [7805]="A Donation of Runecloth",
 [7806]="Additional Runecloth",
 [7807]="A Donation of Wool",
+]==],
+[==[
+
 [7808]="A Donation of Silk",
 [7809]="A Donation of Mageweave",
 [7810]="Arena Master",
@@ -3284,6 +3472,9 @@ SpeakStone_QuestTitles = {
 [7933]="40 Tickets - Greater Darkmoon Prize",
 [7934]="50 Tickets - Darkmoon Storage Box",
 [7935]="10 Tickets - Last Month's Mutton",
+]==],
+[==[
+
 [7936]="50 Tickets - Last Year's Mutton",
 [7937]="Your Fortune Awaits You...",
 [7938]="Your Fortune Awaits You...",
@@ -3321,6 +3512,9 @@ SpeakStone_QuestTitles = {
 [8061]="Paragons of Power: The Confessor's Wraps",
 [8062]="Paragons of Power: The Predator's Bracers",
 [8063]="Paragons of Power: The Madcap's Bracers",
+]==],
+[==[
+
 [8064]="Paragons of Power: The Haruspex's Belt",
 [8065]="Paragons of Power: The Haruspex's Tunic",
 [8066]="Paragons of Power: The Predator's Belt",
@@ -3397,6 +3591,9 @@ SpeakStone_QuestTitles = {
 [8189]="Presence of Sight",
 [8190]="Hoodoo Hex",
 [8191]="Prophetic Aura",
+]==],
+[==[
+
 [8192]="Animist's Caress",
 [8193]="Master Angler",
 [8194]="Apprentice Angler",
@@ -3487,6 +3684,9 @@ SpeakStone_QuestTitles = {
 [8317]="Kitchen Assistance",
 [8318]="Secret Communication",
 [8319]="Encrypted Twilight Texts",
+]==],
+[==[
+
 [8320]="Twilight Geolords",
 [8321]="Vyral the Vile",
 [8322]="Rotten Eggs",
@@ -3612,6 +3812,9 @@ SpeakStone_QuestTitles = {
 [8445]="<NYI> <TXT> gossip shade of ambermoon",
 [8446]="Shrouded in Nightmare",
 [8447]="Waking Legends",
+]==],
+[==[
+
 [8460]="Timbermaw Ally",
 [8461]="Deadwood of the North",
 [8462]="Speak to Nafien",
@@ -3720,6 +3923,9 @@ SpeakStone_QuestTitles = {
 [8573]="Champion's Battlegear",
 [8574]="Stalwart's Battlegear",
 [8575]="Azuregos's Magical Ledger",
+]==],
+[==[
+
 [8576]="Translating the Ledger",
 [8577]="Stewvul, Ex-B.F.F.",
 [8578]="Scrying Goggles? No Problem!",
@@ -3847,6 +4053,9 @@ SpeakStone_QuestTitles = {
 [8701]="Band of Veiled Shadows",
 [8702]="Ring of Unspoken Names",
 [8703]="Ring of Eternal Justice",
+]==],
+[==[
+
 [8704]="Signet of the Unseen Path",
 [8705]="Gavel of Infinite Wisdom",
 [8706]="Hammer of the Gathering Storm",
@@ -3975,6 +4184,9 @@ SpeakStone_QuestTitles = {
 [8829]="The Ultimate Deception",
 [8830]="One Commendation Signet",
 [8831]="Ten Commendation Signets",
+]==],
+[==[
+
 [8832]="One Commendation Signet",
 [8833]="Ten Commendation Signets",
 [8834]="One Commendation Signet",
@@ -4102,6 +4314,9 @@ SpeakStone_QuestTitles = {
 [8957]="Anthion's Parting Words",
 [8958]="Anthion's Parting Words",
 [8959]="Anthion's Parting Words",
+]==],
+[==[
+
 [8960]="Bodley's Unfortunate Fate",
 [8961]="Three Kings of Flame",
 [8962]="Components of Importance",
@@ -4224,6 +4439,9 @@ SpeakStone_QuestTitles = {
 [9085]="Shadows of Doom",
 [9086]="Dreamwalker Tunic",
 [9087]="Dreamwalker Legguards",
+]==],
+[==[
+
 [9088]="Dreamwalker Headpiece",
 [9089]="Dreamwalker Spaulders",
 [9090]="Dreamwalker Boots",
@@ -4352,6 +4570,9 @@ SpeakStone_QuestTitles = {
 [9213]="The Shadow Guard",
 [9214]="Shadowpine Weaponry",
 [9215]="Bring Me Kel'gash's Head!",
+]==],
+[==[
+
 [9216]="Rotting Hearts",
 [9218]="Spinal Dust",
 [9220]="War on Deatholme",
@@ -4470,6 +4691,9 @@ SpeakStone_QuestTitles = {
 [9341]="Tabard of the Argent Dawn",
 [9342]="Marauding Crust Bursters",
 [9343]="Tabard of the Argent Dawn",
+]==],
+[==[
+
 [9344]="A Hasty Departure",
 [9345]="Preparing the Salve",
 [9346]="When Helboars Fly",
@@ -4590,6 +4814,9 @@ SpeakStone_QuestTitles = {
 [9469]="Featherbeard's Endorsement",
 [9470]="A Gesture of Goodwill",
 [9471]="Preying on the Predators",
+]==],
+[==[
+
 [9472]="Arelion's Mistress",
 [9473]="An Alternative Alternative",
 [9474]="The Mark of the Lightbringer",
@@ -4709,6 +4936,9 @@ SpeakStone_QuestTitles = {
 [9595]="Control",
 [9596]="<DEPRECATED>Control",
 [9598]="Redemption",
+]==],
+[==[
+
 [9600]="Redemption",
 [9601]="To The Bulwark",
 [9602]="Deliver Them From Evil...",
@@ -4832,6 +5062,9 @@ SpeakStone_QuestTitles = {
 [9724]="Warning the Cenarion Circle",
 [9725]="A Demonstration of Loyalty",
 [9726]="Now That We're Friends...",
+]==],
+[==[
+
 [9728]="A Warm Welcome",
 [9729]="Fhwoor Smash!",
 [9730]="Leader of the Darkcrest",
@@ -4950,6 +5183,9 @@ SpeakStone_QuestTitles = {
 [9853]="Gurok the Usurper",
 [9854]="Windroc Mastery",
 [9855]="Windroc Mastery",
+]==],
+[==[
+
 [9856]="Windroc Mastery",
 [9857]="Talbuk Mastery",
 [9858]="Talbuk Mastery",
@@ -5069,6 +5305,9 @@ SpeakStone_QuestTitles = {
 [9981]="Rescue Dugar!",
 [9982]="He Called Himself Altruis...",
 [9983]="He Called Himself Altruis...",
+]==],
+[==[
+
 [9984]="Host of the Hidden City",
 [9985]="Host of the Hidden City",
 [9986]="Stymying the Arakkoa",
@@ -5193,6 +5432,9 @@ SpeakStone_QuestTitles = {
 [10109]="I Must Have Them!",
 [10110]="Hellfire Fortifications",
 [10111]="Bring Me The Egg!",
+]==],
+[==[
+
 [10112]="A Personal Favor",
 [10113]="The Nesingwary Safari",
 [10114]="The Nesingwary Safari",
@@ -5316,6 +5558,9 @@ SpeakStone_QuestTitles = {
 [10237]="Warn Area 52!",
 [10238]="How to Serve Goblins",
 [10239]="Potential Energy Source",
+]==],
+[==[
+
 [10240]="Building a Perimeter",
 [10241]="Distraction at Manaforge B'naar",
 [10242]="Spinebreaker Post",
@@ -5437,6 +5682,9 @@ SpeakStone_QuestTitles = {
 [10365]="Shutting Down Manaforge Ara",
 [10366]="Jol",
 [10367]="A Traitor Among Us",
+]==],
+[==[
+
 [10368]="The Dreghood Elders",
 [10369]="Arzeth's Demise",
 [10371]="Yorus Barleybrew",
@@ -5553,6 +5801,9 @@ SpeakStone_QuestTitles = {
 [10493]="An Earnest Proposition",
 [10494]="Just Compensation",
 [10495]="Just Compensation",
+]==],
+[==[
+
 [10496]="Anthion's Parting Words",
 [10497]="Anthion's Parting Words",
 [10498]="Saving the Best for Last",
@@ -5675,6 +5926,9 @@ SpeakStone_QuestTitles = {
 [10621]="Illidari-Bane Shard",
 [10622]="Proof of Allegiance",
 [10623]="Illidari-Bane Shard",
+]==],
+[==[
+
 [10624]="A Haunted History",
 [10625]="Spectrecles",
 [10626]="Capture the Weapons",
@@ -5790,6 +6044,9 @@ SpeakStone_QuestTitles = {
 [10749]="Baron Sablemane's Poison",
 [10750]="The Path of Conquest",
 [10751]="Breaching the Path",
+]==],
+[==[
+
 [10752]="Onward to Ashenvale",
 [10753]="Culling the Wild",
 [10754]="Entry Into the Citadel",
@@ -5912,6 +6169,9 @@ SpeakStone_QuestTitles = {
 [10877]="The Dread Relic",
 [10878]="Before Darkness Falls",
 [10879]="The Skettis Offensive",
+]==],
+[==[
+
 [10880]="Cabal Orders",
 [10881]="The Shadow Tomb",
 [10882]="Harbinger of Doom",
@@ -6028,6 +6288,9 @@ SpeakStone_QuestTitles = {
 [11004]="World of Shadows",
 [11005]="Secrets of the Talonpriests",
 [11007]="Kael'thas and the Verdant Sphere",
+]==],
+[==[
+
 [11008]="Fires Over Skettis",
 [11009]="Ogre Heaven",
 [11010]="Bombing Run",
@@ -6145,6 +6408,9 @@ SpeakStone_QuestTitles = {
 [11133]="Discrediting the Deserters",
 [11134]="The End of the Deserters",
 [11135]="The Headless Horseman",
+]==],
+[==[
+
 [11136]="A Disturbing Development",
 [11137]="Defias in Dustwallow?",
 [11138]="Renn McGill",
@@ -6271,6 +6537,9 @@ SpeakStone_QuestTitles = {
 [11261]="The Conqueror of Skorn!",
 [11262]="Ingvar Must Die!",
 [11263]="Dealing With Gjalerbron",
+]==],
+[==[
+
 [11264]="Necro Overlord Mezhen",
 [11265]="Of Keys and Cages",
 [11266]="Gjalerbron Attack Plans",
@@ -6397,6 +6666,9 @@ SpeakStone_QuestTitles = {
 [11389]="WANTED: Arcatraz Sentinels",
 [11390]="I've Got a Flying Machine!",
 [11391]="Steel Gate Patrol",
+]==],
+[==[
+
 [11392]="Call the Headless Horseman",
 [11393]="Where is Explorer Jaren?",
 [11394]="And You Thought Murlocs Smelled Bad!",
@@ -6522,6 +6794,9 @@ SpeakStone_QuestTitles = {
 [11516]="Blast the Gateway",
 [11517]="Report to Nasuun",
 [11519]="The Lost Shield of the Aesirites",
+]==],
+[==[
+
 [11520]="Discovering Your Roots",
 [11521]="Rediscovering Your Roots",
 [11523]="Arm the Wards!",
@@ -6643,6 +6918,9 @@ SpeakStone_QuestTitles = {
 [11645]="Dirty, Stinkin' Snobolds!",
 [11646]="The Borean Inquisition",
 [11647]="Neutralizing the Cauldrons",
+]==],
+[==[
+
 [11648]="The Art of Persuasion",
 [11649]="Motes of the Enraged",
 [11650]="Just a Few More Things...",
@@ -6771,6 +7049,9 @@ SpeakStone_QuestTitles = {
 [11773]="Desecrate this Fire!",
 [11774]="Desecrate this Fire!",
 [11775]="Desecrate this Fire!",
+]==],
+[==[
+
 [11776]="Desecrate this Fire!",
 [11777]="Desecrate this Fire!",
 [11778]="Desecrate this Fire!",
@@ -6897,6 +7178,9 @@ SpeakStone_QuestTitles = {
 [11901]="Military? What Military?",
 [11902]="Pernicious Evidence",
 [11903]="It's Time for Action",
+]==],
+[==[
+
 [11904]="Fruits of Our Labor",
 [11905]="Postponing the Inevitable",
 [11906]="Cleaning Up the Pools",
@@ -7022,6 +7306,9 @@ SpeakStone_QuestTitles = {
 [12029]="Seared Scourge",
 [12030]="Elder Mana'loa",
 [12031]="Freedom for the Lingering",
+]==],
+[==[
+
 [12032]="Conversing With the Depths",
 [12033]="Message from the West",
 [12034]="Victory Nears...",
@@ -7149,6 +7436,9 @@ SpeakStone_QuestTitles = {
 [12157]="The Lost Courier",
 [12158]="Hollowstone Mine",
 [12159]="Souls at Unrest",
+]==],
+[==[
+
 [12160]="A Name from the Past",
 [12161]="Ruuna the Blind",
 [12164]="Hour of the Worg",
@@ -7271,6 +7561,9 @@ SpeakStone_QuestTitles = {
 [12285]="Do Unto Others",
 [12286]="Candy Bucket",
 [12287]="Orik Trueheart and the Forgotten Shore",
+]==],
+[==[
+
 [12288]="Overwhelmed!",
 [12289]="Kick 'Em While They're Down",
 [12290]="The Murkweed Elixir",
@@ -7398,6 +7691,9 @@ SpeakStone_QuestTitles = {
 [12413]="Attack on Silverbrook",
 [12414]="Mounting Up",
 [12415]="The Horse Hollerer",
+]==],
+[==[
+
 [12416]="Heated Battle",
 [12417]="Return to the Earth",
 [12418]="Through Fields of Flame",
@@ -7517,6 +7813,9 @@ SpeakStone_QuestTitles = {
 [12541]="Troll Patrol: The Alchemist's Apprentice",
 [12542]="The Call Of The Crusade",
 [12543]="An Offering for Soo-rahm",
+]==],
+[==[
+
 [12544]="The Bones of Nozronn",
 [12545]="The Cleansing Of Jintha'kalar",
 [12546]="Reclamation",
@@ -7640,6 +7939,9 @@ SpeakStone_QuestTitles = {
 [12669]="So Far, So Bad",
 [12670]="The Scarlet Harvest",
 [12671]="Reconnaissance Flight",
+]==],
+[==[
+
 [12672]="Setting the Stage",
 [12673]="It Rolls Downhill",
 [12674]="Hell Hath a Fury",
@@ -7761,6 +8063,9 @@ SpeakStone_QuestTitles = {
 [12796]="The Magical Kingdom of Dalaran",
 [12797]="Back Through the Waygate",
 [12799]="Siphoning the Spirits",
+]==],
+[==[
+
 [12800]="The Lich King's Command",
 [12801]="The Light of Dawn",
 [12802]="My Heart is in Your Hands",
@@ -7880,6 +8185,9 @@ SpeakStone_QuestTitles = {
 [12925]="Aberrations",
 [12926]="Pieces of the Puzzle",
 [12927]="Data Mining",
+]==],
+[==[
+
 [12928]="Norgannon's Shell",
 [12929]="The Earthen of Ulduar",
 [12930]="Rare Earth",
@@ -8007,6 +8315,9 @@ SpeakStone_QuestTitles = {
 [13053]="Looking for Survivors",
 [13054]="The Missing Tracker",
 [13055]="Cave Medicine",
+]==],
+[==[
+
 [13056]="There's Always Time for Revenge",
 [13057]="The Terrace of the Makers",
 [13058]="Changing the Wind's Course",
@@ -8129,6 +8440,9 @@ SpeakStone_QuestTitles = {
 [13181]="Victory in Wintergrasp",
 [13182]="Don't Forget the Eggs!",
 [13183]="Victory in Wintergrasp",
+]==],
+[==[
+
 [13185]="Stop the Siege",
 [13186]="Stop the Siege",
 [13187]="The Faceless Ones",
@@ -8249,6 +8563,9 @@ SpeakStone_QuestTitles = {
 [13308]="Mind Tricks",
 [13309]="Assault by Air",
 [13310]="Assault by Air",
+]==],
+[==[
+
 [13312]="The Ironwall Rampart",
 [13313]="Blinding the Eyes in the Sky",
 [13314]="Get the Message",
@@ -8371,6 +8688,9 @@ SpeakStone_QuestTitles = {
 [13437]="Candy Bucket",
 [13438]="Candy Bucket",
 [13439]="Candy Bucket",
+]==],
+[==[
+
 [13440]="Desecrate this Fire!",
 [13441]="Desecrate this Fire!",
 [13442]="Desecrate this Fire!",
@@ -8480,6 +8800,9 @@ SpeakStone_QuestTitles = {
 [13565]="Twice Removed",
 [13566]="Ritual Materials",
 [13567]="Spirit of the Stag",
+]==],
+[==[
+
 [13568]="Spirit of the Moonstalker",
 [13569]="The Ritual Bond",
 [13570]="Remembrance of Auberdine",
@@ -8604,6 +8927,9 @@ SpeakStone_QuestTitles = {
 [13693]="A Valiant Of Sen'jin",
 [13694]="A Valiant Of Thunder Bluff",
 [13695]="A Valiant Of Undercity",
+]==],
+[==[
+
 [13696]="A Valiant Of Silvermoon",
 [13697]="The Valiant's Charge",
 [13698]="Explosives Shredding",
@@ -8729,6 +9055,9 @@ SpeakStone_QuestTitles = {
 [13821]="Heroic: Freya's Sigil",
 [13822]="Heroic: Hodir's Sigil",
 [13823]="Heroic: Thorim's Sigil",
+]==],
+[==[
+
 [13824]="Heroic: Mimiron's Sigil",
 [13825]="Clamlette Surprise",
 [13826]="Nat Pagle, Angler Extreme",
@@ -8852,6 +9181,9 @@ SpeakStone_QuestTitles = {
 [13949]="Crossroads Caravan Pickup",
 [13950]="Playmates!",
 [13951]="Playmates!",
+]==],
+[==[
+
 [13952]="The Grateful Dead",
 [13953]="Naga In Our Midst",
 [13954]="The Dragon Queen",
@@ -8975,6 +9307,9 @@ SpeakStone_QuestTitles = {
 [14077]="The Light's Mercy",
 [14078]="Lockdown!",
 [14079]="Learn to Ride in Elwynn Forest",
+]==],
+[==[
+
 [14080]="Stop The Aggressors",
 [14081]="Learn to Ride in the Eversong Woods",
 [14082]="Learn to Ride at the Exodar",
@@ -9082,6 +9417,9 @@ SpeakStone_QuestTitles = {
 [14201]="A Thousand Stories in the Sand",
 [14202]="Survey the Lakeshore",
 [14204]="From the Shadows",
+]==],
+[==[
+
 [14209]="Gunk in the Trunk",
 [14212]="Sacrifices",
 [14213]="Ten Pounds of Flesh",
@@ -9198,6 +9536,9 @@ SpeakStone_QuestTitles = {
 [14333]="While You're Here",
 [14334]="Blubbergut",
 [14335]="Chipping In",
+]==],
+[==[
+
 [14336]="Kill or Be Killed",
 [14337]="Shadowprey Village",
 [14338]="Ghost Walker Post",
@@ -9324,6 +9665,9 @@ SpeakStone_QuestTitles = {
 [14461]="Feed of Evil",
 [14462]="Where's My Head?",
 [14463]="Horses for Duskhaven",
+]==],
+[==[
+
 [14464]="Lightning Strike Assassination",
 [14465]="To Greymane Manor",
 [14466]="The King's Observatory",
@@ -9350,11 +9694,93 @@ SpeakStone_QuestTitles = {
 [14487]="Still Beating Heart",
 [14488]="You've Been Served",
 [14491]="The Restless Earth",
+]==],
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+[==[
+
 [20438]="A Suitable Disguise",
 [20439]="A Meeting With The Magister",
 [20440]="Poison Water",
 [20441]="Rite of Vision",
+]==],
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+[==[
+
 [23733]="Rites of the Earthmother",
+]==],
+"",
+"",
+"",
+[==[
+
 [24215]="Rite of the Winds",
 [24216]="Call to Arms: Warsong Gulch",
 [24217]="Call to Arms: Warsong Gulch",
@@ -9367,6 +9793,9 @@ SpeakStone_QuestTitles = {
 [24224]="Call to Arms: Warsong Gulch",
 [24225]="Call to Arms: Warsong Gulch",
 [24226]="Call to Arms: Arathi Basin",
+]==],
+[==[
+
 [24426]="Call to Arms: Alterac Valley",
 [24427]="Call to Arms: Alterac Valley",
 [24428]="A Most Puzzling Circumstance",
@@ -9388,6 +9817,9 @@ SpeakStone_QuestTitles = {
 [24445]="The Captured Druid",
 [24446]="The Captured Sunwalker",
 [24447]="The Captured Seer",
+]==],
+[==[
+
 [24448]="Field Promotion",
 [24449]="Shore Leave",
 [24451]="An Audience With The Arcanist",
@@ -9509,6 +9941,9 @@ SpeakStone_QuestTitles = {
 [24573]="Honoring the Dead",
 [24574]="To Harvest Chaos",
 [24575]="Liberation Day",
+]==],
+[==[
+
 [24576]="A Friendly Chat...",
 [24577]="Desolation Hold Inspection",
 [24578]="The Blackwald",
@@ -9628,6 +10063,9 @@ SpeakStone_QuestTitles = {
 [24700]="Hard to Harvest",
 [24701]="Marshal's Refuse",
 [24703]="An Important Lesson",
+]==],
+[==[
+
 [24704]="The Evil Dragons of Un'Goro Crater",
 [24705]="Town Dwellers Were Made to be Saved",
 [24706]="The Spirits of Golakka Hot Springs",
@@ -9733,6 +10171,9 @@ SpeakStone_QuestTitles = {
 [24829]="Path of Destruction",
 [24830]="Path of Wisdom",
 [24831]="Path of Wisdom",
+]==],
+[==[
+
 [24832]="Path of Vengeance",
 [24833]="Path of Vengeance",
 [24834]="Path of Courage",
@@ -9830,6 +10271,9 @@ SpeakStone_QuestTitles = {
 [24957]="Get The Centipaarty Started",
 [24958]="Volcanoth!",
 [24959]="Fresh out of the Grave",
+]==],
+[==[
+
 [24960]="The Wakening",
 [24961]="The Truth of the Grave",
 [24962]="Trail-Worn Scroll",
@@ -9955,6 +10399,9 @@ SpeakStone_QuestTitles = {
 [25085]="Mangletooth",
 [25086]="Firestone Point",
 [25087]="Report to Twinbraid",
+]==],
+[==[
+
 [25089]="Beyond the Graves",
 [25090]="A Putrid Task",
 [25091]="Sandsorrow Watch",
@@ -10082,6 +10529,9 @@ SpeakStone_QuestTitles = {
 [25213]="The Slave Pits",
 [25214]="Escape Velocity",
 [25215]="A Distracting Scent",
+]==],
+[==[
+
 [25216]="The Great Sambino",
 [25217]="Totem Modification",
 [25218]="Undersea Inflation",
@@ -10199,6 +10649,9 @@ SpeakStone_QuestTitles = {
 [25341]="The Gordunni Orb",
 [25342]="Talk to Swar'jan",
 [25343]="The Master's Plan",
+]==],
+[==[
+
 [25344]="Ogre Abduction",
 [25345]="Faerie Dragon Muisek",
 [25346]="Mountain Giant Muisek",
@@ -10326,6 +10779,9 @@ SpeakStone_QuestTitles = {
 [25469]="Forces of Nature: Mountain Giants",
 [25470]="Lady Of Da Tigers",
 [25471]="Across the Great Divide",
+]==],
+[==[
+
 [25472]="The Flameseer's Staff",
 [25473]="Kaja'Cola",
 [25474]="Once More, With Eeling [DEPRICATED]",
@@ -10438,6 +10894,9 @@ SpeakStone_QuestTitles = {
 [25597]="Commander Jarod Shadowsong",
 [25598]="Ain't Too Proud to Beg",
 [25599]="Cindermaul, the Portal Master",
+]==],
+[==[
+
 [25600]="Forgemaster Pyrendius",
 [25601]="Head of the Class",
 [25602]="Can't Start a Fire Without a Spark",
@@ -10561,6 +11020,9 @@ SpeakStone_QuestTitles = {
 [25725]="Fenbush Berries",
 [25726]="A Dumpy Job",
 [25727]="Drungeld Glowerglare",
+]==],
+[==[
+
 [25728]="Mr. P's Wild Ride",
 [25729]="Gerenzo the Traitor",
 [25730]="BEWARE OF CRAGJAW!",
@@ -10677,6 +11139,9 @@ SpeakStone_QuestTitles = {
 [25853]="Tooling Around",
 [25854]="I'll Call Him Bitey",
 [25855]="Gizmos and Gadgets",
+]==],
+[==[
+
 [25856]="Crocolisk Hides",
 [25857]="Hunting Horrorjaw",
 [25858]="By Her Lady's Word",
@@ -10803,6 +11268,9 @@ SpeakStone_QuestTitles = {
 [25981]="Those Aren't Masks",
 [25982]="Those Aren't Masks",
 [25983]="Promontory Point",
+]==],
+[==[
+
 [25984]="Promontory Point",
 [25985]="Wings Over Mount Hyjal",
 [25986]="Trouble at the Lake",
@@ -10931,6 +11399,9 @@ SpeakStone_QuestTitles = {
 [26109]="Land Ho!",
 [26110]="Just Like Old Times",
 [26111]="... It Will Come",
+]==],
+[==[
+
 [26112]="Demanding Answers",
 [26113]="Quae and Kinelory",
 [26114]="Quae Trusts You",
@@ -11052,6 +11523,9 @@ SpeakStone_QuestTitles = {
 [26236]="Shakedown at the Saldean's",
 [26237]="Times are Tough",
 [26238]="The Savage Dwarves",
+]==],
+[==[
+
 [26240]="Stomp To My Beat",
 [26241]="Westfall Stew",
 [26243]="The World Pillar",
@@ -11176,6 +11650,9 @@ SpeakStone_QuestTitles = {
 [26365]="Hero's Call: Redridge Mountains!",
 [26366]="Heads Up",
 [26367]="Ongo'longo's Revenge",
+]==],
+[==[
+
 [26368]="Venomous Secrets",
 [26369]="Hunt the Keeper",
 [26370]="Return to Sentinel Hill",
@@ -11302,6 +11779,9 @@ SpeakStone_QuestTitles = {
 [26493]="There's Somebody Out There Who Wants It",
 [26494]="Mixmaster Jasper",
 [26495]="Chabal",
+]==],
+[==[
+
 [26496]="Down with the Vilebranch",
 [26497]="Vilebranch Scum",
 [26498]="Death to the Vilebranch",
@@ -11426,6 +11906,9 @@ SpeakStone_QuestTitles = {
 [26621]="Insurrection",
 [26622]="Death to Mor'ghor",
 [26623]="Dusky Crab Cakes",
+]==],
+[==[
+
 [26624]="Getting In With the Bloodsail",
 [26625]="Troggzor the Earthinator",
 [26626]="We Have a Situation",
@@ -11550,6 +12033,9 @@ SpeakStone_QuestTitles = {
 [26749]="Priestess Thaalia",
 [26750]="At the Stonemother's Call",
 [26751]="Population Con-Troll",
+]==],
+[==[
+
 [26752]="Audience with the Stonemother",
 [26753]="The Halls of the Dead",
 [26754]="Morbent's Bane",
@@ -11678,6 +12164,9 @@ SpeakStone_QuestTitles = {
 [26877]="The Fragment's Inside",
 [26878]="Disciples of Naralex",
 [26879]="Disciples of Naralex",
+]==],
+[==[
+
 [26881]="In Search of Aluwyn",
 [26882]="Blackfathom Villainy",
 [26883]="Twilight Falls",
@@ -11804,6 +12293,9 @@ SpeakStone_QuestTitles = {
 [27005]="The Twilight Plot",
 [27006]="Fly Over",
 [27007]="Silvermarsh Rendezvous",
+]==],
+[==[
+
 [27008]="Fly Over",
 [27009]="The Coldbringer",
 [27010]="Quicksilver Submersion",
@@ -11925,6 +12417,9 @@ SpeakStone_QuestTitles = {
 [27133]="Eyes in the Sky",
 [27134]="Ogre in the Field",
 [27135]="Something that Burns",
+]==],
+[==[
+
 [27136]="Elemental Energy",
 [27137]="Earth Girls Aren't So Easy",
 [27138]="Earth Girls Aren't So Easy",
@@ -12052,6 +12547,9 @@ SpeakStone_QuestTitles = {
 [27261]="Questioning Reethe",
 [27262]="Suspicious Hoofprints",
 [27263]="Lieutenant Paval Reethe",
+]==],
+[==[
+
 [27264]="Lieutenant Paval Reethe",
 [27265]="Ezul'aan Calls",
 [27266]="Dalgrun Calls",
@@ -12180,6 +12678,9 @@ SpeakStone_QuestTitles = {
 [27389]="Marauders of Darrowshire",
 [27390]="The Battle of Darrowshire",
 [27391]="Hidden Treasures",
+]==],
+[==[
+
 [27392]="I'm Not Supposed to Tell You This",
 [27393]="The Call of the Blade",
 [27394]="The Call of the Blade",
@@ -12308,6 +12809,9 @@ SpeakStone_QuestTitles = {
 [27517]="Be Prepared",
 [27518]="Transdimensional Warfare: Chapter III",
 [27519]="Under the Choking Sands",
+]==],
+[==[
+
 [27520]="Minions of Al'Akir",
 [27521]="Wretched Hive of Scum and Villainy",
 [27522]="Beat it Out of Them",
@@ -12423,6 +12927,9 @@ SpeakStone_QuestTitles = {
 [27645]="Cayden Dunwald",
 [27646]="Finding Beak",
 [27647]="Anything But Water",
+]==],
+[==[
+
 [27648]="Once More Into The Fire",
 [27649]="A Steady Supply",
 [27650]="Home Again",
@@ -12535,6 +13042,9 @@ SpeakStone_QuestTitles = {
 [27773]="Step Three: Prophet",
 [27774]="Easily Swayed",
 [27775]="When the Going Gets Tough, Cheat",
+]==],
+[==[
+
 [27776]="It's Goat Time, Baby",
 [27777]="Core Access Codes",
 [27778]="Hacking the Wibson",
@@ -12659,6 +13169,9 @@ SpeakStone_QuestTitles = {
 [27901]="They Don't Know What They've Got Here",
 [27902]="The Purespring",
 [27903]="Ignition",
+]==],
+[==[
+
 [27904]="Breath of Mist",
 [27905]="Tailgunner!",
 [27906]="Neeka Bloodscar",
@@ -12786,6 +13299,9 @@ SpeakStone_QuestTitles = {
 [28029]="Set Them Ablaze!",
 [28030]="They Build a Better Bullet",
 [28031]="Special Delivery for Brivelthwerp",
+]==],
+[==[
+
 [28032]="The Mysteries of the Fire-Gizzard",
 [28033]="Deceit",
 [28034]="Lunk's Adventure: Rendan's Weakness",
@@ -12911,6 +13427,9 @@ SpeakStone_QuestTitles = {
 [28157]="Four Twilight Elements",
 [28158]="Unbound",
 [28159]="The Doomstone",
+]==],
+[==[
+
 [28160]="Spread the Word",
 [28161]="Spread the Word",
 [28162]="Swamp Bait",
@@ -13039,6 +13558,9 @@ SpeakStone_QuestTitles = {
 [28285]="Meet with Patrice Lancaster",
 [28286]="Enough Damage For One Day",
 [28287]="Meet with Mulric Boldrock",
+]==],
+[==[
+
 [28288]="Open Their Eyes",
 [28289]="Moonglade Calls",
 [28290]="Meet with Gormok Ogrefist",
@@ -13162,6 +13684,9 @@ SpeakStone_QuestTitles = {
 [28413]="Words and Music By...",
 [28414]="Fourth and Goal",
 [28415]="SEVEN! YUP!",
+]==],
+[==[
+
 [28416]="Burning Vengeance",
 [28417]="Done Nothing Wrong",
 [28418]="Burning Vengeance",
@@ -13289,6 +13814,9 @@ SpeakStone_QuestTitles = {
 [28541]="Cache of Mau'ari",
 [28542]="Warchief's Command: Felwood!",
 [28543]="Hero's Call: Felwood!",
+]==],
+[==[
+
 [28544]="Hero's Call: Winterspring!",
 [28545]="Warchief's Command: Winterspring!",
 [28546]="Winterfall E'ko",
@@ -13411,6 +13939,9 @@ SpeakStone_QuestTitles = {
 [28669]="The Warden",
 [28670]="Food From Below",
 [28671]="Warchief's Command: Blasted Lands!",
+]==],
+[==[
+
 [28672]="The Executor In the Field",
 [28673]="Hero's Call: Blasted Lands!",
 [28674]="Starfall Village",
@@ -13534,6 +14065,9 @@ SpeakStone_QuestTitles = {
 [28797]="They Sent Assassins",
 [28798]="Waters of Elune",
 [28799]="Might of the Earthen",
+]==],
+[==[
+
 [28800]="Whispers of the Djinn",
 [28801]="Tol'vir Hieroglyphics",
 [28802]="Map of the Architects",
@@ -13645,6 +14179,9 @@ SpeakStone_QuestTitles = {
 [28925]="Honor the Flame",
 [28926]="Honor the Flame",
 [28927]="Honor the Flame",
+]==],
+[==[
+
 [28928]="Honor the Flame",
 [28929]="Honor the Flame",
 [28930]="Honor the Flame",
@@ -13771,6 +14308,9 @@ SpeakStone_QuestTitles = {
 [29053]="'Borrowing' From the Winterfall",
 [29054]="Stink Bombs Away!",
 [29055]="Float My Boat",
+]==],
+[==[
+
 [29056]="Fruit Round-Up",
 [29057]="Firebeak",
 [29058]="Roc Collection",
@@ -13881,6 +14421,9 @@ SpeakStone_QuestTitles = {
 [29180]="Promises, Promises...",
 [29181]="Druids of the Talon",
 [29182]="Flight of the Storm Crows",
+]==],
+[==[
+
 [29184]="X Marks... Your Doom!",
 [29186]="The Hex Lord's Fetish",
 [29187]="Tuskin' Raiders",
@@ -13996,6 +14539,9 @@ SpeakStone_QuestTitles = {
 [29309]="The Stuff of Legends",
 [29310]="The Tipping Point",
 [29311]="The Rest is History",
+]==],
+[==[
+
 [29312]="The Stuff of Legends",
 [29313]="The Secret to Perfect Kimchi",
 [29314]="Remembering the Ancestors",
@@ -14109,6 +14655,9 @@ SpeakStone_QuestTitles = {
 [29437]="The Fallen Guardian",
 [29438]="He Shoots, He Scores!",
 [29439]="The Call of the World-Shaman",
+]==],
+[==[
+
 [29440]="The Call of the World-Shaman",
 [29443]="A Curious Crystal",
 [29444]="An Exotic Egg",
@@ -14206,6 +14755,9 @@ SpeakStone_QuestTitles = {
 [29565]="The Heart of the Matter",
 [29566]="Checking Up",
 [29567]="Stalk the Stalker",
+]==],
+[==[
+
 [29568]="A Necessary Evil",
 [29569]="Warlord Kalithresh's Prized Possession",
 [29570]="Rescuing the Expedition",
@@ -14320,6 +14872,9 @@ SpeakStone_QuestTitles = {
 [29691]="Bring Me A Shrubbery!",
 [29693]="The General's Edge",
 [29694]="Regroup!",
+]==],
+[==[
+
 [29696]="My Stars!",
 [29703]="Barrel of Monkies",
 [29705]="Invasion of the Bottle Snatchers",
@@ -14434,6 +14989,9 @@ SpeakStone_QuestTitles = {
 [29821]="Missed Me By... That Much!",
 [29822]="Lay of the Land",
 [29823]="Scouting Report: The Friend of My Enemy",
+]==],
+[==[
+
 [29824]="Scouting Report: Like Jinyu in a Barrel",
 [29825]="Pupil No More",
 [29826]="Reclaiming Ahn'Kahet",
@@ -14558,6 +15116,9 @@ SpeakStone_QuestTitles = {
 [29949]="Legacy",
 [29950]="Li Li's Day Off",
 [29951]="Muddy Water",
+]==],
+[==[
+
 [29952]="Broken Dreams",
 [29966]="Burning Down the House",
 [29967]="Boom Goes the Doonamite!",
@@ -14638,6 +15199,9 @@ SpeakStone_QuestTitles = {
 [30077]="Barrels, Man",
 [30078]="Cleaning House",
 [30079]="What's Eating Zhu's Watch?",
+]==],
+[==[
+
 [30080]="Finding Yi-Mo",
 [30081]="Materia Medica",
 [30082]="Cheer Up, Yi-Mo",
@@ -14743,6 +15307,9 @@ SpeakStone_QuestTitles = {
 [30204]="That's Not a Rock!",
 [30205]="Runelocked",
 [30206]="Runes in the Ruins",
+]==],
+[==[
+
 [30225]="The Ashweb Matriarch",
 [30226]="Blood on the Rise",
 [30227]="Wulon, the Granite Sentinel",
@@ -14848,6 +15415,9 @@ SpeakStone_QuestTitles = {
 [30333]="The Lesser of Two Evils",
 [30334]="Stealing is Bad... Re-Stealing is OK",
 [30335]="Stalling the Ravage",
+]==],
+[==[
+
 [30336]="The Kunzen Hunter-Chief",
 [30337]="Simian Sabotage",
 [30338]="A Weighty Task",
@@ -14903,6 +15473,9 @@ SpeakStone_QuestTitles = {
 [30460]="Hit Medicine",
 [30461]="Into the Wilds",
 [30462]="Into the Wilds",
+]==],
+[==[
+
 [30464]="Going West",
 [30465]="Going on the Offensive",
 [30466]="Sufficient Motivation",
@@ -14983,6 +15556,9 @@ SpeakStone_QuestTitles = {
 [30589]="Wrecking the Wreck",
 [30590]="Handle With Care",
 [30591]="Preying on the Predators",
+]==],
+[==[
+
 [30592]="The Burlap Trail: To Burlap Waystation",
 [30593]="Deanimate the Reanimated",
 [30594]="Deanimate the Reanimated",
@@ -15083,6 +15659,9 @@ SpeakStone_QuestTitles = {
 [30716]="Chasing Hope",
 [30717]="Gifts of the Great Crane",
 [30718]="Students of Chi-Ji",
+]==],
+[==[
+
 [30723]="Honor, Even in Death",
 [30724]="To the Wall!",
 [30725]="Ellia Ravenmane",
@@ -15174,6 +15753,9 @@ SpeakStone_QuestTitles = {
 [30828]="Cleansing the Mere",
 [30829]="The Tongue of Ba-Shon",
 [30834]="Father and Child Reunion",
+]==],
+[==[
+
 [30855]="The Fall of Shai Hu",
 [30879]="Round 1: Brewmaster Chani",
 [30880]="Round 1: The Streetfighter",
@@ -15244,6 +15826,9 @@ SpeakStone_QuestTitles = {
 [30973]="Up In Flames",
 [30974]="Raising Spirits",
 [30975]="The Taking of Dusklight Bridge",
+]==],
+[==[
+
 [30976]="Joining the Hunt",
 [30977]="Grounded Welcome",
 [30978]="Hostile Skies",
@@ -15361,6 +15946,9 @@ SpeakStone_QuestTitles = {
 [31101]="Legends of the Brewfathers",
 [31102]="The Seven Burdens of Shaohao",
 [31103]="The Ballad of Liu Lang",
+]==],
+[==[
+
 [31104]="The Challenger's Ring: Yalia Sagewhisper",
 [31105]="The Mogu Menace",
 [31106]="The Mogu Menace",
@@ -15456,6 +16044,9 @@ SpeakStone_QuestTitles = {
 [31228]="Prophet Khar'zul",
 [31230]="Welcome to Dawn's Blossom",
 [31231]="Dreadspinner Extermination",
+]==],
+[==[
+
 [31232]="An Ancient Empire",
 [31233]="Sap Tapping",
 [31234]="Putting An Eye Out",
@@ -15548,6 +16139,9 @@ SpeakStone_QuestTitles = {
 [31356]="Deep Doubts, Deep Wisdom",
 [31357]="Relics of the Four Kings",
 [31359]="The Kunchong Whisperer",
+]==],
+[==[
+
 [31360]="A New Lesson for the Master",
 [31362]="Last Piece of the Puzzle",
 [31363]="Lighting the Way",
@@ -15622,6 +16216,9 @@ SpeakStone_QuestTitles = {
 [31483]="Incoming...",
 [31486]="Everything I Know About Cooking",
 [31487]="Sonic Disruption",
+]==],
+[==[
+
 [31488]="Stranger in a Strange Land",
 [31489]="Stranger in a Strange Land",
 [31490]="Rank and File",
@@ -15730,6 +16327,9 @@ SpeakStone_QuestTitles = {
 [31611]="The Kun-Lai Kicker",
 [31612]="Shadow of the Empire",
 [31613]="Volatile Greenstone Brew",
+]==],
+[==[
+
 [31656]="The Threat in the South",
 [31660]="Not Fit to Swarm",
 [31661]="A Source of Terrifying Power",
@@ -15800,6 +16400,9 @@ SpeakStone_QuestTitles = {
 [31741]="Twinspire Keep",
 [31742]="Fractured Forces",
 [31743]="Smoke Before Fire",
+]==],
+[==[
+
 [31744]="Unfair Trade",
 [31745]="Onward and Inward",
 [31752]="Blingtron 4000",
@@ -15905,6 +16508,9 @@ SpeakStone_QuestTitles = {
 [31862]="Zonya the Sadist",
 [31870]="Cassandra Kaboom",
 [31871]="Traitor Gluk",
+]==],
+[==[
+
 [31872]="Merda Stronghoof",
 [31876]="The Inkmasters of the Arboretum",
 [31877]="The Inkmasters of the Arboretum",
@@ -16009,6 +16615,9 @@ SpeakStone_QuestTitles = {
 [31991]="Grand Master Zusshi",
 [31998]="A Worthy Challenge: Sha of Doubt",
 [31999]="Nazgrim's Command",
+]==],
+[==[
+
 [32000]="A Worthy Challenge: Yan-zhu the Uncasked",
 [32001]="A Worthy Challenge: Sha of Hatred",
 [32002]="A Worthy Challenge: Xin the Weaponmaster",
@@ -16073,6 +16682,9 @@ SpeakStone_QuestTitles = {
 [32125]="Don't Try So Hard - DEPRECATED",
 [32126]="Tear It Up",
 [32127]="All Dead, All Dead",
+]==],
+[==[
+
 [32128]="Another One Bites the Dust",
 [32130]="Good Luck, Have Fun",
 [32131]="We Require More Minerals!",
@@ -16179,6 +16791,9 @@ SpeakStone_QuestTitles = {
 [32252]="Harbingers of the Loa",
 [32254]="Manipulating the Saurok",
 [32255]="De-Constructed",
+]==],
+[==[
+
 [32256]="Rise Of An Empire",
 [32257]="Voice of the Gods",
 [32262]="Captive Audience",
@@ -16283,6 +16898,9 @@ SpeakStone_QuestTitles = {
 [32381]="To Catch A Spy",
 [32382]="He's In Deep",
 [32383]="Bugging Out",
+]==],
+[==[
+
 [32384]="Trapping the Leader",
 [32388]="A Change of Command",
 [32389]="The Lion Roars",
@@ -16367,6 +16985,9 @@ SpeakStone_QuestTitles = {
 [32507]="Skin of the Saurok",
 [32509]="Honor the Flame",
 [32510]="Honor the Flame",
+]==],
+[==[
+
 [32516]="The Bloodletter",
 [32517]="The Conquest of Stone",
 [32520]="Competing Magic",
@@ -16473,6 +17094,9 @@ SpeakStone_QuestTitles = {
 [32637]="Overpowered",
 [32638]="Mana Scavengers",
 [32639]="Deconstruction",
+]==],
+[==[
+
 [32640]="Champions of the Thunder King",
 [32641]="Champions of the Thunder King",
 [32642]="Work Order: Dominance Offensive I",
@@ -16548,6 +17172,9 @@ SpeakStone_QuestTitles = {
 [32732]="Ihgaluk Crag",
 [32733]="Za'Tual",
 [32758]="Reader for the Dead Tongue",
+]==],
+[==[
+
 [32783]="Ga'nar's Vengeance",
 [32784]="On the Trail of Blood",
 [32791]="Let the Hunt Begin!",
@@ -16605,6 +17232,9 @@ SpeakStone_QuestTitles = {
 [32872]="Battlefield: Barrens",
 [32892]="War is Coming",
 [32895]="The Road to War",
+]==],
+[==[
+
 [32896]="The Road to War",
 [32900]="Heroic Deeds",
 [32901]="Heroic Deeds",
@@ -16647,6 +17277,9 @@ SpeakStone_QuestTitles = {
 [33020]="The Lost Secret of the Secret Ingredient",
 [33021]="Secrets Lost, Forever?",
 [33022]="Catch and Carry",
+]==],
+[==[
+
 [33024]="Is That A Real Measurement?",
 [33026]="These Aren't Your Fatty Goatsteaks",
 [33027]="The Secret Ingredient Is...",
@@ -16708,6 +17341,9 @@ SpeakStone_QuestTitles = {
 [33148]="Missing Hunting Party",
 [33149]="Blackrock Down",
 [33150]="Brute Beatdown",
+]==],
+[==[
+
 [33154]="Fight for Freedom",
 [33156]="Time Keeper Kairoz",
 [33160]="Time Keeper Kairoz",
@@ -16731,6 +17367,9 @@ SpeakStone_QuestTitles = {
 [33268]="Collect Moonstones",
 [33269]="Cleaning Up Gul'var",
 [33271]="Game of Thorns",
+]==],
+[==[
+
 [33282]="Find Aklana",
 [33320]="Two Birds, One Power Core",
 [33327]="This One Is Just Right",
@@ -16766,6 +17405,9 @@ SpeakStone_QuestTitles = {
 [33401]="Torg's Trouble",
 [33402]="Verick's Vindicators",
 [33407]="REUSE",
+]==],
+[==[
+
 [33408]="Great Balls of Fire!",
 [33409]="Elwynn Run",
 [33410]="The Butcher of Bladespire",
@@ -16807,6 +17449,9 @@ SpeakStone_QuestTitles = {
 [33530]="Nightmare in the Tomb",
 [33533]="The Secrets of Gorgrond",
 [33534]="Find D'kaan",
+]==],
+[==[
+
 [33536]="The Element of Demise",
 [33543]="The Laughing Skull",
 [33544]="Goren, Goren, Gone!",
@@ -16841,6 +17486,9 @@ SpeakStone_QuestTitles = {
 [33661]="Steamscar \"Reagents\"",
 [33662]="Beatface vs. Boulder",
 [33663]="Shredder vs. Saberon",
+]==],
+[==[
+
 [33684]="The Inkmasters of the Arboretum",
 [33685]="Ambassador to the Ancient",
 [33686]="That's No Podling",
@@ -16880,6 +17528,9 @@ SpeakStone_QuestTitles = {
 [33787]="Fiona's Solution",
 [33788]="Cooking With Unstable Herbs",
 [33789]="Lifebloom Orchids",
+]==],
+[==[
+
 [33793]="Harbingers of the Void",
 [33794]="The Great Salvation",
 [33795]="Across the Stars",
@@ -16928,6 +17579,9 @@ SpeakStone_QuestTitles = {
 [33917]="Disrupting the Flow",
 [33918]="WANTED: Grondo's Bounty",
 [33919]="WANTED: Gutsmash the Destroyer",
+]==],
+[==[
+
 [33920]="The Heart of Auchindoun",
 [33921]="Stolen Axes",
 [33923]="Demons? In Auchindoun?",
@@ -16984,6 +17638,9 @@ SpeakStone_QuestTitles = {
 [34041]="Four Finger Discount",
 [34042]="A Fellow Gearhead",
 [34043]="Darkest Night",
+]==],
+[==[
+
 [34048]="\"Mole Machine, Go Home\"",
 [34054]="The Dark Side of the Moon",
 [34055]="Origin Unknown",
@@ -17031,6 +17688,9 @@ SpeakStone_QuestTitles = {
 [34157]="Into the Heart of Madness",
 [34163]="Hiding in the Shadows",
 [34164]="Book Burning",
+]==],
+[==[
+
 [34181]="Mutation Station",
 [34192]="Things Are Not Goren Our Way",
 [34193]="Clearing the Garden",
@@ -17067,6 +17727,9 @@ SpeakStone_QuestTitles = {
 [34294]="The Fel Crystals",
 [34295]="To Capture Gul'dan",
 [34299]="A Threat We Can't Ignore",
+]==],
+[==[
+
 [34304]="Mutation Station",
 [34309]="Garrison Campaign: The Search for Shadow Hunter Bwu'ja",
 [34314]="Out of the Chains",
@@ -17133,6 +17796,9 @@ SpeakStone_QuestTitles = {
 [34428]="To Even the Odds",
 [34429]="Kill Your Hundred",
 [34431]="Masters of Shadow",
+]==],
+[==[
+
 [34432]="The Shadowmoon Clan",
 [34433]="Nullin' Void",
 [34434]="Yrel",
@@ -17175,6 +17841,9 @@ SpeakStone_QuestTitles = {
 [34532]="Tearing Up Talador",
 [34558]="At Your Command",
 [34559]="Vignette: Yaga the Scarred",
+]==],
+[==[
+
 [34563]="The Quarry Quandary",
 [34564]="Destination: Unknown",
 [34565]="Tearing Up Talador",
@@ -17247,6 +17916,9 @@ SpeakStone_QuestTitles = {
 [34685]="As the Smoke Rises",
 [34686]="This Too Shall Pass",
 [34687]="This Too Shall Pass",
+]==],
+[==[
+
 [34689]="In Due Time",
 [34690]="Just the Beginning",
 [34691]="Just the Beginning",
@@ -17333,6 +18005,9 @@ SpeakStone_QuestTitles = {
 [34811]="Good Help is Hard to Find",
 [34814]="Making Acquaintances",
 [34815]="Making Acquaintances",
+]==],
+[==[
+
 [34816]="The Chase is On",
 [34817]="Altar Altercation",
 [34818]="They Call Him Lantresor of the Blade",
@@ -17414,6 +18089,9 @@ SpeakStone_QuestTitles = {
 [34941]="The Debt We Share",
 [34942]="Back from Beyond",
 [34943]="An Old Friend",
+]==],
+[==[
+
 [34944]="A Flock of Fledglings",
 [34947]="Shredder Manual",
 [34948]="Shredder Manual",
@@ -17503,6 +18181,9 @@ SpeakStone_QuestTitles = {
 [35069]="Terror of Nagrand",
 [35070]="Shut 'er Down",
 [35071]="Jawless Skulker",
+]==],
+[==[
+
 [35072]="Fat Sleeper",
 [35073]="Blind Lake Sturgeon",
 [35074]="Blackwater Whiptail",
@@ -17579,6 +18260,9 @@ SpeakStone_QuestTitles = {
 [35195]="Socrethar's Fury",
 [35196]="Forging Ahead",
 [35197]="Forging Ahead",
+]==],
+[==[
+
 [35202]="Shells for Xuk",
 [35203]="More Materials",
 [35204]="Pollen Power",
@@ -17645,6 +18329,9 @@ SpeakStone_QuestTitles = {
 [35298]="Flame On",
 [35317]="The Dark Heart of Oshu'gun",
 [35322]="I See Dead People",
+]==],
+[==[
+
 [35329]="I See Dead People",
 [35330]="The Ritual of Binding",
 [35331]="Called to the Throne",
@@ -17698,6 +18385,9 @@ SpeakStone_QuestTitles = {
 [35434]="The Life Spring",
 [35444]="The Southern Wilds",
 [35450]="The Southern Wilds",
+]==],
+[==[
+
 [35459]="The Southern Wilds",
 [35460]="Attack of the Iron Horde",
 [35462]="Under Siege",
@@ -17731,6 +18421,9 @@ SpeakStone_QuestTitles = {
 [35554]="News from Spires of Arak",
 [35556]="The Secrets of Gorgrond",
 [35557]="The Secrets of Gorgrond",
+]==],
+[==[
+
 [35596]="Feline Friends Forever",
 [35611]="Return to Veil Terokk",
 [35614]="Artificer Romuul",
@@ -17785,6 +18478,9 @@ SpeakStone_QuestTitles = {
 [35706]="Sticky Situation",
 [35707]="Tangleheart",
 [35708]="Tangleheart",
+]==],
+[==[
+
 [35713]="The Tinkertoss Twins",
 [35716]="Sticky Situation",
 [35718]="Back on Track",
@@ -17836,6 +18532,9 @@ SpeakStone_QuestTitles = {
 [35837]="Garrison Campaign: Deep Recon",
 [35838]="The Warlord's Council",
 [35839]="Plans of War",
+]==],
+[==[
+
 [35840]="Intercepting the Orders",
 [35841]="Putting Down the Packleader",
 [35842]="Putting Down the Packleader",
@@ -17871,6 +18570,9 @@ SpeakStone_QuestTitles = {
 [35947]="The Power of Poison",
 [35948]="Proof of Strength: Goren Tooth",
 [35959]="The Power of Poison",
+]==],
+[==[
+
 [35970]="Preservation Capitalization",
 [35972]="Ogre Onslaught",
 [35973]="Brokyo Beatdown",
@@ -17930,6 +18632,9 @@ SpeakStone_QuestTitles = {
 [36092]="Proof of Strength: Ancient Branch",
 [36094]="Proof of Strength: Ancient Branch",
 [36095]="Azuka Bladefury",
+]==],
+[==[
+
 [36096]="Proof of Strength: Ravager Claw",
 [36097]="Proof of Strength: Ravager Claw",
 [36098]="Proof of Strength: Wasp Stinger",
@@ -18003,6 +18708,9 @@ SpeakStone_QuestTitles = {
 [36221]="Entry Fee",
 [36222]="The Champion of Blood",
 [36223]="Leave Every Soldier Behind",
+]==],
+[==[
+
 [36226]="Survey Ashran",
 [36227]="The Road of Glory",
 [36228]="Into The Wilderness",
@@ -18055,6 +18763,9 @@ SpeakStone_QuestTitles = {
 [36344]="Feeding An Army",
 [36345]="Breaking into the Trap Game",
 [36346]="Bigger Trap, Better Rewards",
+]==],
+[==[
+
 [36352]="Locating the Lapidarist",
 [36353]="For Old Times' Sake",
 [36358]="A Father and His Son",
@@ -18098,6 +18809,9 @@ SpeakStone_QuestTitles = {
 [36474]="The Razorbloom",
 [36475]="Stealing the Declaration",
 [36477]="Broken Promises",
+]==],
+[==[
+
 [36481]="Firebird's Challenge",
 [36482]="A Green Ogron?",
 [36483]="Battle Pet Roundup",
@@ -18143,6 +18857,9 @@ SpeakStone_QuestTitles = {
 [36602]="News from Nagrand",
 [36606]="News from Nagrand",
 [36607]="News from Nagrand",
+]==],
+[==[
+
 [36608]="Finding Nat Pagle",
 [36609]="The Great Angler Returns",
 [36611]="A True Draenor Angler",
@@ -18213,6 +18930,9 @@ SpeakStone_QuestTitles = {
 [36711]="Abu'gar",
 [36719]="Into Aegwynn's Retreat",
 [36725]="Pristine Fang-Scarred Frostwolf Axe",
+]==],
+[==[
+
 [36743]="Pristine Frostwolf Ancestry Scrimshaw",
 [36744]="Pristine Wolfskin Snowshoes",
 [36745]="Pristine Warsinger's Drums",
@@ -18274,6 +18994,9 @@ SpeakStone_QuestTitles = {
 [36848]="Ogre Waygates",
 [36861]="Pinchwhistle Gearworks",
 [36862]="Pinchwhistle Gearworks",
+]==],
+[==[
+
 [36864]="Three Feet Under",
 [36870]="Luring Nat",
 [36874]="Warlord of Draenor",
@@ -18352,6 +19075,9 @@ SpeakStone_QuestTitles = {
 [36989]="Clefthoof Training: Darkwing Roc",
 [36990]="Clefthoof Training: Moth of Wrath",
 [36991]="Clefthoof Training: Thundercall",
+]==],
+[==[
+
 [36992]="Clefthoof Training: Ironbore",
 [36993]="Clefthoof Training: Orc Hunters",
 [36994]="Clefthoof Training: The Garn",
@@ -18470,6 +19196,9 @@ SpeakStone_QuestTitles = {
 [37111]="Wolf Training: The Garn",
 [37112]="Rest and Relaxation",
 [37119]="The Headhunter's Harvest",
+]==],
+[==[
+
 [37121]="The Black Claw",
 [37122]="Teeth of a Predator",
 [37123]="The Black Claw",
@@ -18545,6 +19274,9 @@ SpeakStone_QuestTitles = {
 [37243]="An Axe to Grind",
 [37244]="Flamefly Trap",
 [37245]="Whispers in the Darkness",
+]==],
+[==[
+
 [37248]="Mastering the Menagerie",
 [37256]="They Came From the Sea",
 [37257]="Our Very Bones",
@@ -18595,6 +19327,9 @@ SpeakStone_QuestTitles = {
 [37330]="Not Here, Not Now",
 [37331]="Not Here, Not Now",
 [37332]="Fungal Bundle",
+]==],
+[==[
+
 [37416]="Feast of the Spires",
 [37417]="Feast of the Spires",
 [37418]="Fully Armed and Operational",
@@ -18631,6 +19366,9 @@ SpeakStone_QuestTitles = {
 [37494]="Under Cover of Darkness",
 [37496]="Infiltrating Shipwreck Arena",
 [37497]="Trailing the Tidestone",
+]==],
+[==[
+
 [37507]="Boss Whalebelly's in Charge",
 [37510]="Sternfathom's Champion",
 [37511]="Dizzy Sparkshift",
@@ -18668,6 +19406,9 @@ SpeakStone_QuestTitles = {
 [37595]="Your Second Inscription Work Order",
 [37627]="Assault on the Broken Precipice",
 [37628]="Assault on the Broken Precipice",
+]==],
+[==[
+
 [37633]="Assault on Darktide Roost",
 [37634]="Assault on Darktide Roost",
 [37644]="Mastering the Menagerie",
@@ -18698,6 +19439,9 @@ SpeakStone_QuestTitles = {
 [37756]="Walled City: Brackenspore",
 [37757]="Arcane Sanctum: Ko'ragh",
 [37758]="Imperator's Rise: Imperator Mar'gok",
+]==],
+[==[
+
 [37762]="Slagworks: Heart of the Mountain",
 [37763]="The Black Forge: Kromog",
 [37764]="Iron Assembly: Admiral Gar'an",
@@ -18773,6 +19517,9 @@ SpeakStone_QuestTitles = {
 [37883]="Dark Grimoire: The Second Ingredient",
 [37884]="Dark Grimoire: The Final Ingredient",
 [37885]="Dark Grimoire: Breaching the Barrier",
+]==],
+[==[
+
 [37889]="The Invasion of Tanaan",
 [37890]="Obstacle Course",
 [37891]="Assault on Ironhold Harbor",
@@ -18821,6 +19568,9 @@ SpeakStone_QuestTitles = {
 [38008]="The Road of Glory",
 [38014]="Feasting on the Dragon",
 [38015]="On the Brink",
+]==],
+[==[
+
 [38022]="Assault on the Temple of Sha'naar",
 [38035]="A Royal Summons",
 [38036]="Supplies From the Skies",
@@ -18842,6 +19592,9 @@ SpeakStone_QuestTitles = {
 [38108]="Greeting Text Test Case 3",
 [38142]="Archdruid of the Claw",
 [38143]="Awakening the Archdruid",
+]==],
+[==[
+
 [38144]="The Demons Below",
 [38145]="Out of the Dream",
 [38146]="The Chieftain's Beads",
@@ -18883,6 +19636,9 @@ SpeakStone_QuestTitles = {
 [38269]="Friends Above",
 [38270]="Finding the Killer",
 [38271]="Following the Bloody Path",
+]==],
+[==[
+
 [38272]="The Bleeding Hollow",
 [38273]="Spirits of the Bleeding Hollow",
 [38274]="The Eye of Kilrogg",
@@ -18936,6 +19692,9 @@ SpeakStone_QuestTitles = {
 [38396]="A Curious Oddity",
 [38397]="A Curious Oddity",
 [38399]="Fencing the Rose",
+]==],
+[==[
+
 [38402]="The Same, But Different",
 [38404]="The Same, But Different",
 [38405]="To Weather the Storm",
@@ -18989,6 +19748,9 @@ SpeakStone_QuestTitles = {
 [38525]="Part of the Team",
 [38526]="Smith Under Fire",
 [38527]="Nal'ryssa's Technique",
+]==],
+[==[
+
 [38528]="Leystone's Potential",
 [38530]="The Firmament Stone",
 [38531]="Leystone Mastery",
@@ -19053,6 +19815,9 @@ SpeakStone_QuestTitles = {
 [38648]="Black Rook Orders",
 [38649]="Silence in the City",
 [38655]="Root Cause",
+]==],
+[==[
+
 [38656]="Mark of the Demon",
 [38658]="Aid For the Wounded",
 [38660]="Cleansing the Corruption",
@@ -19105,6 +19870,9 @@ SpeakStone_QuestTitles = {
 [38766]="Before We're Overrun",
 [38777]="Leystone Deposit Sample",
 [38778]="Turn the Keys",
+]==],
+[==[
+
 [38784]="Leystone Seam Sample",
 [38785]="Living Leystone Sample",
 [38786]="Where Respect is Due",
@@ -19167,6 +19935,9 @@ SpeakStone_QuestTitles = {
 [38909]="Get to High Ground",
 [38910]="Rocs vs Eagles",
 [38911]="The Rivermane Tribe",
+]==],
+[==[
+
 [38912]="The Bloodtotem Tribe",
 [38913]="The Skyhorn Tribe",
 [38914]="Secrets of Highmountain",
@@ -19241,6 +20012,9 @@ SpeakStone_QuestTitles = {
 [39032]="A Summons from Saylanna",
 [39033]="The Time to Strike",
 [39034]="Emissary of War",
+]==],
+[==[
+
 [39040]="A Call to Battle",
 [39041]="The Arena Calls",
 [39042]="The Very Best",
@@ -19288,6 +20062,9 @@ SpeakStone_QuestTitles = {
 [39153]="Dreadwake's Dilemma",
 [39154]="To Skold-Ashil",
 [39155]="Becoming the Ascendant",
+]==],
+[==[
+
 [39175]="Gems of the Apexis",
 [39176]="Mastery Of Taladite",
 [39177]="Ruined Construct",
@@ -19362,6 +20139,9 @@ SpeakStone_QuestTitles = {
 [39286]="A Gruesome Task",
 [39292]="Ashran Dominance",
 [39294]="Ashran Dominance",
+]==],
+[==[
+
 [39299]="Black Marketeering",
 [39305]="Empty Nest",
 [39313]="Bring the Reinforcements",
@@ -19444,6 +20224,9 @@ SpeakStone_QuestTitles = {
 [39420]="Xavius Event TRACKING",
 [39422]="Shipyard Report",
 [39423]="Shipyard Report",
+]==],
+[==[
+
 [39425]="Stonedark Crystal",
 [39426]="Blood Debt",
 [39427]="The Eagle Spirit's Blessing",
@@ -19496,6 +20279,9 @@ SpeakStone_QuestTitles = {
 [39529]="Tooth and Claw",
 [39530]="The Forgening",
 [39532]="Bringing Down the Iron Horde",
+]==],
+[==[
+
 [39565]="Rumble in the Jungle",
 [39566]="The Search for Knowledge",
 [39567]="Bloodied Blades of Zeth'Gol",
@@ -19548,6 +20334,9 @@ SpeakStone_QuestTitles = {
 [39674]="If At First You Fail, Try Again!",
 [39675]="Equipping Our Fleet",
 [39676]="A True Naval Commander",
+]==],
+[==[
+
 [39680]="Between the Hammer...",
 [39681]="The Properties of Leystone",
 [39682]="Grand Theft Felbat",
@@ -19615,6 +20404,9 @@ SpeakStone_QuestTitles = {
 [39801]="The Splintered Fleet",
 [39803]="The Trials Continue",
 [39804]="Speaking of Bones",
+]==],
+[==[
+
 [39816]="Champion: Thassarian",
 [39817]="The Brimstone's Secret",
 [39818]="Champion: Nazgrim",
@@ -19678,6 +20470,9 @@ SpeakStone_QuestTitles = {
 [39933]="The Card Shark",
 [39934]="Our New Allies",
 [39935]="The Price of Power",
+]==],
+[==[
+
 [39936]="Inscription of the Body",
 [39937]="Opposites Repel",
 [39938]="Containing the Demon Within",
@@ -19774,6 +20569,9 @@ SpeakStone_QuestTitles = {
 [40061]="To Know Your Enemy",
 [40062]="Bulging Nightmare Pod",
 [40063]="Control is Key",
+]==],
+[==[
+
 [40064]="Woody Seed Cluster",
 [40065]="Fjarnsk",
 [40069]="Fledgling Worm Guts",
@@ -19842,6 +20640,9 @@ SpeakStone_QuestTitles = {
 [40189]="Naga Know-How",
 [40190]="Hardening the Hide",
 [40191]="Stamped Stories",
+]==],
+[==[
+
 [40192]="Claw of the Land",
 [40193]="Getting the Kinks Out",
 [40194]="Reclaimed Cargo",
@@ -19912,6 +20713,9 @@ SpeakStone_QuestTitles = {
 [40315]="End of the Line",
 [40318]="Jarl Come Back Now DISABLED",
 [40319]="The Final Ingredient",
+]==],
+[==[
+
 [40320]="Band of Blood Brothers",
 [40321]="Feathersong's Redemption",
 [40324]="Arcane Communion",
@@ -19969,6 +20773,9 @@ SpeakStone_QuestTitles = {
 [40418]="To Tanaan!",
 [40419]="Rescue Mission",
 [40424]="A Desperate Journey",
+]==],
+[==[
+
 [40469]="Final Preparations",
 [40470]="Quality of Life",
 [40495]="Ulthalesh, the Deadwind Harvester",
@@ -20015,6 +20822,9 @@ SpeakStone_QuestTitles = {
 [40569]="The Legend of the Sands",
 [40570]="Into The Heavens",
 [40573]="The Nightmare Lord",
+]==],
+[==[
+
 [40578]="Paying Respects",
 [40579]="Weapons of Legend",
 [40585]="Thus Begins the War",
@@ -20073,6 +20883,9 @@ SpeakStone_QuestTitles = {
 [40694]="One Small Step for Magic",
 [40698]="Purity of Form",
 [40700]="Xalethar",
+]==],
+[==[
+
 [40704]="Champion: Li Li Stormstout",
 [40705]="Priestly Matters",
 [40706]="A Legend You Can Hold",
@@ -20140,6 +20953,9 @@ SpeakStone_QuestTitles = {
 [40827]="Clearing the Tunnels",
 [40828]="Fuel Transfer Worker",
 [40830]="Close Enough",
+]==],
+[==[
+
 [40832]="Call of The Uncrowned",
 [40833]="Mograine's Recruit",
 [40834]="Following the Curse",
@@ -20217,6 +21033,9 @@ SpeakStone_QuestTitles = {
 [40957]="A Strong Right Hand",
 [40958]="Tactical Matters",
 [40959]="The Campaign Begins",
+]==],
+[==[
+
 [40960]="Luminous Pearl",
 [40961]="The Dalaran Fountain",
 [40962]="Dark Waters",
@@ -20288,6 +21107,9 @@ SpeakStone_QuestTitles = {
 [41085]="A Mage's Weapon",
 [41086]="A Peaceful World",
 [41087]="Storm Brew",
+]==],
+[==[
+
 [41094]="Hatchlings of the Talon",
 [41096]="Time is of the Essence",
 [41097]="Shard of Vorgos",
@@ -20365,6 +21187,9 @@ SpeakStone_QuestTitles = {
 [41207]="Supplies Needed: Leystone",
 [41214]="Parts Unknown",
 [41215]="They Become The Hunted",
+]==],
+[==[
+
 [41216]="Survival of the Fittest",
 [41217]="The Future of Gnomeregan",
 [41218]="Meet the High Tinker",
@@ -20411,6 +21236,9 @@ SpeakStone_QuestTitles = {
 [41335]="The Elements Call...",
 [41338]="Work Order: Stonehide Leather",
 [41339]="Supplies Needed: Stonehide Leather",
+]==],
+[==[
+
 [41344]="Work Order: Stormscales",
 [41345]="Supplies Needed: Stormscales",
 [41350]="Work Order: Stonehide Leather",
@@ -20440,6 +21268,9 @@ SpeakStone_QuestTitles = {
 [41467]="The Only Choice We Can Make",
 [41468]="Mistress of the Claw",
 [41469]="Return to Irongrove Retreat",
+]==],
+[==[
+
 [41473]="Redhoof the Ancient",
 [41474]="Fertilizing the Future",
 [41475]="Prongs and Fangs",
@@ -20455,6 +21286,9 @@ SpeakStone_QuestTitles = {
 [41542]="Preparation for the Hunt",
 [41574]="Stolen Thunder",
 [41575]="Felsoul Teleporter Online!",
+]==],
+[==[
+
 [41606]="Finding Brytag",
 [41607]="Taking a Promenade",
 [41618]="The Seawarden",
@@ -20523,6 +21357,9 @@ SpeakStone_QuestTitles = {
 [41708]="Dark Side of the Moon",
 [41709]="Breaking Down the Big Guns",
 [41724]="Heart of the Nightmare",
+]==],
+[==[
+
 [41728]="The Defense of Tian Monastery",
 [41729]="Slowing the Spread",
 [41730]="Desperate Strike",
@@ -20604,6 +21441,9 @@ SpeakStone_QuestTitles = {
 [41852]="No Monk Left Behind",
 [41853]="Zero to Hiro",
 [41854]="Brick By Brick",
+]==],
+[==[
+
 [41863]="Vengeance Will Be Ours",
 [41873]="The Mead Master",
 [41877]="Lady Lunastre",
@@ -20646,6 +21486,9 @@ SpeakStone_QuestTitles = {
 [41966]="House Call",
 [41967]="Out of the Darkness",
 [41981]="Traversing the Heavens",
+]==],
+[==[
+
 [41989]="Blood of My Blood",
 [41993]="Salvation From On High",
 [42000]="Seeker of Truth",
@@ -20704,6 +21547,9 @@ SpeakStone_QuestTitles = {
 [42104]="The Underking Comes",
 [42107]="On the Trail of the Great Worm",
 [42110]="To the Summit!",
+]==],
+[==[
+
 [42114]="The Ritual of Tides",
 [42120]="The Silver Hand",
 [42125]="Dark Whispers",
@@ -20763,12 +21609,18 @@ SpeakStone_QuestTitles = {
 [42233]="Highmountain Tribes",
 [42234]="The Valarjar",
 [42238]="Missing Demon",
+]==],
+[==[
+
 [42244]="Fate of the Queen's Reprisal",
 [42268]="Shipwrecked Sailors",
 [42271]="Their Dying Breaths",
 [42365]="Focusing the Energies",
 [42366]="The Bigger They Are, The Harder They Fel",
 [42367]="Arkethrax",
+]==],
+[==[
+
 [42368]="Quantity Over Quality",
 [42369]="They're Doing it Wrong",
 [42370]="Wanding 101",
@@ -20853,6 +21705,9 @@ SpeakStone_QuestTitles = {
 [42492]="PH: Withered Scenario",
 [42493]="Impending Dooooooom!",
 [42494]="More Than Just A Food Vendor",
+]==],
+[==[
+
 [42501]="Finishing the Job",
 [42502]="No Sanctuary",
 [42503]="Codebreaker",
@@ -20906,6 +21761,9 @@ SpeakStone_QuestTitles = {
 [42618]="Champion: Thorim",
 [42619]="Champion: Hodir",
 [42622]="Ceremonial Drums",
+]==],
+[==[
+
 [42627]="The Unseen Blade",
 [42630]="Bolas Bastion",
 [42634]="Confrontation at the Black Temple",
@@ -20982,6 +21840,9 @@ SpeakStone_QuestTitles = {
 [42749]="Strange Bedfellows",
 [42750]="Dreamcatcher",
 [42751]="Moon Reaver",
+]==],
+[==[
+
 [42752]="Vault of the Wardens: Vault Break-In",
 [42753]="Vault of the Wardens: Vault Break-In",
 [42754]="Jump-Capable",
@@ -21046,6 +21907,9 @@ SpeakStone_QuestTitles = {
 [42868]="The Monkey King's Challenge",
 [42869]="Eternal Vigil",
 [42872]="Securing the Way",
+]==],
+[==[
+
 [42881]="Champion: Lady Liadrin",
 [42882]="The Scarlet Massacre",
 [42883]="All Grell Broke Loose",
@@ -21101,6 +21965,9 @@ SpeakStone_QuestTitles = {
 [43002]="Blessed Blade of the Windseeker",
 [43003]="Return to Janai",
 [43007]="Return to the Chamber of Shadows",
+]==],
+[==[
+
 [43013]="The School of Roguery",
 [43014]="The Big Bad Wolfe",
 [43015]="What Winstone Suggests",
@@ -21111,6 +21978,9 @@ SpeakStone_QuestTitles = {
 [43062]="Further Training",
 [43090]="Ulduar's Oath",
 [43100]="Finding the Scepter",
+]==],
+[==[
+
 [43151]="Making A Trade",
 [43153]="An Eye for a Scepter",
 [43162]="Under the Crooked Tree",
@@ -21132,6 +22002,9 @@ SpeakStone_QuestTitles = {
 [43261]="Champion: Vanessa VanCleef",
 [43262]="Champion: Garona Halforcen",
 [43263]="Growing Power",
+]==],
+[==[
+
 [43264]="Rise, Champions",
 [43265]="Spread the Word",
 [43266]="Recruiting the Troops",
@@ -21194,6 +22067,9 @@ SpeakStone_QuestTitles = {
 [43389]="Unexpected Guests",
 [43390]="Forgotten Shadows",
 [43391]="Secrets of the Void",
+]==],
+[==[
+
 [43392]="Into the Void",
 [43393]="Rising Shadows",
 [43394]="Crossing Legion Lines",
@@ -21255,6 +22131,9 @@ SpeakStone_QuestTitles = {
 [43517]="Darkheart Thicket: Fallen Power",
 [43518]="Tempering Darkness",
 [43519]="Lucid Strength",
+]==],
+[==[
+
 [43520]="The Emerald Nightmare: In Nightmares",
 [43521]="The Emerald Nightmare: Essence of Power",
 [43522]="Essential Consumption",
@@ -21307,6 +22186,9 @@ SpeakStone_QuestTitles = {
 [43643]="Secrets of the Axes",
 [43644]="To the Deeps",
 [43645]="Wavespeaker's Trail",
+]==],
+[==[
+
 [43686]="The Fourth Horseman",
 [43687]="Walking in Shadows",
 [43697]="Warriors of Light",
@@ -21320,6 +22202,9 @@ SpeakStone_QuestTitles = {
 [43724]="Champion: Master Mathias Shaw",
 [43749]="Hitting the Books",
 [43750]="The Call of Battle",
+]==],
+[==[
+
 [43785]="Champion: Arator the Redeemer",
 [43797]="Aiding the Conclave",
 [43806]="The Battle for Broken Shore",
@@ -21364,6 +22249,9 @@ SpeakStone_QuestTitles = {
 [43897]="Sealing Fate: Immense Fortune of Gold",
 [43898]="Preparing to Move",
 [43899]="Steeds of the Damned",
+]==],
+[==[
+
 [43926]="Legion: The Legion Returns",
 [43928]="Aggregates of Anguish",
 [43929]="Vantus Mastery",
@@ -21386,6 +22274,9 @@ SpeakStone_QuestTitles = {
 [44004]="Bringer of the Light",
 [44006]="Your Fullest Potential",
 [44009]="A Falling Star",
+]==],
+[==[
+
 [44034]="Another Worthy Blade",
 [44040]="Vote of Confidence",
 [44041]="The Bloody Truth",
@@ -21427,6 +22318,9 @@ SpeakStone_QuestTitles = {
 [44155]="Searching For Clues",
 [44156]="Another Arcan'dor Closes...",
 [44159]="A Ticket for Marin",
+]==],
+[==[
+
 [44161]="Things Gaardoun Needs",
 [44164]="A Burning Path Through Time",
 [44166]="A Frozen Path Through Time",
@@ -21504,6 +22398,9 @@ SpeakStone_QuestTitles = {
 [44284]="The Emerald Nightmare: Piercing the Veil",
 [44285]="The Emerald Nightmare: Piercing the Veil",
 [44286]="Vault of the Wardens: A Masterpiece of Flesh",
+]==],
+[==[
+
 [44306]="Blessings of the Order",
 [44310]="Thrice the Power",
 [44337]="Goddess Watch Over You",
@@ -21521,6 +22418,9 @@ SpeakStone_QuestTitles = {
 [44412]="Enemies Everywhere",
 [44414]="Felspawns of Lothros",
 [44415]="The Red Axe",
+]==],
+[==[
+
 [44416]="Hunter of Night",
 [44417]="One More Legend",
 [44421]="Anomalous Anomalies",
@@ -21553,6 +22453,9 @@ SpeakStone_QuestTitles = {
 [44498]="Winterhoof Cleansing",
 [44500]="Author! Author!",
 [44543]="The Battle for Broken Shore",
+]==],
+[==[
+
 [44544]="Call of the Earthen Ring",
 [44545]="Pressing the Assault",
 [44546]="Crushing the Crown",
@@ -21587,6 +22490,9 @@ SpeakStone_QuestTitles = {
 [44636]="Building an Army",
 [44663]="In the Blink of an Eye",
 [44667]="Will of the Valarjar",
+]==],
+[==[
+
 [44672]="Ancient Mana",
 [44680]="Leading by Example",
 [44682]="Unparalleled Power",
@@ -21641,6 +22547,9 @@ SpeakStone_QuestTitles = {
 [44787]="The Bonemother",
 [44789]="Holding the Ramparts",
 [44790]="Trial by Demonfire",
+]==],
+[==[
+
 [44800]="Against Magatha's Will",
 [44803]="Return to Karazhan: Master of the House",
 [44814]="Waning Refuge",
@@ -21692,6 +22601,9 @@ SpeakStone_QuestTitles = {
 [44925]="Closing the Eye",
 [44926]="A Familiar Axe to Grind",
 [44927]="Worth Its Weight in Steel",
+]==],
+[==[
+
 [44928]="Something's Not Quite Right...",
 [44930]="Deadmines: Sea'in Red",
 [44931]="REUSE",
@@ -21786,6 +22698,9 @@ SpeakStone_QuestTitles = {
 [45053]="Thief's Instructions",
 [45054]="\"Ancient\" Elven War Orders",
 [45055]="A Taste of Their Own Medicine",
+]==],
+[==[
+
 [45056]="Noressa",
 [45057]="Saving My Head",
 [45059]="Fel Infused Totem Fragment",
@@ -21831,6 +22746,9 @@ SpeakStone_QuestTitles = {
 [45176]="Trial of Valor: The Once and Future Lord of Shadows",
 [45177]="The Nighthold",
 [45182]="Frost: The Twisted Twin",
+]==],
+[==[
+
 [45185]="Message from the Shadows",
 [45187]="Secrets in the Underbelly",
 [45188]="The Wisdom of the Council",
@@ -21870,6 +22788,9 @@ SpeakStone_QuestTitles = {
 [45296]="No Bones About It",
 [45301]="Taking Charge",
 [45304]="Attacking the Darkness",
+]==],
+[==[
+
 [45312]="You Beat the Ball of Meat",
 [45316]="Stabilizing Suramar",
 [45317]="Fighting on All Fronts",
@@ -21915,6 +22836,9 @@ SpeakStone_QuestTitles = {
 [45426]="Nature's Advance",
 [45437]="An Urgent Situation",
 [45438]="Armies of Legionfall [DEPRECATED]",
+]==],
+[==[
+
 [45440]="A Brewing Situation",
 [45441]="Adacic Grubs - REWORK",
 [45442]="Not Felling Well",
@@ -21951,6 +22875,9 @@ SpeakStone_QuestTitles = {
 [45565]="Further Training",
 [45566]="A Knight's Belongings",
 [45567]="My Kingdom for a Horse",
+]==],
+[==[
+
 [45568]="They Stole Excaliberto!",
 [45570]="In Safer Hands",
 [45571]="A Bit of Espionage",
@@ -21978,6 +22905,9 @@ SpeakStone_QuestTitles = {
 [45649]="Mission: Search and Rescue",
 [45650]="Operation Felrage",
 [45652]="A \"Humble\" Request",
+]==],
+[==[
+
 [45706]="The Power of Thousands",
 [45723]="The Crone's Wrath",
 [45724]="Snakes and Stones",
@@ -22023,6 +22953,9 @@ SpeakStone_QuestTitles = {
 [45803]="Avocation of Antonidas",
 [45812]="Assault on Val'sharah",
 [45813]="Where Art Thou, My Sweet",
+]==],
+[==[
+
 [45833]="The Pirate's Bay",
 [45834]="Stolen Souls",
 [45835]="False Orders",
@@ -22059,6 +22992,9 @@ SpeakStone_QuestTitles = {
 [45915]="The Folly of Levia Laurance",
 [45916]="The Acolyte Imperiled",
 [45917]="Following the Scent",
+]==],
+[==[
+
 [45971]="Infernal Phenomena",
 [45972]="The Accursed Thicket",
 [45974]="An Urgent Warning",
@@ -22110,6 +23046,9 @@ SpeakStone_QuestTitles = {
 [46074]="Leather to Legendary",
 [46078]="Holy: The Bradensbrook Investigation",
 [46079]="Aid on the Front Lines",
+]==],
+[==[
+
 [46080]="Quieting the Spirits",
 [46081]="Leather to Legendary",
 [46082]="Shadowsong's Return",
@@ -22146,6 +23085,9 @@ SpeakStone_QuestTitles = {
 [46205]="A Conduit No More",
 [46206]="Whispers of a Frightened World",
 [46207]="The Trial of Rage",
+]==],
+[==[
+
 [46208]="A Godly Invitation",
 [46213]="Crystals Not Included",
 [46235]="Secured Surroundings",
@@ -22199,6 +23141,9 @@ SpeakStone_QuestTitles = {
 [46333]="Livin' on the Ledge",
 [46334]="To Fel and Back",
 [46335]="The Vault of the Tirisgarde",
+]==],
+[==[
+
 [46336]="A Golden Ticket",
 [46337]="Night of the Wilds",
 [46338]="A Creative Solution",
@@ -22216,11 +23161,17 @@ SpeakStone_QuestTitles = {
 [46350]="The Trial of Ban-Lu",
 [46351]="Keep it Secret, Keep it Safe",
 [46353]="Master Who?",
+]==],
+[==[
+
 [46499]="Spiders, Huh?",
 [46501]="Grave Robbin'",
 [46509]="Tomb Raidering",
 [46510]="Ship Graveyard",
 [46511]="We're Treasure Hunters",
+]==],
+[==[
+
 [46666]="The Motherlode",
 [46674]="The Preservation of Nature",
 [46675]="To Track a Demon",
@@ -22252,6 +23203,9 @@ SpeakStone_QuestTitles = {
 [46701]="Hammer of Forgotten Heroes",
 [46705]="Retaliation",
 [46719]="Amal'thazad's Message",
+]==],
+[==[
+
 [46720]="Frozen Memories",
 [46722]="Nothing Up My Sleeve",
 [46723]="Down the Rabbit Hole",
@@ -22309,6 +23263,9 @@ SpeakStone_QuestTitles = {
 [46843]="Return to the Vindicaar",
 [46845]="Vengeance Point",
 [46846]="The Word of Zul",
+]==],
+[==[
+
 [46924]="The Wolf's Tale",
 [46926]="Shakedown",
 [46927]="Punishment of Tal'aman",
@@ -22322,6 +23279,9 @@ SpeakStone_QuestTitles = {
 [46941]="The Path Forward",
 [46946]="To the Forge It Goes...",
 [46957]="Welcome to Zuldazar",
+]==],
+[==[
+
 [47000]="The Council's Call",
 [47002]="The Crown of the Triumvirate",
 [47003]="Restoration: The Bradensbrook Investigation",
@@ -22380,6 +23340,9 @@ SpeakStone_QuestTitles = {
 [47101]="Arkhaan's Prayers",
 [47102]="The Mysterious Missive",
 [47103]="Journey to Nazmir",
+]==],
+[==[
+
 [47104]="Imprisoned Inquisitor",
 [47105]="Into The Darkness",
 [47112]="Lost Souls",
@@ -22415,6 +23378,9 @@ SpeakStone_QuestTitles = {
 [47226]="The Orphaned Hatchling",
 [47228]="Xibalan Ecology",
 [47229]="Bulwark of Torcali",
+]==],
+[==[
+
 [47235]="Scrying for the Eye",
 [47238]="The Seat of the Triumvirate",
 [47241]="The Shadow of Death",
@@ -22458,6 +23424,9 @@ SpeakStone_QuestTitles = {
 [47329]="The Bloodwatcher Legacy",
 [47330]="Whispers of a Frightened World",
 [47332]="Your Next Move",
+]==],
+[==[
+
 [47416]="Shadow of the Triumvirate",
 [47418]="Growing Pains",
 [47422]="Dire Situation",
@@ -22481,6 +23450,9 @@ SpeakStone_QuestTitles = {
 [47485]="The Ashvane Trading Company",
 [47486]="Suspicious Shipments",
 [47487]="Labor Dispute",
+]==],
+[==[
+
 [47488]="Small Haulers",
 [47489]="Stow and Go",
 [47491]="Remnants of the Damned",
@@ -22546,6 +23518,9 @@ SpeakStone_QuestTitles = {
 [47605]="Coins of Air",
 [47606]="Loyalty Is Its Own Reward",
 [47607]="High Fash-Djinn",
+]==],
+[==[
+
 [47621]="A True Loa Feast",
 [47622]="A Magical Glow",
 [47623]="The Last Witch Doctor of Krag'wa",
@@ -22591,6 +23566,9 @@ SpeakStone_QuestTitles = {
 [47741]="To Sacrifice a Loa",
 [47742]="Zul's Mutiny",
 [47743]="The Child of Light and Shadow",
+]==],
+[==[
+
 [47744]="Smoke, Meat, and Pretty Flowers",
 [47745]="Yeah, Definitely for the Kids",
 [47746]="Holing Up",
@@ -22620,6 +23598,9 @@ SpeakStone_QuestTitles = {
 [47868]="The Necropolis",
 [47870]="Dead Men Tell No Tales",
 [47871]="Seafaring Necessities",
+]==],
+[==[
+
 [47873]="The Captain's Cache",
 [47874]="Clearing the Fog",
 [47880]="A Tribute for Death",
@@ -22672,6 +23653,9 @@ SpeakStone_QuestTitles = {
 [47994]="Forming a Bond",
 [47995]="Overt Ops",
 [47998]="Killing Cannibals",
+]==],
+[==[
+
 [48002]="Limited Supplies",
 [48003]="The Lord's Behest",
 [48004]="Beginner Equitation",
@@ -22727,6 +23711,9 @@ SpeakStone_QuestTitles = {
 [48110]="In Case of Ambush",
 [48111]="Trial by Superstition",
 [48113]="A Pungent Solution",
+]==],
+[==[
+
 [48165]="Harmful If Swallowed",
 [48170]="Once Bitten, Twice Shy",
 [48171]="The Curse of Fletcher's Hollow",
@@ -22748,6 +23735,9 @@ SpeakStone_QuestTitles = {
 [48203]="The Burning Throne",
 [48230]="Fragment of the Past",
 [48231]="The Seat of the Triumvirate: Armor of the Triumvirate",
+]==],
+[==[
+
 [48261]="The Power to Reforge",
 [48271]="Recovering the Pieces",
 [48272]="Visions of Fear",
@@ -22800,6 +23790,9 @@ SpeakStone_QuestTitles = {
 [48372]="Eldritch Invocations",
 [48373]="Work Order: Lightweave Cloth",
 [48374]="Supplies Needed: Lightweave Cloth",
+]==],
+[==[
+
 [48395]="Whispers from the Shadows",
 [48399]="A Dark (Iron) Tide",
 [48400]="Grand Theft Telemancy",
@@ -22847,6 +23840,9 @@ SpeakStone_QuestTitles = {
 [48505]="Lovesick and Lost",
 [48506]="The Hand of Fate",
 [48507]="The Hand of Fate",
+]==],
+[==[
+
 [48513]="Invasion Point Offensive",
 [48515]="Silver Blades",
 [48516]="Toxic Community",
@@ -22904,6 +23900,9 @@ SpeakStone_QuestTitles = {
 [48631]="Securing Krokuun",
 [48632]="Void Extract",
 [48639]="Army of the Light",
+]==],
+[==[
+
 [48641]="Armies of Legionfall",
 [48642]="Argussian Reach",
 [48653]="A Bejeweled Prison",
@@ -22938,6 +23937,9 @@ SpeakStone_QuestTitles = {
 [48765]="Aromatic Pollen - Rank 2 Unlock",
 [48766]="Aromatic Pollen - Rank 3 Unlock",
 [48767]="Seams Familiar",
+]==],
+[==[
+
 [48768]="Brined Justice",
 [48769]="Gathering Mementos",
 [48770]="Three Sheets to the Wind",
@@ -22986,6 +23988,9 @@ SpeakStone_QuestTitles = {
 [48890]="How to Be a Blood Troll",
 [48894]="Trial of Truth",
 [48895]="The Perfect Offering",
+]==],
+[==[
+
 [48896]="Knowledge of the Past",
 [48897]="The Bargain is Struck",
 [48898]="Lucky Charm",
@@ -23046,6 +24051,9 @@ SpeakStone_QuestTitles = {
 [49013]="A Jolt of Power",
 [49014]="The Burning Throne",
 [49015]="Antorus, the Burning Throne: The Death of a Titan",
+]==],
+[==[
+
 [49027]="Targets of Opportunity: Terminus",
 [49028]="A Sweater for Rupert",
 [49029]="Invasion of Space",
@@ -23096,6 +24104,9 @@ SpeakStone_QuestTitles = {
 [49147]="Show of Strength",
 [49148]="Crumbling Apart",
 [49149]="Embrace the Voodoo",
+]==],
+[==[
+
 [49160]="Torga's Eternal Return",
 [49178]="My Favorite Things",
 [49181]="Glimmering Locket",
@@ -23124,6 +24135,9 @@ SpeakStone_QuestTitles = {
 [49274]="Morgrum's Survey",
 [49276]="The Thrill of Exploration",
 [49278]="Spiritual Restoration",
+]==],
+[==[
+
 [49282]="Morgrum's Extended Survey",
 [49283]="Who Seeks the Seekers?",
 [49284]="Perfect Tidings",
@@ -23168,6 +24182,9 @@ SpeakStone_QuestTitles = {
 [49404]="Fairwind's \"Friends\"",
 [49405]="Defenders of Daelin's Gate",
 [49407]="Trixie Business",
+]==],
+[==[
+
 [49409]="Missing Treasure!",
 [49412]="Helping Henry",
 [49417]="Roughneck Riders",
@@ -23226,6 +24243,9 @@ SpeakStone_QuestTitles = {
 [49533]="Warchief's Command: Howling Fjord!",
 [49534]="Warchief's Command: Zul'Drak!",
 [49535]="Warchief's Command: Sholazar Basin!",
+]==],
+[==[
+
 [49536]="Warchief's Command: Storm Peaks!",
 [49537]="Warchief's Command: Icecrown!",
 [49538]="Warchief's Command: Jade Forest!",
@@ -23291,6 +24311,9 @@ SpeakStone_QuestTitles = {
 [49661]="Locally Sourced Eggs",
 [49662]="The Missing Key",
 [49663]="False Prophecies",
+]==],
+[==[
+
 [49664]="Allies in Anarchy",
 [49665]="Ready to Riot",
 [49666]="Make Them Fear Us",
@@ -23356,6 +24379,9 @@ SpeakStone_QuestTitles = {
 [49788]="For the Alliance",
 [49789]="The Pledge",
 [49791]="Lost, Not Forgotten",
+]==],
+[==[
+
 [49792]="Bound and Oppressed",
 [49793]="Means to an End",
 [49794]="The Rising Tide",
@@ -23410,6 +24436,9 @@ SpeakStone_QuestTitles = {
 [49908]="Back to Brennadam",
 [49917]="Kaja'mite? Kaja'must!",
 [49919]="Kaja'mite Ore Bust",
+]==],
+[==[
+
 [49920]="Gorilla Warfare",
 [49922]="King Da'ka",
 [49926]="The Road to Corlain",
@@ -23464,6 +24493,9 @@ SpeakStone_QuestTitles = {
 [50044]="Archaeological Efficiency",
 [50046]="It's a Sabotage",
 [50047]="Free Samples",
+]==],
+[==[
+
 [50048]="The Seething Shore",
 [50049]="The Speaker's Perspective",
 [50052]="No Spies Allowed",
@@ -23535,6 +24567,9 @@ SpeakStone_QuestTitles = {
 [50173]="Precious Metals",
 [50174]="All Wrapped Up",
 [50175]="An Eight-Legged Curse",
+]==],
+[==[
+
 [50177]="Hold The Barricade!",
 [50195]="Bilgemaul's Brigade",
 [50226]="The Source of Power",
@@ -23574,6 +24609,9 @@ SpeakStone_QuestTitles = {
 [50297]="The Head of Her Enemy",
 [50300]="The Speaker's Call",
 [50303]="Stranger in a Strange Land",
+]==],
+[==[
+
 [50305]="Stranger in a Strange Land",
 [50306]="Odds and Ends",
 [50313]="Stranger in a Strange Land",
@@ -23635,6 +24673,9 @@ SpeakStone_QuestTitles = {
 [50412]="Back to the Nest",
 [50417]="Ruin Has Come",
 [50418]="Deadliest Cache: Sink and Swim",
+]==],
+[==[
+
 [50432]="Titanic Innovation",
 [50433]="Zanchuli Disbanded",
 [50444]="Taking the Loa Road",
@@ -23668,6 +24709,9 @@ SpeakStone_QuestTitles = {
 [50550]="The Fall of Emperor Korthek",
 [50551]="Temple of Sethraliss: Avatar of the Loa",
 [50553]="Back to the Lab",
+]==],
+[==[
+
 [50561]="Sulthis' Stone",
 [50562]="Champions of Azeroth",
 [50573]="Message from the Management",
@@ -23717,6 +24761,9 @@ SpeakStone_QuestTitles = {
 [50674]="Two-Faced Pirate Scum",
 [50675]="Treasure Hunting",
 [50679]="Piercing the Shield",
+]==],
+[==[
+
 [50690]="A Flickering of Hope",
 [50691]="Not On Our Payroll",
 [50694]="A Bloody Mess",
@@ -23786,6 +24833,9 @@ SpeakStone_QuestTitles = {
 [50810]="Break 'Em Out",
 [50812]="Awakened Elements",
 [50814]="A Horrible Place",
+]==],
+[==[
+
 [50817]="A Charming Tail",
 [50818]="A Lost Flute",
 [50823]="Ripe for the Picking",
@@ -23824,6 +24874,9 @@ SpeakStone_QuestTitles = {
 [50940]="Wisdom of the Wingless",
 [50942]="Dress for the Slide, Not the Ride",
 [50943]="The Joy of Flight",
+]==],
+[==[
+
 [50944]="Down, But Not Out",
 [50953]="Greenstalker",
 [50954]="Zandalar Forever!",
@@ -23924,6 +24977,9 @@ SpeakStone_QuestTitles = {
 [51069]="WANTED: Darkspeaker Jo'la",
 [51070]="Raiding the Boulderfist",
 [51071]="WANTED: Sabertusk Empress",
+]==],
+[==[
+
 [51072]="WANTED: Prime Thumpknuckle",
 [51078]="Azerite Madness",
 [51082]="Iron Stores",
@@ -23962,6 +25018,9 @@ SpeakStone_QuestTitles = {
 [51192]="A Lack of Surplus",
 [51193]="That One's Mine",
 [51199]="The Glory of the Hunt",
+]==],
+[==[
+
 [51200]="The Black Sheep",
 [51201]="The Troll's Tale",
 [51203]="Cry Wolf",
@@ -24009,6 +25068,9 @@ SpeakStone_QuestTitles = {
 [51314]="Grain Drain",
 [51319]="The Final Ascent",
 [51320]="Sealed Fate",
+]==],
+[==[
+
 [51331]="Mole Machinations",
 [51332]="A Trip Across the Ocean",
 [51335]="Cookies and Cream",
@@ -24077,6 +25139,9 @@ SpeakStone_QuestTitles = {
 [51448]="Learn From the Best",
 [51451]="Disgustingly Damp Flower",
 [51452]="Pollen Punching",
+]==],
+[==[
+
 [51464]="Here In Spirit",
 [51465]="A Load of Scrap",
 [51472]="Life Preserver",
@@ -24133,6 +25198,9 @@ SpeakStone_QuestTitles = {
 [51574]="Freshly Squeezed",
 [51575]="Lost But Not Forgotten",
 [51582]="Make it Mildenhall",
+]==],
+[==[
+
 [51587]="Onward!",
 [51589]="Breaking Kul Tiran Will",
 [51590]="Into the Heart of Tiragarde",
@@ -24159,6 +25227,9 @@ SpeakStone_QuestTitles = {
 [51691]="Almost Worth Saving",
 [51696]="Reclaiming What's Ours",
 [51711]="Having a Blast",
+]==],
+[==[
+
 [51712]="Eye for an Eye",
 [51714]="Mission from the King",
 [51715]="War of Shadows",
@@ -24198,6 +25269,9 @@ SpeakStone_QuestTitles = {
 [51829]="Ranah's Wrench",
 [51830]="Zelling's Potential",
 [51837]="Whatever Will Be",
+]==],
+[==[
+
 [51845]="Storm's End",
 [51870]="Island Expedition",
 [51881]="The Mine Sweeper",
@@ -24224,6 +25298,9 @@ SpeakStone_QuestTitles = {
 [51964]="Insufferable Bloodsuckers",
 [51965]="Lending a Hand",
 [51967]="Return to Boralus",
+]==],
+[==[
+
 [51968]="Return to Boralus",
 [51969]="Return to Boralus",
 [51971]="An Exquisite Brooch",
@@ -24285,6 +25362,9 @@ SpeakStone_QuestTitles = {
 [52073]="Petitioning Krag'wa",
 [52074]="Deliverance",
 [52075]="Boned",
+]==],
+[==[
+
 [52113]="Vol'jin, Son of Sen'jin",
 [52114]="Honoring a True Leader",
 [52116]="A Soft Glow",
@@ -24338,6 +25418,9 @@ SpeakStone_QuestTitles = {
 [52221]="Mission Report: Stonefist Watch",
 [52222]="Stonefist Watch",
 [52223]="Brinepinch",
+]==],
+[==[
+
 [52224]="Ivory Handled Dagger",
 [52225]="In Pursuit of Fashion",
 [52226]="Turtle Soup",
@@ -24401,6 +25484,9 @@ SpeakStone_QuestTitles = {
 [52349]="Work Order: Loa Loaf",
 [52350]="Work Order: Swamp Fish 'n Chips",
 [52351]="Work Order: Spiced Snapper",
+]==],
+[==[
+
 [52353]="Work Order: Enchant Ring - Seal of Haste",
 [52354]="Work Order: Enchant Ring - Seal of Mastery",
 [52355]="Work Order: Enchant Weapon - Coastal Surge",
@@ -24496,6 +25582,9 @@ SpeakStone_QuestTitles = {
 [52477]="WANTED: Ayame",
 [52478]="Mission Report: Hillcrest Pasture",
 [52479]="Hillcrest Pasture",
+]==],
+[==[
+
 [52480]="WANTED: Ayame",
 [52481]="Of Myth and Fable",
 [52482]="The Old Bear",
@@ -24521,7 +25610,13 @@ SpeakStone_QuestTitles = {
 [52512]="Fate's End",
 [52513]="Lost in Darkness",
 [52544]="The War Cache",
+]==],
+[==[
+
 [52654]="The War Campaign",
+]==],
+[==[
+
 [52746]="The War Cache",
 [52748]="Eyes on the Skies",
 [52749]="The War Campaign",
@@ -24565,6 +25660,9 @@ SpeakStone_QuestTitles = {
 [52855]="Alchemy is an Inexact Science",
 [52857]="Held For Observation",
 [52861]="Champion: Lilian Voss",
+]==],
+[==[
+
 [52876]="WANTED: War Gore",
 [52886]="Mission Report: Verdant Hollow",
 [52888]="Verdant Hollow",
@@ -24601,6 +25699,9 @@ SpeakStone_QuestTitles = {
 [52983]="I Want It All",
 [52984]="I Want It All",
 [52990]="Return to the Harbor",
+]==],
+[==[
+
 [53003]="A Cycle of Hatred",
 [53006]="Mission Report: Grimwatt's Crash",
 [53007]="Grimwatt's Crash",
@@ -24657,6 +25758,9 @@ SpeakStone_QuestTitles = {
 [53105]="Misplaced Faith",
 [53109]="House Waycrest",
 [53110]="The High Thornspeaker",
+]==],
+[==[
+
 [53121]="Siege of Boralus",
 [53122]="A Season for Celebration",
 [53125]="Mission Report: Into The Wicker",
@@ -24748,6 +25852,9 @@ SpeakStone_QuestTitles = {
 [53245]="Arathi Donations: Monel-Hardened Hoofplates",
 [53246]="Arathi Donations: Monel-Hardened Stirrups",
 [53247]="Arathi Donations: Battle Flag: Spirit of Freedom",
+]==],
+[==[
+
 [53248]="Arathi Donations: Battle Flag: Phalanx Defense",
 [53249]="Arathi Donations: Tidespray Linen",
 [53250]="Arathi Donations: War-Scroll of Fortitude",
@@ -24808,6 +25915,9 @@ SpeakStone_QuestTitles = {
 [53370]="Battle for Azeroth: Hour of Reckoning",
 [53371]="Let's Bee Friends",
 [53372]="Battle for Azeroth: Hour of Reckoning",
+]==],
+[==[
+
 [53405]="Unlocking the Heart's Potential",
 [53406]="The Chamber of Heart",
 [53414]="Warfront: The Battle for Stromgarde",
@@ -24864,6 +25974,9 @@ SpeakStone_QuestTitles = {
 [53496]="Conquest's Reward",
 [53500]="Stranger in a Strange Land",
 [53502]="Stranger in a Strange Land",
+]==],
+[==[
+
 [53550]="A Change in Leadership",
 [53551]="Elves in the Machine",
 [53566]="Dark Iron Dwarves",
@@ -24881,6 +25994,9 @@ SpeakStone_QuestTitles = {
 [53621]="No Horde Allowed",
 [53622]="Defending Lor'danel",
 [53627]="A Gift of Azerite",
+]==],
+[==[
+
 [53665]="Ready for Battle",
 [53666]="Armor Up!",
 [53667]="Welcome to the Workshop",
@@ -24907,6 +26023,9 @@ SpeakStone_QuestTitles = {
 [53736]="Lament of the Highborne",
 [53737]="The Day Hope Died",
 [53738]="Defense of Quel'Danas",
+]==],
+[==[
+
 [53760]="Unintended Consequences",
 [53761]="The Pirate's Treasure",
 [53762]="The Tempest Crown",
@@ -24986,6 +26105,9 @@ SpeakStone_QuestTitles = {
 [53883]="Shores of Zuldazar",
 [53885]="Isolated Victory",
 [53887]="War Marches On",
+]==],
+[==[
+
 [53888]="To Anglepoint",
 [53889]="A Declaration of Intent",
 [53890]="New Allies, New Problems",
@@ -25088,6 +26210,9 @@ SpeakStone_QuestTitles = {
 [54009]="Killing on the Side",
 [54012]="Fortunate Souls",
 [54015]="In Deep",
+]==],
+[==[
+
 [54018]="Descent",
 [54021]="The First Arcanist",
 [54022]="Mekkatorque's Battle Plans",
@@ -25173,6 +26298,9 @@ SpeakStone_QuestTitles = {
 [54139]="War Is Here",
 [54140]="Ride of the Zandalari",
 [54141]="The Azsharan Medallion",
+]==],
+[==[
+
 [54144]="Orders from Azshara",
 [54145]="The Loa of Death",
 [54146]="Strong New Allies",
@@ -25234,6 +26362,9 @@ SpeakStone_QuestTitles = {
 [54269]="None Shall Escape",
 [54270]="Breaking Mirrors",
 [54271]="Telaamon's Purge",
+]==],
+[==[
+
 [54275]="Parting Mists",
 [54276]="Trouble in Gnomeregan",
 [54280]="Fly Out to Meet Them",
@@ -25316,6 +26447,9 @@ SpeakStone_QuestTitles = {
 [54394]="Darkshore Donations: Stringy Loins",
 [54395]="Darkshore Donations: Seasoned Steak and Potatoes",
 [54396]="Darkshore Donations: Wild Berry Bread",
+]==],
+[==[
+
 [54402]="Shifting Gears",
 [54404]="Dark Iron Machinations",
 [54407]="Lurking in the Swamp",
@@ -25357,6 +26491,9 @@ SpeakStone_QuestTitles = {
 [54510]="Mischief Managed",
 [54518]="Zero Zeppelins",
 [54519]="Squad Goals",
+]==],
+[==[
+
 [54559]="Free Plumeria!",
 [54576]="Gnomeregan's Finest",
 [54577]="Shadowed Halls and Dusty Cogs",
@@ -25394,6 +26531,9 @@ SpeakStone_QuestTitles = {
 [54652]="The War Chest",
 [54654]="An Explosive Situation",
 [54655]="Lumbering Along",
+]==],
+[==[
+
 [54656]="Darkshore Recruits",
 [54657]="Arms and Armor",
 [54658]="The Altar of Storms",
@@ -25438,6 +26578,9 @@ SpeakStone_QuestTitles = {
 [54765]="Thank Your Guide",
 [54766]="Answer the Call",
 [54781]="What's For Lunch?",
+]==],
+[==[
+
 [54787]="Masking For a Friend",
 [54843]="Remaining Threats",
 [54844]="Tapping the Breach",
@@ -25452,6 +26595,9 @@ SpeakStone_QuestTitles = {
 [54902]="Conquest's Reward",
 [54903]="Conquest's Reward",
 [54904]="Conquest's Reward",
+]==],
+[==[
+
 [54913]="Spark of Genius",
 [54915]="Telemetry Online",
 [54916]="The Huntsman's Creed",
@@ -25530,6 +26676,9 @@ SpeakStone_QuestTitles = {
 [55034]="Under False Colors",
 [55036]="A Terrible Place",
 [55039]="The Master Shipwright",
+]==],
+[==[
+
 [55040]="Looking Inside",
 [55043]="Fish Tales and Distant Sails",
 [55044]="Don't Shoot the Messenger",
@@ -25597,6 +26746,9 @@ SpeakStone_QuestTitles = {
 [55142]="For the Alliance",
 [55146]="Stranger in a Strange Land",
 [55153]="Collaborative Construction",
+]==],
+[==[
+
 [55171]="Spy Versus Spy",
 [55173]="Northbound",
 [55174]="Cooking Meat",
@@ -25648,6 +26800,9 @@ SpeakStone_QuestTitles = {
 [55253]="A Show of Faith",
 [55254]="An Unending Sleep",
 [55258]="Sleep, Eat, Repeat",
+]==],
+[==[
+
 [55298]="Fishing For Something Bigger",
 [55299]="Bottom Feeding Stinkfish",
 [55305]="Bolted Steelhead",
@@ -25706,6 +26861,9 @@ SpeakStone_QuestTitles = {
 [55398]="The Long Awake",
 [55400]="Take My Hand",
 [55407]="Calming the Spine",
+]==],
+[==[
+
 [55424]="Aspirant Elynna",
 [55425]="Dominating the Indomitable",
 [55426]="What Will It Grow?",
@@ -25777,6 +26935,9 @@ SpeakStone_QuestTitles = {
 [55533]="MOTHER Knows Best",
 [55534]="Rustbolt Gramophone",
 [55535]="The Tipsy Tinkerer",
+]==],
+[==[
+
 [55558]="A Bolt Hole",
 [55560]="Utama's Vengeance",
 [55561]="What Remains of Zin-Azshari",
@@ -25841,6 +27002,9 @@ SpeakStone_QuestTitles = {
 [55665]="The Dark Garden",
 [55669]="Encrypted Radio Receiver TBD",
 [55672]="A Historical Mess",
+]==],
+[==[
+
 [55681]="Crab Marks The Spot",
 [55683]="Forgotten Memories",
 [55685]="We Come in Peace... and Profit",
@@ -25916,6 +27080,9 @@ SpeakStone_QuestTitles = {
 [55798]="Wander Not Alone",
 [55799]="The Tide Turns",
 [55801]="Requisition: We Need It All",
+]==],
+[==[
+
 [55813]="Aim High",
 [55815]="Other Interests",
 [55816]="The Other Place",
@@ -25967,6 +27134,9 @@ SpeakStone_QuestTitles = {
 [55885]="Rico's Rescue",
 [55901]="Rustbolt Rebellion",
 [55905]="Abduction Reduction",
+]==],
+[==[
+
 [55937]="Clearing Out the Cache",
 [55965]="Westward Bound",
 [55967]="Sating Snapdragons",
@@ -26004,6 +27174,9 @@ SpeakStone_QuestTitles = {
 [56049]="Deck 'Em",
 [56053]="The Final Act",
 [56063]="Dark Tides",
+]==],
+[==[
+
 [56064]="Assault: The Black Empire",
 [56070]="Vengeance for the Venthyr",
 [56071]="De-Synced Vibro Blade",
@@ -26074,6 +27247,9 @@ SpeakStone_QuestTitles = {
 [56189]="On the Trail of the Black Prince",
 [56190]="Save Ebonhorn",
 [56191]="Blueprint: TK32[DNT]",
+]==],
+[==[
+
 [56192]="Blueprint: TK33[DNT]",
 [56193]="Blueprint: TK34[DNT]",
 [56194]="Blueprint: TK35[DNT]",
@@ -26146,6 +27322,9 @@ SpeakStone_QuestTitles = {
 [56315]="They Made Their Choice",
 [56316]="They Made Their Choice",
 [56319]="The Quickcharge Contract",
+]==],
+[==[
+
 [56320]="Your First Charge is Free!",
 [56321]="Saving Corin",
 [56322]="Contained Alemental",
@@ -26211,6 +27390,9 @@ SpeakStone_QuestTitles = {
 [56445]="Wiggletail's Poking Fork",
 [56446]="Leathery Venom Gland",
 [56447]="Half-Digested Deepcoral Pod",
+]==],
+[==[
+
 [56448]="Molted Spineshell",
 [56449]="Pearlescent Shell",
 [56450]="Eel Jelly",
@@ -26283,6 +27465,9 @@ SpeakStone_QuestTitles = {
 [56573]="Certified Pre-Owned",
 [56574]="Reflections in Amber",
 [56575]="Once More Into Kor'vess",
+]==],
+[==[
+
 [56576]="Aqir Extermination",
 [56577]="Crippling the Hive",
 [56578]="Rotten at the Roots",
@@ -26302,6 +27487,9 @@ SpeakStone_QuestTitles = {
 [56648]="Call to Arms: Nazjatar",
 [56649]="Call to Arms: Mechagon",
 [56650]="Call to Arms: Mechagon",
+]==],
+[==[
+
 [56714]="Contained Alemental",
 [56715]="Hozen Totem",
 [56716]="Direbrew Cog",
@@ -26387,6 +27575,9 @@ SpeakStone_QuestTitles = {
 [56826]="Work Order: Enchant Weapon - Force Multiplier",
 [56827]="Work Order: Enchant Weapon - Naga Hide",
 [56829]="Bottom Feeders",
+]==],
+[==[
+
 [56833]="Leaders of the Horde",
 [56839]="Killclaw the Terrible",
 [56842]="Lunar Preservation",
@@ -26400,6 +27591,9 @@ SpeakStone_QuestTitles = {
 [56909]="Paint Bottle: Electric Blue",
 [56942]="On The Road Again",
 [56955]="Rebels on the Road",
+]==],
+[==[
+
 [56978]="To Darkhaven",
 [56979]="Saving the Siege",
 [56980]="Already Among Us",
@@ -26442,6 +27636,9 @@ SpeakStone_QuestTitles = {
 [57079]="Beat The Crapopolis Outta Him!",
 [57080]="A Fitting Reward",
 [57086]="Legacy of the Mad Mage",
+]==],
+[==[
+
 [57088]="This Ain't Mine",
 [57090]="Saving the Siege",
 [57091]="Already Among Us",
@@ -26495,6 +27692,9 @@ SpeakStone_QuestTitles = {
 [57198]="Sense of Obligation",
 [57205]="A Few Bumps Along the Way",
 [57207]="Lysonia's Plan",
+]==],
+[==[
+
 [57220]="Power Protocol Initiation",
 [57221]="Re-Origination",
 [57222]="Investigating the Halls",
@@ -26542,6 +27742,9 @@ SpeakStone_QuestTitles = {
 [57324]="Sail With the Tide",
 [57326]="Prototypes for Profit",
 [57327]="Prototypes for Inspiration",
+]==],
+[==[
+
 [57362]="Deeper Into the Darkness",
 [57373]="Descending Into Madness",
 [57374]="Into the Darkest Depths",
@@ -26588,6 +27791,9 @@ SpeakStone_QuestTitles = {
 [57466]="[REUSE]",
 [57470]="An Abominable Discovery",
 [57471]="It's a Dirty Job",
+]==],
+[==[
+
 [57473]="Prized Possession",
 [57474]="Dredger Duty",
 [57475]="The Mantle Returned",
@@ -26634,6 +27840,9 @@ SpeakStone_QuestTitles = {
 [57571]="Moving Mirrors",
 [57583]="Through the Veil",
 [57584]="A Fate Most Noble",
+]==],
+[==[
+
 [57634]="Bring Your Own",
 [57636]="Pride of Place",
 [57637]="Disturbance Detected: Firelands",
@@ -26679,6 +27888,9 @@ SpeakStone_QuestTitles = {
 [57721]="Spoils of War",
 [57724]="Securing Sinfall",
 [57727]="Stonevigil Unrest",
+]==],
+[==[
+
 [57728]="Assault: The Endless Swarm",
 [57729]="To the Estate",
 [57737]="Ramkahen Rescue",
@@ -26718,6 +27930,9 @@ SpeakStone_QuestTitles = {
 [57818]="Nothing Goes to Waste",
 [57824]="Collection Day",
 [57825]="Delivery for Guardian Kota",
+]==],
+[==[
+
 [57860]="How to Become Forsworn",
 [57861]="Just Act Natural",
 [57865]="Ages-Echoing Wisdom",
@@ -26802,6 +28017,9 @@ SpeakStone_QuestTitles = {
 [57979]="Offensive Behavior",
 [57982]="Breaking Down Barriers",
 [57983]="Archon Save Us",
+]==],
+[==[
+
 [57984]="The Ones in Charge",
 [57985]="Give Them a Hand",
 [57986]="A Burden Worth Bearing",
@@ -26843,6 +28061,9 @@ SpeakStone_QuestTitles = {
 [58095]="Theater of Pain: Help Wanted",
 [58103]="Pride or Unit",
 [58104]="Show, Don't Tell",
+]==],
+[==[
+
 [58122]="For the Horde",
 [58124]="Stranger in a Strange Land",
 [58146]="For the Alliance",
@@ -26889,6 +28110,9 @@ SpeakStone_QuestTitles = {
 [58237]="Cleansing Uldum",
 [58238]="Lost and Tormented",
 [58239]="Lessons in Brigandry",
+]==],
+[==[
+
 [58260]="Queens And Future Kings",
 [58264]="Wake Up, Get Up, Get Out There",
 [58265]="Blooming Villains",
@@ -26930,6 +28154,9 @@ SpeakStone_QuestTitles = {
 [58348]="Conquest's Reward",
 [58351]="The Hills Have Eyes",
 [58352]="Conquest's Reward",
+]==],
+[==[
+
 [58372]="Lead the Way",
 [58373]="Ny'alotha: MOTHER's Guidance",
 [58374]="Ny'alotha: MOTHER's Guidance",
@@ -27004,6 +28231,9 @@ SpeakStone_QuestTitles = {
 [58487]="Plunder the Plunderers",
 [58488]="Go for the Heart",
 [58490]="Deadly Reminder",
+]==],
+[==[
+
 [58496]="An Unwelcome Advisor",
 [58498]="Return of the Warrior King",
 [58502]="Where the Heart Is",
@@ -27060,6 +28290,9 @@ SpeakStone_QuestTitles = {
 [58621]="Repeat After Me",
 [58622]="Secrets Among the Shelves",
 [58623]="A Complete Set",
+]==],
+[==[
+
 [58624]="Pauldrons of Imperium",
 [58625]="Connecting the Dots",
 [58630]="Crown of the Harvesters",
@@ -27110,6 +28343,9 @@ SpeakStone_QuestTitles = {
 [58741]="Cutting Stone",
 [58750]="Take the Bull by the Horns",
 [58751]="A Common Peril",
+]==],
+[==[
+
 [58754]="Champions of the Swarm",
 [58755]="Stashed Supplies",
 [58756]="Dread Menders",
@@ -27195,6 +28431,9 @@ SpeakStone_QuestTitles = {
 [58876]="Lost Flight",
 [58877]="Death's Power Grows",
 [58879]="Alpaca It Up",
+]==],
+[==[
+
 [58887]="Alpaca It In",
 [58900]="A Sure Bet",
 [58902]="Defender of Azeroth",
@@ -27243,6 +28482,9 @@ SpeakStone_QuestTitles = {
 [59000]="Elements of Corruption",
 [59002]="A Shaman's Duty",
 [59004]="Splash Damage",
+]==],
+[==[
+
 [59008]="Spriggan Snares",
 [59009]="Her Rightful Place",
 [59011]="In Death We Are Truly Tested",
@@ -27267,6 +28509,9 @@ SpeakStone_QuestTitles = {
 [59120]="Renny the Vulpin",
 [59126]="Supply Chain",
 [59130]="The House of Plagues",
+]==],
+[==[
+
 [59147]="The Hand of Purification",
 [59171]="Prey Upon Them",
 [59172]="War is Deception",
@@ -27300,6 +28545,9 @@ SpeakStone_QuestTitles = {
 [59258]="Home of the Tirnenn",
 [59262]="Broken Wings",
 [59263]="Feathers of Flight",
+]==],
+[==[
+
 [59265]="Prying Eyes",
 [59291]="Conquest's Reward",
 [59292]="Conquest's Reward",
@@ -27327,9 +28575,15 @@ SpeakStone_QuestTitles = {
 [59354]="The Best Way to Use Sheep",
 [59355]="A Hunter's Trap",
 [59356]="Hunting the Stalker",
+]==],
+[==[
+
 [59426]="Your Personal Assistant",
 [59427]="We Need More Power",
 [59430]="A Plague on Your House",
+]==],
+[==[
+
 [59520]="Plaguefall: Knee Deep In It",
 [59554]="A Fine Journey",
 [59555]="Enemy at the Door",
@@ -27360,6 +28614,9 @@ SpeakStone_QuestTitles = {
 [59642]="Pulling Hairs",
 [59644]="Blinded By The Light",
 [59645]="Death Rains",
+]==],
+[==[
+
 [59648]="Peace by Piece",
 [59650]="No Hesitation, No Surrender",
 [59653]="Don't Cross Courage",
@@ -27420,6 +28677,9 @@ SpeakStone_QuestTitles = {
 [59772]="Research Ruination",
 [59773]="Seek the Ascended",
 [59774]="Welcome to Eternity",
+]==],
+[==[
+
 [59776]="From the Mouths of Madness",
 [59781]="The Last Guy",
 [59782]="The Deathspeaker's Devout",
@@ -27469,6 +28729,9 @@ SpeakStone_QuestTitles = {
 [59882]="Sure Bet",
 [59894]="The Golden Dawn",
 [59897]="Seeking the Baron",
+]==],
+[==[
+
 [59907]="Mawsworn Menace",
 [59910]="Fight and Flight",
 [59912]="[OLD NOT USED]",
@@ -27546,6 +28809,9 @@ SpeakStone_QuestTitles = {
 [60013]="Leave it to Mnemis",
 [60020]="An Opportunistic Strike",
 [60021]="Champion the Cause",
+]==],
+[==[
+
 [60041]="Build-A-Bomination",
 [60042]="May I Take Your Order?",
 [60043]="Justice from Above",
@@ -27616,6 +28882,9 @@ SpeakStone_QuestTitles = {
 [60156]="The Path to Bastion",
 [60158]="Rule 7: Betrayal is Inevitable",
 [60159]="Mirror Attunement: Halls of Atonement",
+]==],
+[==[
+
 [60160]="Mirror Attunement: The Banewood",
 [60162]="The Art of Taming",
 [60164]="Mirror Attunement: Dominance Keep",
@@ -27695,6 +28964,9 @@ SpeakStone_QuestTitles = {
 [60284]="Rule 5: Be Audacious",
 [60285]="Rule 6: Concealment is Everything",
 [60287]="Rule 1: Have an Escape Plan",
+]==],
+[==[
+
 [60289]="Rule 3: Trust is Earned",
 [60291]="Corpse Run",
 [60292]="Dangerous Discourse",
@@ -27774,6 +29046,9 @@ SpeakStone_QuestTitles = {
 [60412]="Training in Revendreth",
 [60414]="Rare Resources",
 [60415]="Rare Resources",
+]==],
+[==[
+
 [60416]="Rare Resources",
 [60417]="Rare Resources",
 [60418]="A Call to Bastion",
@@ -27857,6 +29132,9 @@ SpeakStone_QuestTitles = {
 [60521]="Call of the Hunt",
 [60522]="Return to Tirna Vaal",
 [60530]="The Sea of Souls",
+]==],
+[==[
+
 [60545]="Shadowlands: A Chilling Summons",
 [60557]="First Time? You Have to Fight!",
 [60563]="Tending to Wildseeds",
@@ -27901,6 +29179,9 @@ SpeakStone_QuestTitles = {
 [60669]="Cause for Distraction",
 [60670]="Return of the Crusade",
 [60671]="The Sacrifices We Must Make",
+]==],
+[==[
+
 [60673]="The Traitor",
 [60709]="Recovering the Heart",
 [60721]="The Anima Must Flow",
@@ -27926,6 +29207,9 @@ SpeakStone_QuestTitles = {
 [60767]="Return of the Scourge",
 [60775]="A Suitable Demise",
 [60778]="Wildseed Rescue",
+]==],
+[==[
+
 [60827]="Advancing the Effort",
 [60828]="A New Foothold",
 [60831]="Fit For a Margrave",
@@ -27954,6 +29238,9 @@ SpeakStone_QuestTitles = {
 [60906]="Rightful Resting Place",
 [60907]="Ascension Calling: Kleia",
 [60910]="Masks of Deception",
+]==],
+[==[
+
 [60928]="Blackthorn Captives",
 [60932]="Only Shadows Remain",
 [60934]="Report to Lord Herne",
@@ -27972,6 +29259,9 @@ SpeakStone_QuestTitles = {
 [60996]="Face Your Fears",
 [61050]="How to Wear Seven Medallions",
 [61051]="The Absent-Minded Artisan",
+]==],
+[==[
+
 [61057]="By Trials Forged",
 [61058]="Bound in Dreams",
 [61061]="Ulfar's Guidance",
@@ -28001,6 +29291,9 @@ SpeakStone_QuestTitles = {
 [61179]="Forge Ahead",
 [61180]="Burn Before Reading",
 [61182]="Pollen Your Weight",
+]==],
+[==[
+
 [61190]="Wake of Ashes",
 [61193]="A Light Touch",
 [61196]="The Secret Ingredient",
@@ -28021,6 +29314,9 @@ SpeakStone_QuestTitles = {
 [61269]="Blueprint: Charm of Persistence",
 [61272]="Blueprint: Charm of Discord",
 [61304]="Blueprint: Kyrian Smith's Kit",
+]==],
+[==[
+
 [61313]="Champion: Kythekios",
 [61314]="REUSE ME - SCS",
 [61317]="Champion: Teliah",
@@ -28080,6 +29376,9 @@ SpeakStone_QuestTitles = {
 [61425]="Champion: Lloth'wellyn",
 [61426]="Champion: Yira'lya",
 [61436]="Field Trip",
+]==],
+[==[
+
 [61473]="Sourcing Your Own Materials",
 [61475]="The Heart of the Forest",
 [61478]="Humble Beginnings",
@@ -28108,6 +29407,9 @@ SpeakStone_QuestTitles = {
 [61558]="The Highlord's Vision",
 [61559]="A Mourneblade Born",
 [61567]="Grave Intent",
+]==],
+[==[
+
 [61569]="Keys to the Ruin",
 [61586]="Machinations of War",
 [61594]="This Way Out",
@@ -28116,6 +29418,9 @@ SpeakStone_QuestTitles = {
 [61636]="PH - UNUSED",
 [61637]="Unity",
 [61638]="Iron Solution",
+]==],
+[==[
+
 [61697]="A New Age",
 [61701]="Searching the Grove",
 [61702]="A Swift Intervention",
@@ -28190,6 +29495,9 @@ SpeakStone_QuestTitles = {
 [61789]="Adventurer: Lost Sybille",
 [61790]="Adventurer: Vulca",
 [61792]="Adventurer: Bogdan",
+]==],
+[==[
+
 [61839]="Nipping at the Undergrowth",
 [61840]="Vineroot on the Menu",
 [61842]="Vineroot Will Not Do",
@@ -28236,6 +29544,9 @@ SpeakStone_QuestTitles = {
 [61944]="Discerning Taste",
 [61945]="The Professionals",
 [61950]="Hunting the Wilds",
+]==],
+[==[
+
 [61959]="Champion: Talethi",
 [61960]="Champion: Xertora",
 [61961]="Champion: Rattlebag",
@@ -28266,6 +29577,9 @@ SpeakStone_QuestTitles = {
 [62061]="Prove Your Worth",
 [62071]="RRP Test Quest",
 [62074]="Professions - Reuse",
+]==],
+[==[
+
 [62081]="Return Those Animacones!",
 [62085]="...Why Me?",
 [62086]="Professions - Reuse",
@@ -28315,6 +29629,9 @@ SpeakStone_QuestTitles = {
 [62205]="Venthyr Ettiquette",
 [62206]="Ardenweald Etiquette",
 [62207]="Bastion Etiquette",
+]==],
+[==[
+
 [62208]="Maldraxxi Protocols",
 [62213]="A Brokered Deal",
 [62214]="Forces of Perdition",
@@ -28364,6 +29681,9 @@ SpeakStone_QuestTitles = {
 [62316]="Adventurer: Rathan",
 [62317]="Casting Doubt",
 [62320]="Regalia de Rigueur",
+]==],
+[==[
+
 [62361]="Introductions are in Order",
 [62362]="Volatile Reactions",
 [62363]="Heavy Lifting",
@@ -28425,6 +29745,9 @@ SpeakStone_QuestTitles = {
 [62459]="Go Beyond!",
 [62461]="Stalking the Warrens",
 [62462]="WANTED: The Key of Eyes",
+]==],
+[==[
+
 [62465]="Go Beyond!",
 [62466]="Go Beyond!",
 [62467]="Seed of a Thought",
@@ -28452,6 +29775,9 @@ SpeakStone_QuestTitles = {
 [62589]="In Search of Inner Calm",
 [62590]="In Search of Inner Calm",
 [62591]="In Search of Inner Calm",
+]==],
+[==[
+
 [62592]="Master of Inner Calm",
 [62597]="Bonesmith Heirmir",
 [62598]="Forgelite Sophone",
@@ -28508,6 +29834,9 @@ SpeakStone_QuestTitles = {
 [62716]="Re-Introductions",
 [62718]="Hero's Rest",
 [62719]="The Final Pieces",
+]==],
+[==[
+
 [62723]="Bolstering Bastion",
 [62724]="Ye Olde Test of Strength",
 [62725]="A Test of Guile",
@@ -28551,6 +29880,9 @@ SpeakStone_QuestTitles = {
 [62844]="Return to Draka",
 [62845]="Bringing It All Together",
 [62846]="Sanctum Improvements",
+]==],
+[==[
+
 [62848]="Conduits, What Are They For?",
 [62849]="Paragon of the Court of Harvesters",
 [62850]="Paragon of the Ascended",
@@ -28611,6 +29943,9 @@ SpeakStone_QuestTitles = {
 [62969]="Lest the Trail Go Cold",
 [62970]="Blueprint: Steward Mail Pouch",
 [62971]="Blueprint: Gilded Abacus",
+]==],
+[==[
+
 [62976]="Artisan Tool Belt",
 [62981]="Blueprint: Artisan Tool Belt",
 [62984]="Blueprint: Medallion of Service",
@@ -28667,6 +30002,9 @@ SpeakStone_QuestTitles = {
 [63073]="A Mycelial Network",
 [63100]="Misery's Company",
 [63101]="XX REUSEME",
+]==],
+[==[
+
 [63132]="Constellan Writ",
 [63133]="Shifting Cryptogram",
 [63134]="Mawsworn Patrol Map",
@@ -28720,6 +30058,9 @@ SpeakStone_QuestTitles = {
 [63213]="Naladu the Elder",
 [63214]="Report to Moonberry",
 [63215]="Report to Draven",
+]==],
+[==[
+
 [63340]="Sinfall Veteran",
 [63341]="Sinfall Tactician",
 [63342]="Necrolord Veteran",
@@ -28728,6 +30069,9 @@ SpeakStone_QuestTitles = {
 [63345]="Kyrian Tactician",
 [63346]="Night Fae Veteran",
 [63347]="Night Fae Tactician",
+]==],
+[==[
+
 [63418]="Exploited Explorers",
 [63419]="Spores Galore",
 [63435]="Temple Throwdown",
@@ -28742,6 +30086,9 @@ SpeakStone_QuestTitles = {
 [63485]="An Honest Heart",
 [63486]="An Unbreakable Will",
 [63487]="Return to the Ghostlands",
+]==],
+[==[
+
 [63488]="I Am the Blade of the Light",
 [63489]="Justice Long Overdue",
 [63490]="Blood Knight",
@@ -28783,6 +30130,9 @@ SpeakStone_QuestTitles = {
 [63613]="Gates of the Damned",
 [63614]="Weapon in Hand",
 [63615]="Clip Their Wings",
+]==],
+[==[
+
 [63616]="A Job Done Right",
 [63617]="Bending Bars",
 [63618]="What Maldraxxus Does Best",
@@ -28871,6 +30221,9 @@ SpeakStone_QuestTitles = {
 [63738]="Establishing the Archive",
 [63739]="Hope Ascending",
 [63740]="Consulting the Experts",
+]==],
+[==[
+
 [63751]="A Terrible Power",
 [63753]="Centurions March!",
 [63754]="The Caged Bird",
@@ -28945,6 +30298,9 @@ SpeakStone_QuestTitles = {
 [63863]="United In Pride",
 [63864]="The Dreadful Blend",
 [63867]="Anger Management",
+]==],
+[==[
+
 [63892]="Diviner's Rune Chits",
 [63895]="Grab Bag",
 [63896]="Tears of the Damned",
@@ -29013,6 +30369,9 @@ SpeakStone_QuestTitles = {
 [63989]="Oozing with Character",
 [63990]="The Blade in the Night",
 [63994]="Who is the Maw Walker?",
+]==],
+[==[
+
 [64006]="Nav Test: Zereth Mortis",
 [64007]="Charge of the Covenants",
 [64014]="Mawsplaining",
@@ -29038,6 +30397,9 @@ SpeakStone_QuestTitles = {
 [64103]="Old Tricks Work Best",
 [64104]="Think of the Critters",
 [64106]="A Unified Effort",
+]==],
+[==[
+
 [64129]="Charge of the Wild Hunt",
 [64159]="Repatriate Rare Supplies",
 [64162]="Ritual Rival",
@@ -29074,6 +30436,9 @@ SpeakStone_QuestTitles = {
 [64237]="Gurgl and the Bandit",
 [64240]="Flight of the Kyrian",
 [64255]="Party Time",
+]==],
+[==[
+
 [64271]="A More Civilized Way",
 [64282]="Full of Surprises",
 [64286]="Paragon of Death's Advance",
@@ -29090,6 +30455,9 @@ SpeakStone_QuestTitles = {
 [64325]="Sinfall Veteran",
 [64340]="Bewitching",
 [64368]="Relic Efficiency",
+]==],
+[==[
+
 [64430]="Spill the Tea",
 [64432]="Strength to Weakness",
 [64437]="Inform the Primus",
@@ -29110,6 +30478,9 @@ SpeakStone_QuestTitles = {
 [64506]="What Must Be Found",
 [64509]="Stylish Cover",
 [64511]="Missing Relics",
+]==],
+[==[
+
 [64513]="Ve'rayn's Head",
 [64519]="Lost Vaults",
 [64521]="Helsworn Battle Plans",
@@ -29141,6 +30512,9 @@ SpeakStone_QuestTitles = {
 [64599]="Sanctum of Domination - Damned If You Don't",
 [64607]="Tazavesh: A Hard Bargain",
 [64639]="A Winter Veil Gift",
+]==],
+[==[
+
 [64641]="Mysterious Greenery",
 [64642]="Clearing the Ruins",
 [64643]="Scavenging a Solution",
@@ -29182,6 +30556,9 @@ SpeakStone_QuestTitles = {
 [64763]="Maintenance Mode",
 [64766]="Access Request",
 [64767]="The Final Song",
+]==],
+[==[
+
 [64771]="Enlightened Exodus",
 [64772]="Broken Circle",
 [64773]="A Jiro Guide to Not Being Eaten",
@@ -29260,6 +30637,9 @@ SpeakStone_QuestTitles = {
 [64879]="A Monumental Discovery",
 [64888]="Borrowed Power",
 [64889]="Match Made in Zereth Mortis",
+]==],
+[==[
+
 [64935]="Between a Rock & a Rock",
 [64936]="Searching High and Low",
 [64937]="You Light Up My Life",
@@ -29299,6 +30679,9 @@ SpeakStone_QuestTitles = {
 [65021]="Eagle Soul",
 [65022]="Sporebat Soul",
 [65023]="Jormungar Soul",
+]==],
+[==[
+
 [65024]="Cloud Serpent Soul",
 [65025]="Boar Soul",
 [65026]="Owl Soul",
@@ -29360,6 +30743,9 @@ SpeakStone_QuestTitles = {
 [65146]="Relic Hunter",
 [65147]="No Ordinary Steward",
 [65149]="Surveying Cyphers",
+]==],
+[==[
+
 [65157]="A Hardened Bond",
 [65165]="Soul Support",
 [65168]="My Wings Are Yours",
@@ -29386,6 +30772,9 @@ SpeakStone_QuestTitles = {
 [65269]="Obvious Plant",
 [65271]="Forging Connections",
 [65279]="By Royal Decree",
+]==],
+[==[
+
 [65286]="Draconic Connections",
 [65287]="Separating the Yolk",
 [65297]="Penance and Renewal",
@@ -29449,6 +30838,9 @@ SpeakStone_QuestTitles = {
 [65399]="Schematic Reassimilation: Curious Crystalsniffer",
 [65400]="Schematic Reassimilation: Darkened Vombata",
 [65401]="Schematic Reassimilation: Adorned Vombata",
+]==],
+[==[
+
 [65419]="Protoform Synthesis",
 [65420]="Judgment Call",
 [65421]="Climb Every Mountain",
@@ -29496,6 +30888,9 @@ SpeakStone_QuestTitles = {
 [65517]="Penguin Soul",
 [65518]="Bee Soul",
 [65519]="Snail Soul",
+]==],
+[==[
+
 [65563]="Delivery for Kasea",
 [65564]="Good Fiery Boy",
 [65593]="Hearts of the Lovers",
@@ -29523,6 +30918,9 @@ SpeakStone_QuestTitles = {
 [65661]="Consulting Our Allies",
 [65662]="House of Plagues",
 [65663]="Feed the Eater",
+]==],
+[==[
+
 [65664]="Essence of Plague",
 [65665]="Embodiment",
 [65666]="Return to Brill",
@@ -29581,6 +30979,9 @@ SpeakStone_QuestTitles = {
 [65788]="A Walk with Ghosts",
 [65789]="Where Rivers Sleep",
 [65791]="Life-Binder on Duty",
+]==],
+[==[
+
 [65792]="Teeth for a Tooth",
 [65793]="Black Wagon Flight",
 [65794]="A Charge of Care",
@@ -29645,6 +31046,9 @@ SpeakStone_QuestTitles = {
 [65914]="Mammoths Matter",
 [65916]="We Don't Negotiate with Primalists",
 [65918]="Preventative Maintenance",
+]==],
+[==[
+
 [65920]="For the Ward!",
 [65921]="Refti Retribution",
 [65925]="Culling the Cullers",
@@ -29720,6 +31124,9 @@ SpeakStone_QuestTitles = {
 [66040]="Back to the Future",
 [66042]="Patterns Within Patterns",
 [66044]="Taking the Walls",
+]==],
+[==[
+
 [66048]="Best Plans and Intentions",
 [66049]="Obsidian Oathstone",
 [66055]="A Shattered Past",
@@ -29785,6 +31192,9 @@ SpeakStone_QuestTitles = {
 [66173]="Hall of Samples",
 [66174]="Hall of the Aspects",
 [66175]="Field Experiment",
+]==],
+[==[
+
 [66176]="Elemental Experimentation",
 [66177]="No Dwarf Left Behind",
 [66178]="A Day in the Groves",
@@ -29853,13 +31263,19 @@ SpeakStone_QuestTitles = {
 [66277]="[DNT] Making Quest",
 [66278]="One Drakonid's Junk",
 [66279]="New Kid on the Clock",
-[66281]="Book of Deathstones",
+[66286]="Book of Deathstones",
+[66287]="Book of Deathstones",
 [66288]="Book of Deathstones",
 [66289]="Book of Deathstones",
+[66290]="Book of Deathstones",
+[66292]="Book of Deathstones",
 [66293]="Book of Deathstones",
 [66294]="Book of Deathstones",
 [66295]="Book of Deathstones",
 [66299]="The Awaited Egg-splosion",
+]==],
+[==[
+
 [66308]="Feeding the Fire",
 [66317]="Book of Deathstones",
 [66318]="Book of Deathstones",
@@ -29920,6 +31336,9 @@ SpeakStone_QuestTitles = {
 [66428]="Friendship For Granted",
 [66429]="I Will Remember",
 [66431]="In Mourning",
+]==],
+[==[
+
 [66435]="Site Salvage",
 [66436]="Unearthed Troublemakers",
 [66437]="A Key Element",
@@ -29982,6 +31401,9 @@ SpeakStone_QuestTitles = {
 [66557]="Academic Acquaintances",
 [66558]="Rowie",
 [66559]="Back To Camp",
+]==],
+[==[
+
 [66575]="Item as Questgiver: Vial",
 [66577]="Aspectral Invitation",
 [66579]="Sounds of Healing",
@@ -30023,6 +31445,9 @@ SpeakStone_QuestTitles = {
 [66683]="Last Resort Analysis",
 [66684]="Storm Chasing",
 [66687]="Land of the Apex",
+]==],
+[==[
+
 [66688]="Signs of the Wind",
 [66689]="More Than A Rock",
 [66690]="The Nokhud Offensive: The Final Ancestor",
@@ -30066,6 +31491,9 @@ SpeakStone_QuestTitles = {
 [66787]="Wingrest Roundabout - Advanced",
 [66788]="Egg-cited for the Future",
 [66814]="The Judgment of Tyr",
+]==],
+[==[
+
 [66825]="A Ruby Lifecalling",
 [66827]="Flowers of our Labor",
 [66828]="Huddle at the Hollow",
@@ -30132,6 +31560,9 @@ SpeakStone_QuestTitles = {
 [66941]="Tremendous Tools",
 [66942]="Enemy Engineering",
 [66943]="Wood for Writing",
+]==],
+[==[
+
 [66944]="Peacock Pigments",
 [66945]="Icy Ink",
 [66946]="Azure Span Sprint",
@@ -30177,6 +31608,9 @@ SpeakStone_QuestTitles = {
 [67067]="Navigating the Leapmaize",
 [67068]="Anything But a Breeze",
 [67071]="What a Long, Sweet Trip It's Been",
+]==],
+[==[
+
 [67073]="Red Dawn",
 [67074]="The Gift of Silver",
 [67075]="The Magic Within",
@@ -30203,6 +31637,9 @@ SpeakStone_QuestTitles = {
 [67175]="How To Stop An Exploding Toy Boat",
 [67177]="WANTED: Gorger",
 [67178]="White Eyes, Blue Dragon",
+]==],
+[==[
+
 [67221]="A Head for Metal",
 [67222]="Darkened Clouds",
 [67295]="That's My Specialty",
@@ -30210,28 +31647,54 @@ SpeakStone_QuestTitles = {
 [67297]="Iskaara Tour - Advanced",
 [67298]="The Wonders of the World",
 [67299]="Drakes be Gone",
+]==],
+"",
+[==[
+
 [67564]="Artisan's Courier",
 [67565]="Frostland Flyover",
 [67566]="Frostland Flyover - Advanced",
+]==],
+[==[
+
 [67605]="Thundering Plains",
 [67606]="A Dryadic Remedy",
 [67700]="To the Dragon Isles!",
+]==],
+[==[
+
 [67722]="Break on Through",
 [67724]="The Fending Flames",
 [67741]="Archive Ambit",
 [67742]="Archive Ambit - Advanced",
 [67772]="The Trouble with Taivan",
+]==],
+[==[
+
 [67921]="The Hunting Hound",
+]==],
+[==[
+
 [68083]="Try Again, Taivan!",
 [68084]="The Gentle Giant",
 [68085]="Shaping a Shepherd",
 [68087]="Danger in Daruukhan",
+]==],
+"",
+"",
+"",
+"",
+[==[
+
 [68639]="Prowling Polar Predators",
 [68640]="Sudden Isolation",
 [68641]="Mossing the Mark",
 [68642]="Needles to Say",
 [68643]="Vitamins and Minerals",
 [68644]="Sugar, Spice, and Everything Nice",
+]==],
+[==[
+
 [68794]="Ally of Dragons",
 [68795]="Skyriding",
 [68796]="The Skytop Observatory",
@@ -30239,15 +31702,30 @@ SpeakStone_QuestTitles = {
 [68798]="Skyriding Talents and You",
 [68799]="Return to the Ruby Lifeshrine",
 [68863]="A Lost Tribe",
+]==],
+"",
+[==[
+
 [69093]="A New Mystery",
 [69094]="Saving Centaur",
 [69095]="Homeward Hound",
 [69096]="Taivan's Purpose",
 [69097]="A Vault Unsealed",
+]==],
+"",
+"",
+"",
+"",
+"",
+[==[
+
 [69855]="A Climber's Calling",
 [69862]="Save a Slyvern",
 [69869]="A Cataloger's Paradise",
 [69870]="Pictures with Purpose",
+]==],
+[==[
+
 [69888]="Unusual Suspects",
 [69896]="Disastrous Detour",
 [69897]="Behavior Analysis \"Homework\"",
@@ -30282,6 +31760,9 @@ SpeakStone_QuestTitles = {
 [69983]="Flamecarved Bone",
 [69984]="Gold-Banded Dragon Tooth",
 [69992]="Sigil of Storms",
+]==],
+[==[
+
 [70025]="Artisan's Supply: Draconium Sickle",
 [70026]="Artisan's Supply: Lava Beetles",
 [70027]="Artisan's Supply: Surveyor's Cloth Bands",
@@ -30319,6 +31800,9 @@ SpeakStone_QuestTitles = {
 [70135]="Encroaching Elementals",
 [70136]="Haven't Got Time For the Pain",
 [70139]="Where There's a Ward, There's a Way",
+]==],
+[==[
+
 [70148]="Without Purpose",
 [70154]="A Gateway to Somewhere",
 [70155]="Look, Listen, and Breathe",
@@ -30363,6 +31847,9 @@ SpeakStone_QuestTitles = {
 [70242]="Life After Life",
 [70244]="Nokhud Can Come of This",
 [70268]="Memories Revived",
+]==],
+[==[
+
 [70279]="Blood of Dragons",
 [70299]="Draconic Defensive",
 [70319]="Nergazurai",
@@ -30392,6 +31879,9 @@ SpeakStone_QuestTitles = {
 [70376]="Second Challenge of Tyr: Might",
 [70377]="Derelict Fashion",
 [70390]="(DNT) Chloe's Onboarding Kill Quest",
+]==],
+[==[
+
 [70414]="Shaky Grounds",
 [70437]="To Tyrhold",
 [70438]="Flying Fish",
@@ -30404,6 +31894,9 @@ SpeakStone_QuestTitles = {
 [70509]="Third Challenge of Tyr: Persistence",
 [70510]="Victorious",
 [70526]="Ohn'ahran Plains Rally",
+]==],
+[==[
+
 [70530]="Examination Week",
 [70531]="Mana Markets",
 [70532]="Aiding the Raiding",
@@ -30452,6 +31945,9 @@ SpeakStone_QuestTitles = {
 [70641]="A Waking Oath",
 [70647]="Oh Where, Oh Where Can He Be?",
 [70650]="In Tyr's Footsteps: The Waking Shores",
+]==],
+[==[
+
 [70697]="An Expert Opinion",
 [70701]="Bakar Dream of Lost Argali",
 [70702]="Continued Waygate Exploration",
@@ -30484,6 +31980,9 @@ SpeakStone_QuestTitles = {
 [70766]="The Fractured Flame",
 [70779]="Tarjin's Tales",
 [70781]="Out of the Blue",
+]==],
+[==[
+
 [70784]="The Abandoned Outpost",
 [70785]="The City of the Dead",
 [70788]="Wrapped Gold Band",
@@ -30560,6 +32059,9 @@ SpeakStone_QuestTitles = {
 [70909]="Crafting for Expertise",
 [70910]="Mysteries in Paper and Glass",
 [70911]="Armored and Ready",
+]==],
+[==[
+
 [70912]="The Accord's High Standards",
 [70913]="To Bear Our Mantle",
 [70914]="The Breadth of Dragon Weaponry",
@@ -30649,6 +32151,9 @@ SpeakStone_QuestTitles = {
 [71030]="Hunting Tactics: Shikaar Mentorship",
 [71031]="Hunting Tactics: Proof of Prowess",
 [71032]="Hunting Tactics: Apex Hunter",
+]==],
+[==[
+
 [71053]="Hermit Kill Quest",
 [71058]="Observing the Wind",
 [71060]="To Adorn Your Head",
@@ -30685,6 +32190,9 @@ SpeakStone_QuestTitles = {
 [71161]="Waygate: Vakthros",
 [71162]="Waygate: Algeth'era",
 [71165]="Waygate: Eon's Fringe",
+]==],
+[==[
+
 [71178]="Waygate: Shady Sanctuary",
 [71179]="Look to the Overlook",
 [71182]="Wayward Archivists",
@@ -30713,6 +32221,14 @@ SpeakStone_QuestTitles = {
 [71239]="Lost to the Skies",
 [71241]="Duck, Duck, Trap",
 [71242]="Supporting the Storm Researchers",
+]==],
+"",
+"",
+"",
+"",
+"",
+[==[
+
 [72023]="Dragon Isles Supplies",
 [72024]="Dragon Isles Supplies",
 [72025]="Dragon Isles Supplies",
@@ -30738,6 +32254,9 @@ SpeakStone_QuestTitles = {
 [72052]="Ruby Lifeshrine Loop - Reverse",
 [72060]="Special Treatment",
 [72063]="Return Yennu's Toy Boat",
+]==],
+[==[
+
 [72067]="Relaxation Time!",
 [72068]="Aiding the Accord: A Feast For All",
 [72069]="Subglacial Refill",
@@ -30771,6 +32290,9 @@ SpeakStone_QuestTitles = {
 [72175]="A Scept-acular Time",
 [72189]="Garden Variety",
 [72190]="Reservoir Reservations",
+]==],
+[==[
+
 [72192]="Halls of Infusion: Entropy to Order",
 [72193]="The Algeth'ar Academy",
 [72240]="The Obsidian Warders",
@@ -30826,6 +32348,9 @@ SpeakStone_QuestTitles = {
 [72317]="A Gift of Secrets",
 [72318]="Iskaaran Crafter's Knowledge",
 [72319]="Iskaaran Crafter's Knowledge",
+]==],
+[==[
+
 [72320]="Iskaaran Crafter's Knowledge",
 [72321]="Iskaaran Crafter's Knowledge",
 [72322]="Iskaaran Crafter's Knowledge",
@@ -30908,6 +32433,9 @@ SpeakStone_QuestTitles = {
 [72445]="To Northshire",
 [72446]="What's Their Problem?",
 [72447]="Greatest of Threats",
+]==],
+[==[
+
 [72448]="Securing Our Legacy",
 [72449]="Knock It Off!",
 [72450]="The Clessington Will",
@@ -30967,6 +32495,9 @@ SpeakStone_QuestTitles = {
 [72554]="Break Him",
 [72558]="Our Honored Ancestors",
 [72559]="History Heist",
+]==],
+[==[
+
 [72584]="Setting Your Very Own Net",
 [72585]="Open Orientation",
 [72588]="Primalist Pillagers",
@@ -31052,6 +32583,9 @@ SpeakStone_QuestTitles = {
 [72701]="Renown Supplies",
 [72702]="Renown Supplies",
 [72703]="Renown Supplies",
+]==],
+[==[
+
 [72705]="Wild Preserve Slalom - Reverse",
 [72706]="Wild Preserve Circuit - Reverse",
 [72707]="Emberflow Flight - Reverse",
@@ -31113,6 +32647,9 @@ SpeakStone_QuestTitles = {
 [72807]="River Rapids Route - Reverse",
 [72810]="A Shattered Path Through Time",
 [72831]="Creative Solutions",
+]==],
+[==[
+
 [72832]="Aftershocks",
 [72833]="Breaking the Cycle",
 [72854]="Our Enemies Abound",
@@ -31191,6 +32728,9 @@ SpeakStone_QuestTitles = {
 [72956]="More Doors To Open",
 [72958]="Save-A-Mole",
 [72959]="Whose Vault Is It Anyway?",
+]==],
+[==[
+
 [72961]="Charging Up",
 [72962]="Open That Door!",
 [72963]="The Upper Hand",
@@ -31283,6 +32823,9 @@ SpeakStone_QuestTitles = {
 [73081]="Stress Fractures",
 [73085]="Cold Feet",
 [73086]="Healthy Competition",
+]==],
+[==[
+
 [73089]="What's Behind The Next Door",
 [73090]="Regrets in Crystal",
 [73091]="Crystalsong Forest",
@@ -31338,8 +32881,14 @@ SpeakStone_QuestTitles = {
 [73197]="Love Unending",
 [73198]="Forget Her Not",
 [73199]="Rhapsody in Blue",
+]==],
+[==[
+
 [73226]="Dragonskull Shoal",
 [73227]="Jade Forest",
+]==],
+[==[
+
 [73371]="Gain New Look: Night Elf Huntress",
 [73372]="Gain Even Newer Look: Night Elf Huntress",
 [73386]="Gain New Look: Stonehoof Tauren",
@@ -31355,7 +32904,13 @@ SpeakStone_QuestTitles = {
 [73404]="Lost Blue Dragons",
 [73405]="A Pair of Blue Dragons",
 [73406]="The Last Missing Blue Dragon",
+]==],
+[==[
+
 [73550]="Honeyfreeze Mead",
+]==],
+[==[
+
 [73692]="Hive Maintenance",
 [73694]="Stuck in Stasis",
 [73703]="A Summon to Orgrimmar",
@@ -31368,15 +32923,28 @@ SpeakStone_QuestTitles = {
 [73715]="Driftwood Derby",
 [73716]="Aylaag Elder",
 [73717]="Ohn'ir Elder",
+]==],
+[==[
+
 [73848]="Iskaara Elder Shomkol",
+]==],
+[==[
+
 [73858]="Iskaara Elder Nemaglek",
 [73859]="Iskaara Elder Sik'ek",
 [73860]="Elder Dekidig",
 [73861]="Elder Razlok",
+]==],
+"",
+[==[
+
 [74117]="Rare Prey",
 [74118]="Spelunking the Den",
 [74119]="Angler's Challenge",
 [74120]="A Spring Awakening",
+]==],
+[==[
+
 [74282]="Authentic Authorization",
 [74291]="Blue is My Favorite Color",
 [74293]="Not Forgotten",
@@ -31387,6 +32955,9 @@ SpeakStone_QuestTitles = {
 [74355]="Primordial Embellishment",
 [74356]="Back with the Blues",
 [74359]="Plunder Siege",
+]==],
+[==[
+
 [74374]="An Important Heirloom",
 [74375]="Collating Their Research",
 [74376]="Coalesced Storm Remnants",
@@ -31412,6 +32983,9 @@ SpeakStone_QuestTitles = {
 [74493]="Second Time Is The Charm",
 [74494]="A Scale for a Scale",
 [74495]="The Tale of Hraxian",
+]==],
+[==[
+
 [74502]="Complimentary Gift",
 [74514]="The Slowest Fan Club",
 [74515]="Snail Mail",
@@ -31439,6 +33013,10 @@ SpeakStone_QuestTitles = {
 [74573]="Aerial Support",
 [74576]="Restored Hakkari Bijou",
 [74581]="The Long Knives",
+]==],
+"",
+[==[
+
 [74769]="Stemming the Irontide",
 [74771]="Key Hunting",
 [74774]="More Keys",
@@ -31463,6 +33041,9 @@ SpeakStone_QuestTitles = {
 [74876]="The Buddy System",
 [74877]="Best Friends",
 [74878]="Old Friends, Dear Friends",
+]==],
+[==[
+
 [74880]="Journal Entry: Relics",
 [74882]="Crystal Circuit - Reverse",
 [74883]="Journal Entry: The Creches",
@@ -31513,6 +33094,9 @@ SpeakStone_QuestTitles = {
 [74984]="Authentic Authorization",
 [74994]="Hraxian's Unbreakable Will",
 [74996]="A Difficult Legacy",
+]==],
+[==[
+
 [75018]="Into the Dark",
 [75023]="Memories of Sindragosa and Malygos",
 [75024]="Sneaky Pebbles",
@@ -31524,6 +33108,9 @@ SpeakStone_QuestTitles = {
 [75042]="Sulfur Sprint - Advanced",
 [75043]="Sulfur Sprint - Reverse",
 [75050]="An Eclectic Accord",
+]==],
+[==[
+
 [75145]="In the Wake of the Ashes",
 [75148]="Ancient Techniques",
 [75149]="Obsidian Essays",
@@ -31547,6 +33134,9 @@ SpeakStone_QuestTitles = {
 [75259]="Aiding the Accord: Zskera Vaults",
 [75261]="Reach Center",
 [75263]="Reach South",
+]==],
+[==[
+
 [75265]="An Urgent Matter",
 [75272]="Test",
 [75277]="Felwood Flyover",
@@ -31597,6 +33187,9 @@ SpeakStone_QuestTitles = {
 [75386]="Durotar Tour - Advanced",
 [75387]="Durotar Tour - Reverse",
 [75388]="The Azure Vaults",
+]==],
+[==[
+
 [75394]="Webwinder Weave",
 [75395]="Webwinder Weave - Advanced",
 [75396]="Webwinder Weave - Reverse",
@@ -31640,6 +33233,9 @@ SpeakStone_QuestTitles = {
 [75507]="Catching Up with Friends",
 [75518]="The Body on the Banks",
 [75519]="The Long Hunt",
+]==],
+[==[
+
 [75528]="A Tester's Guide to Entering Zaralek",
 [75538]="Beginning Impositions",
 [75539]="Some Wicked Things This Way Come",
@@ -31675,6 +33271,9 @@ SpeakStone_QuestTitles = {
 [75644]="Six Hundred Feet Under",
 [75645]="Honor the Flame",
 [75647]="Honor the Flame",
+]==],
+[==[
+
 [75650]="Honor the Flame",
 [75657]="Time-Lost Trio",
 [75662]="A Race to the Finish",
@@ -31748,6 +33347,9 @@ SpeakStone_QuestTitles = {
 [75771]="Incense Replay",
 [75772]="Flask Manager",
 [75773]="Little Blank Book",
+]==],
+[==[
+
 [75776]="Ruby Lifeshrine Loop - Challenge",
 [75777]="Ruby Lifeshrine Loop - Reverse Challenge",
 [75778]="Wild Preserve Slalom - Challenge",
@@ -31815,6 +33417,9 @@ SpeakStone_QuestTitles = {
 [75888]="Suffusion Camp",
 [75890]="The Clarion Call",
 [75891]="Ancient Curses",
+]==],
+[==[
+
 [75918]="Fire Season",
 [75919]="Dousing the Wards",
 [75920]="Eyes of Fire",
@@ -31871,6 +33476,9 @@ SpeakStone_QuestTitles = {
 [76029]="Dragon Isles Supplies",
 [76030]="Airborne Winding",
 [76031]="Dragon Isles Supplies",
+]==],
+[==[
+
 [76032]="Hidden in the Midden",
 [76033]="Felwood Flyover - Challenge",
 [76034]="Felwood Flyover - Reverse Challenge",
@@ -31935,6 +33543,9 @@ SpeakStone_QuestTitles = {
 [76156]="Stalk With The Earthmother",
 [76158]="Temporal Gossamer",
 [76159]="Report to the Trading Post",
+]==],
+[==[
+
 [76160]="Stalk With The Earthmother",
 [76162]="Missing Mojo",
 [76163]="A Lighter Shade of Fel",
@@ -31985,6 +33596,9 @@ SpeakStone_QuestTitles = {
 [76285]="Work It",
 [76286]="Work It",
 [76287]="Work It",
+]==],
+[==[
+
 [76288]="Work It",
 [76290]="Omarion's Second Handbook",
 [76308]="The Trial of Style",
@@ -32058,6 +33672,9 @@ SpeakStone_QuestTitles = {
 [76406]="The Sins of the Ashbringer",
 [76407]="Not Today, Fate",
 [76410]="A Dark Summons",
+]==],
+[==[
+
 [76416]="Forward Unto Fire",
 [76419]="Violence Will Solve It",
 [76420]="Butterfly Effects",
@@ -32117,6 +33734,9 @@ SpeakStone_QuestTitles = {
 [76536]="Redridge Rally",
 [76537]="Redridge Rally - Advanced",
 [76538]="Redridge Rally - Reverse",
+]==],
+[==[
+
 [76544]="Wasteland Warriors",
 [76545]="Brewfest in Valdrakken",
 [76546]="Mantid Methodology",
@@ -32146,9 +33766,19 @@ SpeakStone_QuestTitles = {
 [76597]="On New Wings",
 [76598]="Rough Edges",
 [76600]="Right Between the Gyro-Optics",
+]==],
+[==[
+
 [76733]="Tater Trawl",
+]==],
+"",
+[==[
+
 [76982]="A Sentinel's Summon",
 [76997]="Lost in Shadows",
+]==],
+[==[
+
 [77093]="The Shadowflame Axe",
 [77095]="Bar Tab Barrel",
 [77096]="Bar Tab Barrel",
@@ -32172,6 +33802,9 @@ SpeakStone_QuestTitles = {
 [77171]="Coilfang Caper - Reverse",
 [77176]="I Can See Through Time!",
 [77178]="Tactical Withdrawal",
+]==],
+[==[
+
 [77191]="Handling It",
 [77192]="An Axe Tempered",
 [77193]="The Power of Temptation",
@@ -32219,6 +33852,9 @@ SpeakStone_QuestTitles = {
 [77305]="Out of the Sands",
 [77310]="Memory of the Dreamer",
 [77311]="Healing Helper",
+]==],
+[==[
+
 [77312]="Nature Persists",
 [77313]="A Solemn Summons",
 [77314]="Requiem in a Dream",
@@ -32263,12 +33899,18 @@ SpeakStone_QuestTitles = {
 [77434]="Technoscrying: Observatory",
 [77436]="The Burning Barrow",
 [77437]="Eon's Fringe",
+]==],
+[==[
+
 [77483]="Technoscrying: Dragonskull Island",
 [77484]="Technoscrying: Igira's Watch",
 [77485]="Technoscrying: Back to Eadweard!",
 [77486]="Excavation: Gaze of Neltharion",
 [77487]="Excavation: Winglord's Perch",
 [77488]="Excavation: Back to Eadweard!",
+]==],
+[==[
+
 [77568]="A Hunter's Strength",
 [77571]="Relics of the Kaldorei",
 [77573]="Second-Story Work",
@@ -32329,6 +33971,9 @@ SpeakStone_QuestTitles = {
 [77685]="Fel Pit Fracas - Advanced",
 [77686]="Fel Pit Fracas - Reverse",
 [77690]="A Small Upgrade",
+]==],
+[==[
+
 [77697]="The Right Food...",
 [77698]="Candy Bucket",
 [77711]="And a Pinch of Magic",
@@ -32359,6 +34004,9 @@ SpeakStone_QuestTitles = {
 [77815]="The Storm Race Tour",
 [77818]="The Cruel",
 [77822]="A Titanic Mold",
+]==],
+[==[
+
 [77831]="A Key To Reforg(ing)",
 [77832]="Shadows upon shadows",
 [77833]="Handling It: Concentrated Sophic Vellum",
@@ -32411,6 +34059,9 @@ SpeakStone_QuestTitles = {
 [77947]="Primalist Fashion",
 [77948]="Burning Out",
 [77949]="Fashion Feathers",
+]==],
+[==[
+
 [77954]="A Curious Orb",
 [77955]="Heated Hearthstone Hustle",
 [77958]="Sleepy Druid in Emerald Dream",
@@ -32459,6 +34110,9 @@ SpeakStone_QuestTitles = {
 [78077]="Beneath the Skin",
 [78078]="Assessing the Enemy",
 [78079]="Excision",
+]==],
+[==[
+
 [78080]="At the Source",
 [78081]="Pain Recedes",
 [78082]="A Burden Shared",
@@ -32533,6 +34187,9 @@ SpeakStone_QuestTitles = {
 [78198]="Secrets of the Loa",
 [78199]="Secrets of the Loa",
 [78206]="Emerald Bounty",
+]==],
+[==[
+
 [78226]="A Most Intriguing Invitation",
 [78228]="Into a Skittering City",
 [78229]="Trial of The Owls",
@@ -32583,6 +34240,9 @@ SpeakStone_QuestTitles = {
 [78332]="I Smell Trouble",
 [78334]="Blackriver Burble",
 [78335]="Blackriver Burble - Advanced",
+]==],
+[==[
+
 [78336]="Blackriver Burble - Reverse",
 [78337]="An Unwelcome Gift",
 [78346]="Zul'Drak Zephyr",
@@ -32637,6 +34297,9 @@ SpeakStone_QuestTitles = {
 [78461]="The Fourth Seat",
 [78462]="Echoes of Compassion",
 [78463]="Building Blocks",
+]==],
+[==[
+
 [78464]="Delve into the Earth",
 [78465]="Golgrin's Reach",
 [78467]="Charge for a Charge",
@@ -32695,6 +34358,9 @@ SpeakStone_QuestTitles = {
 [78588]="Dragon Isles Supplies",
 [78589]="Invasive Cuisine",
 [78591]="Getaway to Scenic Nagrand!",
+]==],
+[==[
+
 [78594]="Getaway to Scenic Feralas!",
 [78595]="Dream Infused",
 [78596]="Summons to Lord Greymane",
@@ -32777,6 +34443,9 @@ SpeakStone_QuestTitles = {
 [78717]="A Mysterious Warning",
 [78718]="Strengthen the Wards",
 [78719]="Citizens of Dalaran",
+]==],
+[==[
+
 [78721]="Meet the Team",
 [78722]="To Khaz Algar!",
 [78724]="Loving Yourself, Your Way",
@@ -32809,6 +34478,9 @@ SpeakStone_QuestTitles = {
 [78837]="Pomp and Dire Circumstance",
 [78838]="Cogs in the Machine",
 [78839]="Kobold Shoulder",
+]==],
+[==[
+
 [78860]="More Candles!",
 [78863]="A Place Beneath the Boughs",
 [78864]="The Returning",
@@ -32861,6 +34533,9 @@ SpeakStone_QuestTitles = {
 [78952]="The Final Resistance",
 [78954]="Restore the Flame",
 [78972]="Harvest Havoc",
+]==],
+[==[
+
 [78978]="Raising a Stink",
 [78979]="Loving Yourself, Your Way",
 [78980]="Take a Look Around",
@@ -32928,6 +34603,9 @@ SpeakStone_QuestTitles = {
 [79101]="A Full Shipment",
 [79102]="A Full Shipment",
 [79103]="A Full Shipment",
+]==],
+[==[
+
 [79105]="Breach",
 [79106]="Rupture",
 [79107]="After the Storm",
@@ -33014,6 +34692,9 @@ SpeakStone_QuestTitles = {
 [79229]="Highway Robbery",
 [79230]="Creeping Through Corridors",
 [79231]="Back to Headquarters! Again!",
+]==],
+[==[
+
 [79232]="Those Who Fell",
 [79233]="Lab Access",
 [79234]="A Small Bag of Seeds",
@@ -33087,6 +34768,9 @@ SpeakStone_QuestTitles = {
 [79356]="Antifungal Firestarter",
 [79357]="Removing the Cap",
 [79358]="Storm, Earth, and Fire",
+]==],
+[==[
+
 [79360]="Elemental Aid",
 [79361]="Storm, Earth, and Fire",
 [79362]="Grant's Shield",
@@ -33122,6 +34806,9 @@ SpeakStone_QuestTitles = {
 [79485]="You're a Mean One...",
 [79486]="A Smokywood Pastures' Thank You!",
 [79487]="A Smokywood Pastures' Thank You!",
+]==],
+[==[
+
 [79489]="Gems of Power",
 [79492]="Metzen the Reindeer",
 [79495]="Metzen the Reindeer",
@@ -33185,6 +34872,9 @@ SpeakStone_QuestTitles = {
 [79593]="Coarse Weightstone",
 [79594]="Copper Modulator",
 [79595]="Carnival Boots",
+]==],
+[==[
+
 [79624]="Anyone Can Cook",
 [79625]="Not Quite Dead",
 [79626]="The Salvagematic 9000!",
@@ -33238,6 +34928,10 @@ SpeakStone_QuestTitles = {
 [79729]="Educate Yourself",
 [79730]="Dogged Pursuit",
 [79731]="The Troll Scroll",
+]==],
+"",
+[==[
+
 [79939]="The Broken Hammer",
 [79940]="A Lost Brother",
 [79944]="Raging Rifts",
@@ -33273,6 +34967,9 @@ SpeakStone_QuestTitles = {
 [79991]="Stranglethorn Lumber",
 [79998]="Mite Not Right",
 [79999]="Igniting Hope",
+]==],
+[==[
+
 [80000]="Beebiter",
 [80001]="Rekindle",
 [80004]="Crab Grab",
@@ -33296,6 +34993,9 @@ SpeakStone_QuestTitles = {
 [80082]="Back to Gundargaz",
 [80096]="The Shovel in the Stone",
 [80098]="Curious Dalaran Relic",
+]==],
+[==[
+
 [80131]="Gnome Improvement",
 [80132]="Rig Wars",
 [80133]="Chief Engineer Scooty",
@@ -33398,6 +35098,9 @@ SpeakStone_QuestTitles = {
 [80253]="Cataract River Cruise - Reverse",
 [80254]="Taelloch Twist - Reverse",
 [80255]="Opportunity Point Amble - Reverse",
+]==],
+[==[
+
 [80256]="Dunelle's Detour",
 [80257]="Tenir's Traversal",
 [80258]="Light's Redoubt Descent",
@@ -33452,6 +35155,9 @@ SpeakStone_QuestTitles = {
 [80378]="A Light of the Dark",
 [80380]="Cloak and Needle",
 [80382]="Eggs in One Basket",
+]==],
+[==[
+
 [80384]="A Keg-Stamped Package",
 [80385]="Last Hurrah: Dragon Isles",
 [80386]="Last Hurrah: Zaralek Caverns and Time Rifts",
@@ -33488,6 +35194,9 @@ SpeakStone_QuestTitles = {
 [80509]="A Suit of Slime",
 [80510]="Healing the Headwaters",
 [80511]="Casing the Camp",
+]==],
+[==[
+
 [80512]="Beat the Best",
 [80513]="Snouty Sabotage",
 [80514]="Break out Berrund!",
@@ -33512,6 +35221,9 @@ SpeakStone_QuestTitles = {
 [80578]="The Common Costume",
 [80592]="Forge a Pact",
 [80593]="A Sip of Cinder",
+]==],
+[==[
+
 [80670]="Eyes of the Weaver",
 [80671]="Blade of the General",
 [80672]="Hand of the Vizier",
@@ -33526,9 +35238,20 @@ SpeakStone_QuestTitles = {
 [80684]="A Gently Shaken Gift",
 [80685]="A Winter Veil Gift",
 [80689]="Tending to Ausgazur",
+]==],
+"",
+"",
+"",
+"",
+"",
+[==[
+
 [81501]="Testing Formulae: Roiling Elixir",
 [81510]="Ship It!",
 [81514]="Bountiful Delves",
+]==],
+[==[
+
 [81556]="Foreign Fog",
 [81557]="Fog Tags",
 [81558]="Unnatural Predators",
@@ -33553,6 +35276,9 @@ SpeakStone_QuestTitles = {
 [81654]="The Harbinger",
 [81655]="Juicy Krolusk Meat",
 [81661]="To Mourning Rise",
+]==],
+[==[
+
 [81667]="The Upstart",
 [81668]="Measure Once, Cut Thrice",
 [81669]="Sticks and Bones",
@@ -33632,6 +35358,9 @@ SpeakStone_QuestTitles = {
 [81788]="Hinterlands Mission III: Defeat Dragonkin",
 [81789]="Hinterlands Mission IV: Dragon Intelligence",
 [81790]="Materials of Significance",
+]==],
+[==[
+
 [81793]="Sparks of War: Isle of Dorn",
 [81794]="Sparks of War: The Ringing Deeps",
 [81795]="Sparks of War: Hallowfall",
@@ -33691,6 +35420,9 @@ SpeakStone_QuestTitles = {
 [81915]="Home to Roost",
 [81917]="Chains That Bind",
 [81919]="Brought to Heel",
+]==],
+[==[
+
 [81924]="Wisdom of the Guardians",
 [81928]="The Voice of the People",
 [81929]="Here's the Plan",
@@ -33746,6 +35478,9 @@ SpeakStone_QuestTitles = {
 [82042]="The Better Part of Valorstones",
 [82043]="The Wild Gods",
 [82044]="The Wild Gods",
+]==],
+[==[
+
 [82050]="The Harbinger of Crests",
 [82055]="Darkmoon Dunes Deck",
 [82056]="Darkmoon Nightmares Deck",
@@ -33802,6 +35537,9 @@ SpeakStone_QuestTitles = {
 [82143]="The Path of Dissonance",
 [82144]="On the Road",
 [82153]="Embassies and Envoys",
+]==],
+[==[
+
 [82195]="Rust and Redemption",
 [82208]="Greater Friend of the Library",
 [82209]="Water Pouch Bounty",
@@ -33836,6 +35574,9 @@ SpeakStone_QuestTitles = {
 [82283]="Crocolisk Boy and the Bearded Murloc",
 [82284]="Remembrance for the Fallen",
 [82296]="The Power of Creation",
+]==],
+[==[
+
 [82307]="A Full Shipment",
 [82308]="A Full Shipment",
 [82309]="A Full Shipment",
@@ -33886,6 +35627,9 @@ SpeakStone_QuestTitles = {
 [82404]="Something to Set You Apart",
 [82406]="The Quartermaster's Cache",
 [82407]="For What Glimmers in the Deep",
+]==],
+[==[
+
 [82433]="Power, Etched in the Deep",
 [82434]="Unlock a Reward",
 [82435]="Valorstones",
@@ -33937,6 +35681,9 @@ SpeakStone_QuestTitles = {
 [82516]="Worldsoul: Forging a Pact",
 [82539]="Radiant Echoes",
 [82540]="Memories of Adventures Past",
+]==],
+[==[
+
 [82627]="DNT REUSE ME",
 [82628]="The Brothers Braunpyke",
 [82629]="Nerub-ar Palace: For Nerubian Eyes Only",
@@ -33955,6 +35702,9 @@ SpeakStone_QuestTitles = {
 [82680]="Birdman of the Three Shields",
 [82681]="Cloudrook Down",
 [82682]="Elemental Hors D'Oeuvres",
+]==],
+[==[
+
 [82689]="Only Darkness",
 [82690]="Lingering Shadows",
 [82691]="No Breathing Room",
@@ -34007,6 +35757,9 @@ SpeakStone_QuestTitles = {
 [82813]="Time Borrowed",
 [82814]="Decommissioning Darkness",
 [82815]="Sturdy Locket",
+]==],
+[==[
+
 [82817]="Disturbance Detected: Blackrock Depths",
 [82832]="Wooden Figure",
 [82835]="Calcified Journal",
@@ -34026,6 +35779,9 @@ SpeakStone_QuestTitles = {
 [82894]="The Price of Hope",
 [82895]="The Weight of Duty",
 [82916]="When Fungi Bloom",
+]==],
+[==[
+
 [82946]="Rollin' Down in the Deeps",
 [82952]="An Opportunity to Relax",
 [82953]="A Cordial Invitation",
@@ -34055,6 +35811,9 @@ SpeakStone_QuestTitles = {
 [83043]="Carved Crests",
 [83046]="Carved Crests",
 [83057]="Setting Boundaries",
+]==],
+[==[
+
 [83081]="Not Enough Minerals",
 [83082]="The Opalfront",
 [83083]="A Place Forgotten",
@@ -34141,6 +35900,9 @@ SpeakStone_QuestTitles = {
 [83197]="Who Owns the Streets?",
 [83198]="Backyard Navy",
 [83199]="Been Savin' This One",
+]==],
+[==[
+
 [83200]="A Vast, Ye Swabs",
 [83201]="Expedited Delivery",
 [83202]="Punching Up",
@@ -34169,6 +35931,9 @@ SpeakStone_QuestTitles = {
 [83324]="A Silken Thread",
 [83325]="Bountiful Beetles",
 [83326]="The Final Candle",
+]==],
+[==[
+
 [83328]="The Analysis Interface",
 [83331]="Preserve and Pretend",
 [83333]="Gearing Up for Trouble",
@@ -34200,6 +35965,9 @@ SpeakStone_QuestTitles = {
 [83443]="Darkflame Cleft",
 [83445]="Something Smells",
 [83446]="Cease and Desist",
+]==],
+[==[
+
 [83457]="The Stonevault",
 [83458]="Priory of the Sacred Flame",
 [83459]="The Dawnbreaker",
@@ -34251,6 +36019,9 @@ SpeakStone_QuestTitles = {
 [83563]="Coffee is for Closers",
 [83566]="Oh, That Casino!",
 [83569]="Death and Taxes",
+]==],
+[==[
+
 [83587]="Our Chance to Strike",
 [83616]="The Entrenched",
 [83627]="The Beginning of Something Beautiful",
@@ -34261,6 +36032,9 @@ SpeakStone_QuestTitles = {
 [83641]="Trapped Between Life and Death",
 [83643]="Somehow We Survived",
 [83711]="Weapons of Conquest",
+]==],
+[==[
+
 [83716]="Beneath the Roots",
 [83719]="Those Are Chitin Words",
 [83720]="Venom? More Like Get 'Em",
@@ -34297,12 +36071,18 @@ SpeakStone_QuestTitles = {
 [83825]="Restoring A Grand Tale",
 [83827]="Silence the Song",
 [83832]="Torn Dreams",
+]==],
+[==[
+
 [83931]="Battered Celebration Crate",
 [83932]="Historical Documents",
 [83933]="The Kaja'Coast",
 [83934]="Show Me The Money!",
 [83935]="Clearing the Path",
 [83936]="Dalton's Quest",
+]==],
+[==[
+
 [84001]="Cart Blanche",
 [84008]="A Lesson in Grace",
 [84011]="More Star Lotus",
@@ -34321,6 +36101,9 @@ SpeakStone_QuestTitles = {
 [84084]="Just a Pinch",
 [84085]="The Power of Potential",
 [84086]="A Rare Necessity",
+]==],
+[==[
+
 [84121]="A Little Insurance",
 [84122]="Cut the Cameras",
 [84123]="Test",
@@ -34419,6 +36202,9 @@ SpeakStone_QuestTitles = {
 [84221]="Paperwork Makes the Mine Go Under",
 [84222]="Secure the Perimeter",
 [84223]="Survivor's Guilt",
+]==],
+[==[
+
 [84224]="To Delves!",
 [84225]="Eggstinction",
 [84235]="Dive! Dive!",
@@ -34483,6 +36269,9 @@ SpeakStone_QuestTitles = {
 [84349]="Priority Target: Duke Searbrand",
 [84350]="Grinding Them Down",
 [84351]="Work Smarter, Not Harder",
+]==],
+[==[
+
 [84352]="No More Walkin' Here",
 [84355]="More Like Lame-bringers!",
 [84356]="Oh, Shiny!",
@@ -34556,6 +36345,9 @@ SpeakStone_QuestTitles = {
 [84468]="Brew You One Better",
 [84469]="Battle Pet Bingo",
 [84470]="Dirt-Caked Celebration Crate",
+]==],
+[==[
+
 [84489]="Shopping Squee!",
 [84490]="The Great Vault",
 [84495]="Fiery Plate Gauntlets",
@@ -34601,6 +36393,9 @@ SpeakStone_QuestTitles = {
 [84588]="Operation Toy Rescue",
 [84590]="The Balance of Light and Shadow",
 [84595]="The Case of the Fur-Getting Wikket",
+]==],
+[==[
+
 [84616]="Celebrate Good Fun!",
 [84619]="Ooker Dooker Literature Club",
 [84621]="Squire's Spurs",
@@ -34663,6 +36458,9 @@ SpeakStone_QuestTitles = {
 [84728]="Reforged Anew",
 [84730]="An Armored Charge",
 [84735]="Truth of the Dark Irons",
+]==],
+[==[
+
 [84740]="Bridge to Nowhere",
 [84741]="Signs in the Sands",
 [84755]="The Final Toy",
@@ -34701,6 +36499,9 @@ SpeakStone_QuestTitles = {
 [84861]="This Is Our Dome!",
 [84862]="Void Alliance",
 [84863]="Counter Measures",
+]==],
+[==[
+
 [84864]="Her Dark Side",
 [84865]="Divide and Conquer",
 [84866]="To Purchase Safety",
@@ -34770,6 +36571,9 @@ SpeakStone_QuestTitles = {
 [84973]="Of Motes and Husks",
 [84974]="Shards of Hope",
 [84985]="Not Ready on Set",
+]==],
+[==[
+
 [84996]="Vereesa's Tale",
 [84997]="What Might Come",
 [84998]="Bringer of the Void",
@@ -34840,6 +36644,9 @@ SpeakStone_QuestTitles = {
 [85101]="Rags to Riches Rush",
 [85102]="Rags to Riches Rush - Reverse",
 [85112]="The Depleted Scythe",
+]==],
+[==[
+
 [85139]="[PH]",
 [85150]="The Only Good Bug is a Dead Bug",
 [85151]="In Her Shadow",
@@ -34866,6 +36673,9 @@ SpeakStone_QuestTitles = {
 [85242]="Seasonal Refresher",
 [85243]="I Want My Hat Back",
 [85244]="Defeating the Underpin",
+]==],
+[==[
+
 [85248]="Everyone Knows That Bugs Can't Fly",
 [85249]="A Bee Test",
 [85250]="Meeting the Menagerie",
@@ -34881,6 +36691,9 @@ SpeakStone_QuestTitles = {
 [85261]="Bee Roll",
 [85262]="The Royal Procession",
 [85304]="Essence of Fire",
+]==],
+[==[
+
 [85383]="Applied Mixology",
 [85384]="Market Research",
 [85385]="The Librarian's Apprentice",
@@ -34928,6 +36741,9 @@ SpeakStone_QuestTitles = {
 [85501]="The Heart of Chromaggus",
 [85502]="Festive Reflections",
 [85503]="A Surprising Investigation",
+]==],
+[==[
+
 [85505]="Soul of Devouring",
 [85506]="The Final Test",
 [85507]="Our Wayward Friend",
@@ -35005,6 +36821,9 @@ SpeakStone_QuestTitles = {
 [85629]="The Jewel of Kajaro",
 [85630]="Paragons of Power: The Illusionist's Wraps",
 [85631]="Paragons of Power: The Illusionist's Mantle",
+]==],
+[==[
+
 [85632]="Paragons of Power: The Illusionist's Robes",
 [85633]="Zandalarian Shadow Mastery Talisman",
 [85634]="Paragons of Power: The Madcap's Bracers",
@@ -35049,6 +36868,9 @@ SpeakStone_QuestTitles = {
 [85722]="Making a Deposit",
 [85724]="Repel the Invaders",
 [85730]="Salvaging What's Left",
+]==],
+[==[
+
 [85772]="Elemental Distress",
 [85780]="Right Where We Want Him",
 [85798]="Arms for the Field",
@@ -35077,6 +36899,9 @@ SpeakStone_QuestTitles = {
 [85883]="For The Horde!",
 [85884]="Lorewalking: The Prince Who Would Be King",
 [85885]="Lorewalking: No King Rules Forever",
+]==],
+[==[
+
 [85900]="Breakneck Bolt",
 [85901]="Breakneck Bolt - Reverse",
 [85902]="Junkyard Jaunt",
@@ -35129,6 +36954,10 @@ SpeakStone_QuestTitles = {
 [85986]="Ten Commendation Signets",
 [85987]="One Commendation Signet",
 [85988]="One Commendation Signet",
+]==],
+"",
+[==[
+
 [86151]="Faceless Mask of the Burned Bridge",
 [86152]="Faceless Mask of the Daredevil",
 [86153]="Faceless Mask of the Dark Imagination",
@@ -35162,6 +36991,9 @@ SpeakStone_QuestTitles = {
 [86204]="Liberation of Undermine: The House Loses",
 [86261]="Homeward Bound to Safer Shores",
 [86271]="Sanity's Rest",
+]==],
+[==[
+
 [86272]="Counteracting the Black Blood",
 [86273]="Visit to the Shop",
 [86274]="Automation Solution",
@@ -35199,6 +37031,9 @@ SpeakStone_QuestTitles = {
 [86392]="Foxy Footwork",
 [86396]="The Better Part of Valorstones",
 [86399]="Don't Undermine the Crests",
+]==],
+[==[
+
 [86401]="Crest Transmutation",
 [86406]="[DNT] Camp Assignment",
 [86408]="My Hole in the Wall",
@@ -35237,6 +37072,9 @@ SpeakStone_QuestTitles = {
 [86520]="Hunt the Light",
 [86521]="Nexus-Point Xenas: Eclipse",
 [86522]="Daylight is Breaking",
+]==],
+[==[
+
 [86528]="A Cracked Holokey",
 [86530]="First, The Shells",
 [86531]="Work Disruption",
@@ -35320,6 +37158,9 @@ SpeakStone_QuestTitles = {
 [86653]="The Path of the Amani",
 [86654]="Gnarldin Bashing",
 [86655]="De Ancient Path",
+]==],
+[==[
+
 [86656]="Brutal Feast",
 [86657]="Shadebasin Watch",
 [86658]="The Crypt in the Mist",
@@ -35409,6 +37250,9 @@ SpeakStone_QuestTitles = {
 [86781]="Face the Past",
 [86782]="Atrium Hospital",
 [86783]="Rays of Sunshine",
+]==],
+[==[
+
 [86784]="Sticks and Bones",
 [86786]="The Void Hunter",
 [86791]="Missing Blackmaw Scouts",
@@ -35499,6 +37343,9 @@ SpeakStone_QuestTitles = {
 [86907]="The Den of Echoes",
 [86910]="Koozat's Trample",
 [86911]="Echoes and Memories",
+]==],
+[==[
+
 [86912]="Down the Rootways",
 [86913]="A Hut in Har'mara",
 [86914]="Tending to Har'mara",
@@ -35535,6 +37382,10 @@ SpeakStone_QuestTitles = {
 [87002]="Academic Aspirations",
 [87008]="Ad-Hoc Wedding Planner",
 [87010]="Calculation Container",
+]==],
+"",
+[==[
+
 [87254]="Curse Cleanse",
 [87256]="Alternative Medicine",
 [87267]="Demands Unmet",
@@ -35550,6 +37401,9 @@ SpeakStone_QuestTitles = {
 [87293]="Shameless Hawking",
 [87294]="A Truth Universally Acknowledged",
 [87295]="Deflective Surface",
+]==],
+[==[
+
 [87297]="Cashing the Check",
 [87298]="Void Fused Resin",
 [87299]="How Old Are These Things?",
@@ -35622,6 +37476,9 @@ SpeakStone_QuestTitles = {
 [87420]="Basket of Zo'kita Fruit",
 [87422]="Worldsoul: Undermine World Quests",
 [87423]="Worldsoul: Undermine Explorer",
+]==],
+[==[
+
 [87424]="Worldsoul: World Bosses",
 [87425]="Large Sticky Voidmass",
 [87426]="Flavorful Scraps",
@@ -35672,6 +37529,9 @@ SpeakStone_QuestTitles = {
 [87548]="A Dozen Veilshards",
 [87550]="Week 2: We're Really Taking Off",
 [87551]="Week 3: Spread the Word",
+]==],
+[==[
+
 [87552]="Week 4: They've Heard of You",
 [87553]="Week 5: Another Amazing Week!",
 [87554]="Week 6: It's the Finale!",
@@ -35683,7 +37543,19 @@ SpeakStone_QuestTitles = {
 [87583]="Delves: The Sluice Contains the Juice",
 [87597]="A Bag of Veilshards",
 [87672]="Void is in the Air",
+]==],
+[==[
+
 [87760]="Holy Diver",
+]==],
+"",
+"",
+"",
+"",
+"",
+"",
+[==[
+
 [88652]="Faceless Mask of the Nemesis",
 [88653]="Yolks on You",
 [88654]="A Full Shipment",
@@ -35713,6 +37585,9 @@ SpeakStone_QuestTitles = {
 [88701]="The Memory Remains",
 [88702]="Aegis of the Redeemer",
 [88703]="The Night Before",
+]==],
+[==[
+
 [88704]="The Patient Hunter",
 [88705]="Killing Blow",
 [88706]="Nothing Stands Forever",
@@ -35757,6 +37632,9 @@ SpeakStone_QuestTitles = {
 [88812]="Reclaiming Ravencrest",
 [88813]="The Head of the Serpent",
 [88821]="Making Contact",
+]==],
+[==[
+
 [88857]="Saving a Sentinel",
 [88870]="Honored with the Bilgewater Cartel",
 [88871]="Revered with the Bilgewater Cartel",
@@ -35795,6 +37673,9 @@ SpeakStone_QuestTitles = {
 [88942]="The Elves are Going to War",
 [88945]="Radiant Incursion: Rak-Zakaz",
 [88947]="Undermined Delves",
+]==],
+[==[
+
 [88968]="The Lord of Blackrock",
 [88969]="The Lord of Blackrock",
 [88974]="Eco-Stability",
@@ -35841,6 +37722,9 @@ SpeakStone_QuestTitles = {
 [89062]="Making a Deposit",
 [89063]="Making a Deposit",
 [89065]="Ray-cing for the Future",
+]==],
+[==[
+
 [89192]="A Hard Day's Work",
 [89193]="Arator",
 [89194]="Shake your Bee-hind",
@@ -35861,6 +37745,9 @@ SpeakStone_QuestTitles = {
 [89210]="Photography is the Bee's Knees",
 [89212]="Royal Photographer",
 [89213]="Flights of Fancy",
+]==],
+[==[
+
 [89221]="Leafing Things on the Ground",
 [89222]="Remnant of Azeroth",
 [89223]="Remnant of Azeroth",
@@ -35928,6 +37815,9 @@ SpeakStone_QuestTitles = {
 [89341]="The Great Feast",
 [89342]="VIP Haute Club Membership",
 [89343]="The Untethered Void",
+]==],
+[==[
+
 [89344]="What Doesn't See You",
 [89345]="The Untethered Horror",
 [89346]="Your Cut of the Spoils",
@@ -35987,6 +37877,9 @@ SpeakStone_QuestTitles = {
 [89467]="Infinite Research: Time to Raid, Forbidden Descent",
 [89470]="Ill Tidings",
 [89471]="Goblin Tinkering",
+]==],
+[==[
+
 [89473]="The Well of Eternity",
 [89474]="Forgiveness",
 [89475]="The Lonely Path of the Damned",
@@ -36068,6 +37961,9 @@ SpeakStone_QuestTitles = {
 [89597]="Infinite Research: Trial of Valor, Mythic",
 [89598]="Infinite Research: Nighthold, Normal",
 [89599]="Infinite Research: Nighthold, Heroic",
+]==],
+[==[
+
 [89600]="Infinite Research: The Nighthold, Mythic",
 [89601]="Infinite Research: Antorus, the Burning Throne, Mythic",
 [89602]="Infinite Research: Tomb of Sargeras, Heroic",
@@ -36087,6 +37983,11 @@ SpeakStone_QuestTitles = {
 [89681]="Infinite Research: Time to Raid, Trial of Valor",
 [89682]="Infinite Research: Trial of Valor, Normal",
 [89683]="Infinite Research: Time to Raid, Royal Athenaeum",
+]==],
+"",
+"",
+[==[
+
 [90087]="Distance Tracker (DNT)",
 [90093]="Prey Contract: Murloc Shadowhunter",
 [90094]="Echo of the Hunt",
@@ -36104,6 +38005,9 @@ SpeakStone_QuestTitles = {
 [90109]="Infinite Research: Clear the Skies",
 [90110]="Infinite Research: Gather Timewarped Samples",
 [90111]="Infinite Research: Combat Studies, Demonology",
+]==],
+[==[
+
 [90112]="Infinite Research: Combat Studies, Elite",
 [90115]="Infinite Research: Combat Studies, Groverunner",
 [90116]="Holy Threads",
@@ -36114,6 +38018,10 @@ SpeakStone_QuestTitles = {
 [90125]="Eliminate Purple Peat",
 [90126]="Eliminate Grubber",
 [90127]="Eliminate Arcana-Monger So'zer",
+]==],
+"",
+[==[
+
 [90467]="Tales of the Sky",
 [90468]="Ugh, Chores!",
 [90469]="Carry On, Wayward Kuri",
@@ -36128,6 +38036,9 @@ SpeakStone_QuestTitles = {
 [90487]="Ancient Allies",
 [90493]="The Heart of Tranquillien",
 [90494]="The Missing Magister",
+]==],
+[==[
+
 [90506]="Take Their Breath Away",
 [90507]="Logistics Challenges",
 [90508]="As The Crow Flies",
@@ -36178,6 +38089,9 @@ SpeakStone_QuestTitles = {
 [90620]="To the Ring",
 [90621]="Tiny Heroes' Journeys",
 [90622]="Not-Yet Defeated Champions",
+]==],
+[==[
+
 [90625]="On Dreaded Wings",
 [90626]="Sinew of Light",
 [90627]="Crafty the Crafter",
@@ -36225,6 +38139,9 @@ SpeakStone_QuestTitles = {
 [90748]="Quel'Danas",
 [90749]="Our Mutual Enemy",
 [90750]="More Work?",
+]==],
+[==[
+
 [90754]="Skyriding",
 [90755]="Time Flies",
 [90759]="The Cult Within",
@@ -36291,6 +38208,9 @@ SpeakStone_QuestTitles = {
 [90875]="Across Worlds",
 [90876]="Reluctant Hand",
 [90879]="Brewmaster's Kitchen",
+]==],
+[==[
+
 [90880]="Serving with Style",
 [90882]="Gnoll Way",
 [90883]="To Go'shek Farm",
@@ -36335,6 +38255,9 @@ SpeakStone_QuestTitles = {
 [90995]="The Future of The Fel Hammer",
 [91000]="A Humble Servant",
 [91001]="Clear de Way",
+]==],
+[==[
+
 [91009]="Durable Information Storage Container",
 [91026]="Gathering an Upgrade",
 [91030]="New Titan Directives",
@@ -36395,6 +38318,9 @@ SpeakStone_QuestTitles = {
 [91122]="Prey: Thorn-Witch Liset (Normal)",
 [91123]="Prey: Grothoz, the Burning Shadow (Normal)",
 [91124]="Prey: Dengzag, the Darkened Blaze (Normal)",
+]==],
+[==[
+
 [91136]="Memories in Stone",
 [91137]="Lost in Light",
 [91138]="I am the Creator and Destroyer",
@@ -36466,6 +38392,9 @@ SpeakStone_QuestTitles = {
 [91261]="Prey: Imperator Enigmalia (Nightmare)",
 [91262]="Prey: Knight-Errant Bloodshatter (Nightmare)",
 [91263]="Prey: Vylenna the Defector (Nightmare)",
+]==],
+[==[
+
 [91264]="Prey: Lost Theldrin (Nightmare)",
 [91265]="Prey: Neydra the Starving (Nightmare)",
 [91266]="Prey: Thornspeaker Edgath (Nightmare)",
@@ -36519,6 +38448,9 @@ SpeakStone_QuestTitles = {
 [91388]="Uncommon Threads",
 [91389]="Clothes Make the Man",
 [91391]="Still Scouting",
+]==],
+[==[
+
 [91398]="Tomes of Terror",
 [91399]="Ashes of the Void",
 [91400]="Blades of the Fallen",
@@ -36582,6 +38514,9 @@ SpeakStone_QuestTitles = {
 [91500]="An Explosive Gambit",
 [91504]="Arcane Amassing",
 [91505]="Daggers in My Spine",
+]==],
+[==[
+
 [91522]="Order from Chaos",
 [91525]="Head Hunting: Loom'ithar",
 [91526]="Head Hunting: Forgeweaver Araz",
@@ -36653,6 +38588,9 @@ SpeakStone_QuestTitles = {
 [91631]="Epoch Progress",
 [91632]="The End of an Epoch Journey",
 [91639]="Embrace Your Own Legend",
+]==],
+[==[
+
 [91685]="Ley of the Land",
 [91688]="To the Summit of Eternity",
 [91691]="The Vanishing of Iridikron",
@@ -36699,6 +38637,9 @@ SpeakStone_QuestTitles = {
 [91770]="Bark Bite",
 [91772]="Shhh! We're Hunting Kobolds",
 [91775]="Book Return",
+]==],
+[==[
+
 [91777]="Rare Books",
 [91780]="Ethereal Delves",
 [91781]="Seasonal Reminder",
@@ -36763,6 +38704,9 @@ SpeakStone_QuestTitles = {
 [91900]="A Sealed Crate",
 [91901]="A Sealed Crate",
 [91902]="A Sealed Crate",
+]==],
+[==[
+
 [91904]="A Sealed Crate",
 [91905]="A Sealed Crate",
 [91906]="A Sealed Crate",
@@ -36840,6 +38784,9 @@ SpeakStone_QuestTitles = {
 [92028]="Pardon the Interruption",
 [92030]="A New Tradition",
 [92031]="Meet the Vandals",
+]==],
+[==[
+
 [92061]="Rising Storm",
 [92064]="Tree Free",
 [92065]="Blackmaw Reclamation",
@@ -36867,6 +38814,9 @@ SpeakStone_QuestTitles = {
 [92157]="Ritual Activity",
 [92158]="Let It In",
 [92159]="A Final Destination",
+]==],
+[==[
+
 [92163]="The Loa of Murlocs",
 [92164]="Murloc Madness",
 [92165]="Fish Are Food, Not Friends",
@@ -36882,6 +38832,9 @@ SpeakStone_QuestTitles = {
 [92182]="The Sheep or the Wolf",
 [92185]="The Tale of the Frost Lord",
 [92189]="Back to the Grind",
+]==],
+[==[
+
 [92317]="Stolen Life",
 [92319]="A Favor to Axe",
 [92320]="Still Behind Enemy Portals",
@@ -36915,6 +38868,9 @@ SpeakStone_QuestTitles = {
 [92407]="Hidey-Hole",
 [92408]="Material Gains",
 [92415]="Remember That I Love You",
+]==],
+[==[
+
 [92417]="Farm to Table",
 [92420]="Ignite the Skies: Southern Kalimdor",
 [92421]="Light's Justice",
@@ -37002,6 +38958,9 @@ SpeakStone_QuestTitles = {
 [92535]="Witchbane Truffles",
 [92536]="Bewitched Berry Bites",
 [92537]="Hexed Honeycombs",
+]==],
+[==[
+
 [92544]="Al'Aketh Thugs",
 [92550]="Havoc in the Highlands",
 [92551]="Stolen Supplies",
@@ -37061,6 +39020,9 @@ SpeakStone_QuestTitles = {
 [92661]="Hammer Meet Anvil",
 [92662]="Core Collapse",
 [92671]="Lorewalking: Rise of the Horde",
+]==],
+[==[
+
 [92673]="Lorewalking: In Pride's Wake",
 [92675]="Lorewalking: The Weight of Doubt",
 [92676]="Lorewalking: In Another's Footsteps",
@@ -37121,6 +39083,9 @@ SpeakStone_QuestTitles = {
 [92753]="Destruction in Deadmines",
 [92754]="A New Need for Shadow Protection",
 [92755]="Mysterious Mysticism",
+]==],
+[==[
+
 [92811]="Economic Warfare",
 [92812]="Economic Warfare",
 [92814]="I Need a Tailor",
@@ -37197,6 +39162,9 @@ SpeakStone_QuestTitles = {
 [92925]="The Glint of History",
 [92926]="Prey: Astalor's Initiative",
 [92927]="Echoed Steps",
+]==],
+[==[
+
 [92928]="What Was Buried",
 [92929]="Lurking in the Dark",
 [92930]="Written by the Victors",
@@ -37296,6 +39264,9 @@ SpeakStone_QuestTitles = {
 [93050]="Altar History",
 [93051]="The Final Exam",
 [93055]="Extracurriculars",
+]==],
+[==[
+
 [93056]="A Lesson in Alacrity",
 [93057]="A House For You",
 [93058]="Saving Our Own",
@@ -37390,6 +39361,9 @@ SpeakStone_QuestTitles = {
 [93180]="Shrine Preparations",
 [93181]="Temple and a Teapot",
 [93182]="Healing Homeward",
+]==],
+[==[
+
 [93188]="Return to Orgrul",
 [93191]="Unspeaking Witnesses of History",
 [93194]="Half-Finished Tales",
@@ -37414,6 +39388,9 @@ SpeakStone_QuestTitles = {
 [93265]="Severing the Serpent's Head",
 [93266]="Drumming Up the Troops",
 [93269]="Top of the Post",
+]==],
+[==[
+
 [93317]="Crab Season",
 [93318]="WANTED: Vulgara the Insatiable",
 [93319]="Pilfered Windstones",
@@ -37467,6 +39444,9 @@ SpeakStone_QuestTitles = {
 [93435]="Four Instigators",
 [93436]="Hex the Innocent, Disrupt the Guilty",
 [93437]="In Their Own Blood",
+]==],
+[==[
+
 [93440]="Personal History",
 [93443]="Lost Shipping Crate",
 [93444]="Bait the Beast",
@@ -37500,6 +39480,9 @@ SpeakStone_QuestTitles = {
 [93551]="Praise",
 [93552]="Harvesting Windstones",
 [93567]="Ends Meet",
+]==],
+[==[
+
 [93568]="Partially Digested Collar",
 [93572]="To Serve The Draenei",
 [93574]="Corpsefeeder's Carapace",
@@ -37547,7 +39530,6 @@ SpeakStone_QuestTitles = {
 [93683]="Conditional Objectives - Singular",
 [93684]="The Found One",
 [93685]="To Serve Kum'isha",
-[93686]="Kum'isha's Endeavors",
 [93687]="Taste True Power",
 [93689]="Friend of the Kirin Tor",
 [93690]="Alchemy Services Requested",
@@ -37556,6 +39538,9 @@ SpeakStone_QuestTitles = {
 [93693]="Inscription Services Requested",
 [93694]="Jewelcrafting Services Requested",
 [93695]="Leatherworking Services Requested",
+]==],
+[==[
+
 [93696]="Tailoring Services Requested",
 [93697]="Shimmering Melodies",
 [93698]="Splintered Radiance",
@@ -37625,6 +39610,9 @@ SpeakStone_QuestTitles = {
 [93801]="Calculated Culling",
 [93810]="Masters' Perch",
 [93816]="Putting it Together",
+]==],
+[==[
+
 [93825]="Barkbound Blessings",
 [93826]="Deal Dread to Deadwood",
 [93827]="Windswept Wards",
@@ -37683,6 +39671,9 @@ SpeakStone_QuestTitles = {
 [93948]="Deliver the Signet",
 [93949]="Bugged",
 [93951]="A Little Beauty",
+]==],
+[==[
+
 [93952]="Balance Through Strength",
 [93958]="The Inner Sanctum",
 [93963]="Exploring the Alliance",
@@ -37709,6 +39700,10 @@ SpeakStone_QuestTitles = {
 [94055]="The Domanaar's Plan",
 [94056]="A Golden Pull",
 [94057]="A Golden Pull",
+]==],
+"",
+[==[
+
 [94210]="Feathering the Nest",
 [94212]="Craftsman's Writ: Elixir of Wisdom",
 [94213]="Craftsman's Writ: Lesser Mana Potion",
@@ -37834,6 +39829,9 @@ SpeakStone_QuestTitles = {
 [94333]="Craftsman's Writ: Ebon Shiv",
 [94334]="Craftsman's Writ: Masterwork Target Dummy",
 [94335]="Craftsman's Writ: Green Lens",
+]==],
+[==[
+
 [94336]="Craftsman's Writ: Lifelike Mechanical Toad",
 [94337]="Craftsman's Writ: Gnomish Alarm-O-Bot",
 [94338]="Craftsman's Writ: Goblin Jumper Cables XL",
@@ -37912,6 +39910,9 @@ SpeakStone_QuestTitles = {
 [94453]="One Hundred Percent Completed",
 [94455]="Home at Last",
 [94457]="Midnight: Battlegrounds",
+]==],
+[==[
+
 [94464]="Heritage of the Haranir",
 [94465]="Call of Fire",
 [94466]="Call of Fire",
@@ -37968,6 +39969,9 @@ SpeakStone_QuestTitles = {
 [94556]="Jom-jom's Escape",
 [94568]="The Cult's True Plans",
 [94582]="[PH] Abundant Power",
+]==],
+[==[
+
 [94613]="My Kingdom for a Horse",
 [94614]="Freshwater Fiends",
 [94615]="Foal Play",
@@ -37991,6 +39995,9 @@ SpeakStone_QuestTitles = {
 [94678]="Gnoll Infestation",
 [94679]="Snargl's Snout",
 [94680]="Twilight Missives",
+]==],
+[==[
+
 [94727]="Digging for Answers",
 [94733]="Our Ogre Friend",
 [94734]="A Boar's Delight",
@@ -38052,6 +40059,9 @@ SpeakStone_QuestTitles = {
 [94844]="Voidscar Arena: For My Horde",
 [94845]="Voidscar Arena: The Bastion of Might",
 [94847]="Preparations Underway",
+]==],
+[==[
+
 [94848]="Voidscar Arena: Pre-Provoked Violence",
 [94849]="Voidscar Arena: A Familiar Grudge",
 [94850]="If You Build It",
@@ -38128,6 +40138,9 @@ SpeakStone_QuestTitles = {
 [94973]="Krol'dok Moulding",
 [94974]="Key Ingredients",
 [94975]="A Token of Vengeance",
+]==],
+[==[
+
 [94978]="Taming the Beast",
 [94979]="Taming the Beast",
 [94980]="Krol'dok Moulding",
@@ -38165,6 +40178,9 @@ SpeakStone_QuestTitles = {
 [95069]="Torn Twilight Missive",
 [95070]="Permafrosted Keystone",
 [95071]="Enchanted Naga Scroll",
+]==],
+[==[
+
 [95107]="Deeproar Down",
 [95108]="Mystic Mix",
 [95111]="An Underrated Talent",
@@ -38221,6 +40237,9 @@ SpeakStone_QuestTitles = {
 [95217]="The Quarry's Smith",
 [95218]="More of the Same",
 [95219]="From Port to Port",
+]==],
+[==[
+
 [95245]="Midnight: World Tour",
 [95248]="To the Summit of Eternity",
 [95250]="Abominable Creatures",
@@ -38272,6 +40291,9 @@ SpeakStone_QuestTitles = {
 [95349]="The Earthen Ring",
 [95350]="Welcome to Azeroth",
 [95355]="The Messenger",
+]==],
+[==[
+
 [95373]="A Nebulous Endeavour",
 [95378]="The Hydra's Head",
 [95379]="A Revenge So Sweet",
@@ -38312,6 +40334,9 @@ SpeakStone_QuestTitles = {
 [95472]="Consolation Prize",
 [95482]="Lost Animals",
 [95483]="Thrall Needs to Know",
+]==],
+[==[
+
 [95494]="Bruised Pride and Lion Hides",
 [95495]="The Hermit Tanner",
 [95507]="Vrang's Game",
@@ -38346,6 +40371,9 @@ SpeakStone_QuestTitles = {
 [95611]="Rites of Respect",
 [95613]="Keeping the Light On",
 [95615]="In Memoriam",
+]==],
+[==[
+
 [95621]="Trouble in the Valley",
 [95642]="Abominable Magics",
 [95643]="Indiscriminate Purge",
@@ -38357,6 +40385,9 @@ SpeakStone_QuestTitles = {
 [95682]="Open the Maw",
 [95697]="Changing Tastes",
 [95737]="Seeking Caitlin",
+]==],
+[==[
+
 [95748]="The Gurubashi Legends of Old",
 [95751]="Odd Totems",
 [95753]="Challenge of the Desert Wolf",
@@ -38398,7 +40429,6 @@ SpeakStone_QuestTitles = {
 [95818]="A Quick Craft",
 [95819]="Sign Me Up!",
 [95820]="Karolek",
-[95821]="A Quick Craft",
 [95822]="Twisted Vine Licorice",
 [95825]="Blighted Core Caramels",
 [95826]="Sugar Run",
@@ -38407,6 +40437,9 @@ SpeakStone_QuestTitles = {
 [95829]="Rotleaf Wafers",
 [95842]="Midnight: Void Assaults",
 [95843]="Midnight: Ritual Sites",
+]==],
+[==[
+
 [95882]="WANTED: Scoutmaster Vargas",
 [95883]="The Tortured Soul",
 [95884]="The Offering Stone",
@@ -38439,6 +40472,9 @@ SpeakStone_QuestTitles = {
 [95992]="WANTED: Ghostmaw",
 [95998]="The Great Outdoors",
 [95999]="WANTED: Incinerator Gar'im",
+]==],
+[==[
+
 [96003]="Drawing Down the Malevolent",
 [96004]="Prey: A Slithering Threat",
 [96009]="High Stakes",
@@ -38516,6 +40552,9 @@ SpeakStone_QuestTitles = {
 [96124]="A Small Bundle of Goods",
 [96125]="In Need of Relief",
 [96126]="An Ogre's Captive",
+]==],
+[==[
+
 [96130]="Chakuyak",
 [96131]="An Oldstone But An Old Friend",
 [96135]="Heed My Call",
@@ -38546,6 +40585,9 @@ SpeakStone_QuestTitles = {
 [96246]="Blackmaw Pouches",
 [96252]="Tarnished Treasures",
 [96255]="Amalgamated Marrow",
+]==],
+[==[
+
 [96259]="Defending the Dead",
 [96260]="Stronger than Steel",
 [96261]="The Broodmother",
@@ -38584,6 +40626,9 @@ SpeakStone_QuestTitles = {
 [96381]="A Bit of Wet Work",
 [96382]="A New Approach",
 [96383]="Legacy Reward: Spectral Bear Cub",
+]==],
+[==[
+
 [96388]="Joining the Abyss Anglers",
 [96389]="A Place to Negotiate",
 [96390]="Nip 'Em in the Bud",
@@ -38634,6 +40679,9 @@ SpeakStone_QuestTitles = {
 [96508]="Grovewarden's Halberd",
 [96509]="Grovewarden's Greatsword",
 [96510]="Elder Glowmite",
+]==],
+[==[
+
 [96523]="Living Legend",
 [96525]="Prey: Out of Our Depth",
 [96528]="Prey: Anguish from Beyond",
@@ -38689,6 +40737,9 @@ SpeakStone_QuestTitles = {
 [96637]="Veteran Symposium",
 [96638]="The Adventurer",
 [96639]="Patrolling the Temple",
+]==],
+[==[
+
 [96640]="Bounty of the Cursed",
 [96641]="Relentless Strikes",
 [96642]="Decisive Incursions",
@@ -38730,6 +40781,9 @@ SpeakStone_QuestTitles = {
 [96744]="Bouncy Mushrooms",
 [96745]="Aerospores",
 [96746]="Sporefall: Rotmire",
+]==],
+[==[
+
 [96770]="The Witch Doctor's Head",
 [96771]="Vengeance of the Highborne",
 [96772]="The Dragon's Journal",
@@ -38767,14 +40821,18 @@ SpeakStone_QuestTitles = {
 [96876]="Ukor's Lost Pack",
 [96877]="Halikor's Hoof",
 [96895]="The Argent Emissary",
+]==],
+[==[
+
 [96896]="A Righteous Cause",
 [96897]="The Cult of the Damned",
 [96898]="Remnants of War",
 [96899]="Bandarion Keep",
 [96912]="Field of Honor: Week 1",
 [96913]="Field of Honor: Week 2",
-[96914]="Field of Honor: Week 3",
+[96915]="Field of Honor: Week 4",
 [96916]="Field of Honor: Week 5",
+[96917]="Field of Honor: Week 6",
 [96930]="The Capricious Corvid",
 [96931]="Heading Up the Mountain",
 [96936]="Accolades for the Umbral Contender",
@@ -38812,6 +40870,9 @@ SpeakStone_QuestTitles = {
 [97017]="Your First Riding Ram",
 [97018]="Learning to Ride",
 [97022]="Report to Danitha",
+]==],
+[==[
+
 [97026]="Esoteric Ingredients",
 [97029]="Eluvi'ana",
 [97031]="Vilaldoun Valediction",
@@ -38849,6 +40910,9 @@ SpeakStone_QuestTitles = {
 [97148]="Candy Bucket",
 [97150]="Candy Bucket",
 [97151]="Candy Bucket",
+]==],
+[==[
+
 [97152]="Candy Bucket",
 [97154]="Candy Bucket",
 [97155]="Candy Bucket",
@@ -38892,6 +40956,7 @@ SpeakStone_QuestTitles = {
 [97223]="Bloodtalon Matriarch",
 [97225]="Forgotten Loa Idols",
 [97234]="Reading Room",
+[97235]="A Ring of Gems",
 [97236]="Fang of Githyiss",
 [97237]="Shelf Picked",
 [97242]="Yelmak's Medley",
@@ -38911,6 +40976,9 @@ SpeakStone_QuestTitles = {
 [97275]="Whuut's the Rush",
 [97277]="Grund and Gozwin",
 [97279]="Wayward Weapons",
+]==],
+[==[
+
 [97281]="A Simmering Storm",
 [97282]="Stormy Potential",
 [97284]="Vahlarriel's Vengeance",
@@ -38938,14 +41006,18 @@ SpeakStone_QuestTitles = {
 [97403]="Two-Headed Ravagers",
 [97404]="Too Bad to Bear",
 [97405]="Noise Complaints",
+]==],
+[==[
+
 [97411]="An Earnest Proposition",
 [97412]="Just Compensation",
-[97413]="Anthion's Parting Words",
 [97414]="Saving the Best for Last",
 [97420]="Reduce, Reuse, Reconcile",
 [97446]="Your First Riding Kodo",
 [97447]="An Earnest Proposition",
 [97448]="Just Compensation",
+[97449]="Anthion's Parting Words",
+[97450]="Saving the Best for Last",
 [97453]="Weed Whacked",
 [97454]="Seasonal Refresher: Midnight",
 [97455]="Call of the Bell",
@@ -38964,6 +41036,9 @@ SpeakStone_QuestTitles = {
 [97530]="Dunemaul Dues",
 [97534]="Gritty Business",
 [97535]="A Bargain You Won't Refuse",
+]==],
+[==[
+
 [97536]="Gnomish Garbage",
 [97538]="Pigments for Paints",
 [97539]="Silky Sutures",
@@ -38985,9 +41060,15 @@ SpeakStone_QuestTitles = {
 [97661]="The Protection of the Med'jai",
 [97662]="The Winds of Tok'jara",
 [97663]="Supplies and Studies",
+]==],
+[==[
+
 [97668]="The Watchful Gaze of Szarith",
 [97669]="The Luck of the Bound Spirit",
 [97670]="A Handful of Voidlight Marl",
+]==],
+[==[
+
 [97821]="Mirage Mirror",
 [97883]="End of the Dark Horde",
 [97884]="Armory of Sunnyglade",
@@ -39010,6 +41091,9 @@ SpeakStone_QuestTitles = {
 [97917]="Camping 101: Enchanting",
 [97918]="Camping 101: Engineering",
 [97919]="Camping 101: First Aid",
+]==],
+[==[
+
 [97920]="Camping 101: Fishing",
 [97921]="Camping 101: Herbalism",
 [97922]="Camping 101: Leatherworking",
@@ -39076,6 +41160,9 @@ SpeakStone_QuestTitles = {
 [98028]="Baron Marinous",
 [98042]="It's All Fun and Games Until...",
 [98046]="Crown of the Earth",
+]==],
+[==[
+
 [98059]="Hillsbrad's Hoard",
 [98065]="Crown of the Earth",
 [98067]="Eyes of the Sentinels",
@@ -39092,6 +41179,9 @@ SpeakStone_QuestTitles = {
 [98156]="Packaged Pristine Pelts",
 [98166]="Your First Horse",
 [98172]="Trailing Xal'atath",
+]==],
+[==[
+
 [98189]="Return the Statuette",
 [98190]="A Friend of the Family",
 [98191]="A Friend of the Family",
@@ -39136,6 +41226,9 @@ SpeakStone_QuestTitles = {
 [98298]="Arugal's Folly",
 [98299]="Stop the Spread",
 [98300]="Word to Ironforge",
+]==],
+[==[
+
 [98310]="Gleaning Our Future",
 [98313]="For Further Study",
 [98319]="Secure the Mountain",
@@ -39181,6 +41274,9 @@ SpeakStone_QuestTitles = {
 [98427]="Ceasing Operations",
 [98428]="Vaults of Atal'Utek: The Altar of Corrosion",
 [98430]="The Longwalkers",
+]==],
+[==[
+
 [98435]="Thunderhorn's Report",
 [98447]="The Valor Family",
 [98459]="A Lack of Virtue",
@@ -39196,14 +41292,18 @@ SpeakStone_QuestTitles = {
 [98512]="Al'Aketh Assassins",
 [98515]="Vaults of Atal'Utek: A Toxic Tour",
 [98517]="Call of Fire",
-[98529]="Junkboxes Needed",
 [98545]="Leonid's Letter",
+]==],
+[==[
+
 [98574]="Hallowed Memorandum",
 [98575]="Tainted Tablet",
 [98576]="Glyphic Parchment",
 [98581]="Archaic Rune",
 [98601]="A Difficult Path",
-[98685]="Libram of Binding",
+]==],
+[==[
+
 [98731]="Blessings of the Great Cat Spirit",
 [98738]="Blessings of the Great Windborne Cat Spirit",
 [98739]="Blessings of the Great Cat Spirit",
@@ -39212,6 +41312,9 @@ SpeakStone_QuestTitles = {
 [98764]="The Slayer's Tale",
 [98765]="The Witch's Tale",
 [98815]="Highland Hides",
+]==],
+[==[
+
 [98823]="Earthen Echo",
 [98824]="Prehistoric Prism",
 [98829]="The Hero's Saga",
@@ -39227,17 +41330,13 @@ SpeakStone_QuestTitles = {
 [98889]="Conflict at Darkspear Islands",
 [98890]="Conflict at Darkspear Islands",
 [98891]="Conflict at Darkspear Islands",
-[98892]="Conflict at Darkspear Islands",
 [98893]="Conflict at Darkspear Islands",
-[98894]="Conflict at Darkspear Islands",
 [98895]="Darkspear Islands Clash",
 [98896]="Darkspear Islands Clash",
 [98897]="Darkspear Islands Clash",
 [98898]="Darkspear Islands Clash",
 [98899]="Darkspear Islands Clash",
-[98900]="Darkspear Islands Clash",
 [98901]="Darkspear Islands Clash",
-[98902]="Darkspear Islands Clash",
 [98903]="The Battle for Darkspear Islands!",
 [98904]="The Battle for Darkspear Islands!",
 [98905]="The Battle for Darkspear Islands!",
@@ -39246,9 +41345,13 @@ SpeakStone_QuestTitles = {
 [98908]="The Battle for Darkspear Islands!",
 [98910]="Darkspear's Basic Care Package",
 [98913]="Theramore Basic Care Package",
+]==],
+[==[
+
 [98951]="Akil'zon's Roost",
 [98961]="Jan'alai's Refuge",
 [98962]="The Cave Towers",
+[98970]="The Eyes of the Spire",
 [98977]="Mossheart the Elder",
 [98983]="Frostleaf the Elder",
 [99046]="The Lost Runner",
@@ -39259,6 +41362,9 @@ SpeakStone_QuestTitles = {
 [99051]="Threat from Below",
 [99052]="Threat from Below",
 [99053]="Escaping Ban'ethil",
+]==],
+[==[
+
 [99073]="Easing Suffering",
 [99079]="Longwalker Malah",
 [99080]="Drive Them Out",
@@ -39291,11 +41397,14 @@ SpeakStone_QuestTitles = {
 [99192]="A Donation of Silk",
 [99193]="A Donation of Mageweave",
 [99194]="A Donation of Runecloth",
+[99195]="Additional Runecloth",
 [99196]="A Donation of Wool",
 [99197]="A Donation of Silk",
 [99198]="A Donation of Mageweave",
 [99199]="A Donation of Runecloth",
-[99200]="Additional Runecloth",
+]==],
+[==[
+
 [99201]="Swift as the Wind",
 [99202]="Swift as the Wind",
 [99203]="Swift as the Wind",
@@ -39323,9 +41432,17 @@ SpeakStone_QuestTitles = {
 [99306]="The Labyrinth of Kindo'jan",
 [99312]="On the Trail of Kindo'jan",
 [99326]="Your First Horse",
+]==],
+[==[
+
 [99366]="An Epic Ride",
 [99367]="An Epic Ride",
 [99411]="Kyle's Gone Missing!",
 [99435]="The Great Masquerade",
+]==],
+"",
+[==[
+
 [99670]="Return to Jereman",
+]==],
 }
