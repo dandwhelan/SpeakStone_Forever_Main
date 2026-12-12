@@ -9574,6 +9574,9 @@ SpeakStone_GossipTexts = {
   ["The Wind Spirits have left us. Now, only mindless echoes remain. Be wary, however. These winds are neither kind, nor gentle."]=1,
   ["The Wind Spirits have left us. Now, only mindless echoes now remain. Be wary, however. These winds are neither kind, nor gentle."]=1,
 },
+[249518]={ -- Morqhan Arkanev
+  ["It was a lot of work to get here. Sometimes you need to take some time out to appreciate how far you've come."]=1,
+},
 [249549]={ -- Fenwick Togglespring
   ["Struggling noises Sprockets and steam valves, help!"]=1,
 },
