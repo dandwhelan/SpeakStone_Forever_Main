@@ -84,24 +84,9 @@ end
 -- strings used to be; touching one throws, so everything from a unit is
 -- checked before use.
 -- --------------------------------------------------------------------------
-local function IsSecret(val)
-    if val == nil then return false end
-    if issecretvalue and issecretvalue(val) then return true end
-    if SecretUtil and SecretUtil.IsSecretValue and SecretUtil.IsSecretValue(val) then return true end
-    return false
-end
-
--- "Creature-0-<server>-<instance>-<zone>-<creatureID>-<spawn>"
-local function CreatureIDFromGUID(guid)
-    if not guid or IsSecret(guid) or type(guid) ~= "string" then
-        return nil
-    end
-    local ok, unitType, _, _, _, _, creatureID = pcall(strsplit, "-", guid)
-    if ok and (unitType == "Creature" or unitType == "Vehicle") then
-        return tonumber(creatureID)
-    end
-    return nil
-end
+-- Both live in SpeakStone_Main.lua, which loads first.
+local IsSecret = addon.IsSecret
+local CreatureIDFromGUID = addon.CreatureIDFromGUID
 
 -- Resolve who is actually speaking, or admit that it cannot.
 --
@@ -248,36 +233,12 @@ local function SelfNameList()
     return nameList
 end
 
-local function IsWordByte(b)
-    if not b then return false end
-    return b >= 128 or (b >= 65 and b <= 90) or (b >= 97 and b <= 122)
-        or (b >= 48 and b <= 57) or b == 95
-end
-
 -- Replace whole-word occurrences of `name` with "$n" so a short character name
--- like "Co" never turns "Come" or "Cooking" into "$nme" or "$noking".
+-- like "Co" never turns "Come" or "Cooking" into "$nme" or "$noking". The one
+-- copy lives in SpeakStone_Main.lua, which loads first: the live gossip and
+-- voiced-line lookups there must swap the name exactly the way this stores it.
 local function ReplaceWholeWord(text, name)
-    local nlen = #name
-    if nlen == 0 then return text end
-    local out, pos, last = nil, 1, 1
-    while true do
-        local s, e = text:find(name, pos, true)
-        if not s then break end
-        local before = s > 1 and text:byte(s - 1) or nil
-        local after = e < #text and text:byte(e + 1) or nil
-        if not IsWordByte(before) and not IsWordByte(after) then
-            out = out or {}
-            out[#out + 1] = text:sub(last, s - 1)
-            out[#out + 1] = "$n"
-            last = e + 1
-            pos = e + 1
-        else
-            pos = s + 1
-        end
-    end
-    if not out then return text end
-    out[#out + 1] = text:sub(last)
-    return table.concat(out)
+    return addon.ReplaceWholeWord(text, name, "$n")
 end
 
 local function Detokenize(text)
@@ -472,18 +433,10 @@ addon.HarvestRecordSpeaker = RecordSpeaker
 -- ID to fold into. Some NPCs cycle through several greeting variants, so
 -- distinct texts are kept as a list, deduplicated by exact match so revisiting
 -- does not grow it without bound.
-local function RecordGossip(speaker, text)
+-- -> key, npcID for this speaker's gossip bucket; nil when nothing says who spoke.
+local function GossipKey(speaker)
     local npcID, npcName = speaker.id, speaker.name
-    if not text or text == "" then return end
-    -- With no way to say who spoke, the line cannot be voiced by anyone in
-    -- particular, so there is nothing worth storing.
-    if not npcID and not npcName then return end
-
-    -- Before the duplicate check, not after: two greetings differing only by
-    -- the player's name are the same greeting, and comparing raw strings
-    -- would store both.
-    text = Detokenize(text)
-
+    if not npcID and not npcName then return nil end
     local gossip = Store().gossip
     local key = npcID
 
@@ -505,13 +458,13 @@ local function RecordGossip(speaker, text)
         key = "name:" .. (npcName or "unknown")
         npcID = nil
     end
+    return key, npcID
+end
 
-    if Store().sent[SentKey("g", key, text)] then
-        DebugPrint("SpeakStone: gossip from " .. tostring(npcName or key)
-            .. " already exported earlier, not captured again.")
-        return
-    end
-
+-- The bucket under `key`, made if missing, with the speaker's details brought up to date.
+local function GossipEntry(speaker, key, npcID)
+    local gossip = Store().gossip
+    local npcName = speaker.name
     local entry = gossip[key]
     if not entry then
         entry = { npcName = npcName, npcID = npcID, texts = {} }
@@ -526,6 +479,29 @@ local function RecordGossip(speaker, text)
     entry.npcRaceToken = speaker.raceToken or entry.npcRaceToken
     entry.npcModelFileID = speaker.modelFileID or entry.npcModelFileID
     entry.npcCreatureType = speaker.creatureType or entry.npcCreatureType
+    return entry
+end
+
+local function RecordGossip(speaker, text)
+    if not text or text == "" then return end
+    -- With no way to say who spoke, the line cannot be voiced by anyone in
+    -- particular, so there is nothing worth storing.
+    local key, npcID = GossipKey(speaker)
+    if not key then return end
+    local npcName = speaker.name
+
+    -- Before the duplicate check, not after: two greetings differing only by
+    -- the player's name are the same greeting, and comparing raw strings
+    -- would store both.
+    text = Detokenize(text)
+
+    if Store().sent[SentKey("g", key, text)] then
+        DebugPrint("SpeakStone: gossip from " .. tostring(npcName or key)
+            .. " already exported earlier, not captured again.")
+        return
+    end
+
+    local entry = GossipEntry(speaker, key, npcID)
     -- Per variant, parallel to texts: which character first captured it,
     -- and how often and when it has been seen since. A greeting that stops
     -- appearing after a story beat keeps an old "last"; the one that
@@ -545,7 +521,7 @@ local function RecordGossip(speaker, text)
             end
             DebugPrint("SpeakStone: gossip from " .. tostring(npcName or key)
                 .. " already captured (seen " .. entry.seen[i].count .. "x).")
-            return
+            return entry
         end
     end
     table.insert(entry.texts, text)
@@ -553,6 +529,35 @@ local function RecordGossip(speaker, text)
     entry.chars[i] = CurrentCharIndex()
     entry.seen[i] = { count = 1, first = now, last = now }
     DebugPrint("SpeakStone: captured gossip from " .. tostring(npcName or key) .. ".")
+    return entry
+end
+
+-- The choices on an NPC's gossip window, by the server's gossipOptionID (6.4). The greeting alone says nothing about
+-- what lies behind each option, and a line behind one is only captured if somebody clicks it. With the ids the site
+-- can list, per NPC, which options nobody has opened yet and send harvesters straight there. The option text is the
+-- player's own line, not the NPC's, so it is kept for the list and never voiced.
+-- Recorded whatever became of the greeting: an NPC whose greeting is already voiced, or was sent before, is exactly
+-- the one whose unopened options are worth listing. Kept on the NPC's gossip entry (made with no texts if need be);
+-- each option is cleared on its own once sent (SentKey "o"), and never recorded again after that.
+local MAX_OPTIONS = 32
+local function RecordGossipOptions(speaker)
+    if not C_GossipInfo or not C_GossipInfo.GetOptions then return end
+    local ok, options = pcall(C_GossipInfo.GetOptions)
+    if not ok or type(options) ~= "table" then return end
+    local key, npcID = GossipKey(speaker)
+    if not key then return end
+    local sent, entry = Store().sent, nil
+    for i, option in ipairs(options) do
+        if i > MAX_OPTIONS then break end
+        local id, name = option.gossipOptionID, option.name
+        if type(id) == "number" and not IsSecret(id) and id > 0
+            and type(name) == "string" and name ~= "" and not IsSecret(name)
+            and not sent[SentKey("o", key, id)] then
+            entry = entry or GossipEntry(speaker, key, npcID)
+            entry.options = entry.options or {}
+            entry.options[id] = Detokenize(name)
+        end
+    end
 end
 
 -- NPC chat lines. Same bucket shape as gossip ({ npcName, npcID, texts }),
@@ -674,6 +679,7 @@ frame:RegisterEvent("QUEST_DETAIL")
 frame:RegisterEvent("QUEST_PROGRESS")
 frame:RegisterEvent("QUEST_COMPLETE")
 frame:RegisterEvent("GOSSIP_SHOW")
+frame:RegisterEvent("QUEST_GREETING")
 frame:RegisterEvent("ITEM_TEXT_READY")
 frame:RegisterEvent("CHAT_MSG_MONSTER_SAY")
 frame:RegisterEvent("CHAT_MSG_MONSTER_YELL")
@@ -706,6 +712,23 @@ local function OnHarvestEvent(_, event, ...)
             DebugPrint("SpeakStone: gossip from " .. who .. " has no greeting text.")
         elseif addon.GossipTextKnown and addon.GossipTextKnown(speaker.id, text) then
             DebugPrint("SpeakStone: gossip from " .. who .. " already voiced, not captured.")
+        else
+            RecordGossip(speaker, text)
+        end
+        RecordGossipOptions(speaker)
+        return
+    end
+
+    -- A quest giver offering several quests opens a greeting window instead of gossip, and its text
+    -- (GetGreetingText) is the NPC speaking just the same. Never captured before 6.4: filed as that NPC's gossip, so
+    -- the site, the export and the clip lookup treat it like any other greeting.
+    if event == "QUEST_GREETING" then
+        local speaker = CurrentSpeaker()
+        local ok, text = pcall(GetGreetingText)
+        if not ok or IsSecret(text) or type(text) ~= "string" or text == "" then
+            return
+        elseif addon.GossipTextKnown and addon.GossipTextKnown(speaker.id, text) then
+            DebugPrint("SpeakStone: quest greeting already voiced, not captured.")
         else
             RecordGossip(speaker, text)
         end
@@ -789,14 +812,21 @@ local REMIND_INTERVAL = 3 * 24 * 60 * 60
 -- Top-level entries only -- quests, NPCs and books -- which is the same thing
 -- the export counts. Deliberately not the full per-passage walk HarvestCounts
 -- does: this runs at login, where the cheap answer is the right one.
+-- An NPC with gossip options but no captured greeting does not count: every
+-- vendor, flight master and banker has options, and this number drives a
+-- reminder about lines waiting to be voiced. The options still go out with the
+-- next export.
 function addon.HarvestEntryCount()
     local h = Store()
     local count = 0
     for _ in pairs(h.quests) do count = count + 1 end
-    for _ in pairs(h.gossip) do count = count + 1 end
+    for _, entry in pairs(h.gossip) do
+        if entry.texts and #entry.texts > 0 then count = count + 1 end
+    end
     for _ in pairs(h.itemText) do count = count + 1 end
     for _ in pairs(h.npcChat) do count = count + 1 end
     for _ in pairs(h.bugs) do count = count + 1 end
+    for _ in pairs(h.speakers) do count = count + 1 end
     return count
 end
 
@@ -882,10 +912,15 @@ function addon.HarvestCounts()
             end
         end
     end
-    local npcs, lines = 0, 0
+    -- npcs: NPCs with at least one captured greeting. optionNPCs: NPCs with
+    -- gossip options recorded (most also have no new greeting; see
+    -- HarvestEntryCount).
+    local npcs, lines, optionNPCs = 0, 0, 0
     for _, entry in pairs(h.gossip) do
-        npcs = npcs + 1
-        lines = lines + #entry.texts
+        local n = entry.texts and #entry.texts or 0
+        if n > 0 then npcs = npcs + 1 end
+        lines = lines + n
+        if entry.options and next(entry.options) then optionNPCs = optionNPCs + 1 end
     end
     local items, pages = 0, 0
     for _, entry in pairs(h.itemText) do
@@ -905,7 +940,8 @@ function addon.HarvestCounts()
     for _ in pairs(h.bugs) do bugs = bugs + 1 end
     local speakers = 0
     for _ in pairs(h.speakers) do speakers = speakers + 1 end
-    return quests, passages, unvoiced, npcs, lines, items, pages, missing, chatNPCs, chatLines, sent, bugs, speakers
+    return quests, passages, unvoiced, npcs, lines, items, pages, missing, chatNPCs, chatLines, sent, bugs, speakers,
+        optionNPCs
 end
 
 -- Minimal Lua-table serialiser. The website's parser only cares about the
@@ -1172,6 +1208,9 @@ function addon.HarvestSnapshot()
         for _, text in ipairs(entry.texts or {}) do
             snap[SentKey("g", key, text)] = true
         end
+        for id in pairs(entry.options or {}) do
+            snap[SentKey("o", key, id)] = true
+        end
     end
     for key, entry in pairs(h.itemText) do
         for page, text in pairs(entry.pages or {}) do
@@ -1235,7 +1274,15 @@ function addon.HarvestMarkSent(snap)
                 keptSeen[n] = entry.seen and entry.seen[i]
             end
         end
-        if #kept == 0 then
+        for id in pairs(entry.options or {}) do
+            if Take(SentKey("o", key, id)) then
+                entry.options[id] = nil
+            end
+        end
+        if entry.options and not next(entry.options) then
+            entry.options = nil
+        end
+        if #kept == 0 and not entry.options then
             h.gossip[key] = nil
         else
             entry.texts, entry.chars, entry.seen = kept, keptChars, keptSeen
