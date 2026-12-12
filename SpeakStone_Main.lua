@@ -459,7 +459,6 @@ local defaultSettings = {
     speechHideOnTaxi = false,
     controllerRumble = true,
     controllerShowLegend = true,
-    fadeOtherParagraphs = true,
     -- On by default (2026-11-14, was off): a new quest line waits its turn behind
     -- the one being read instead of cutting it off. The speech frame shows "1/2"
     -- and a Next button.
@@ -1947,10 +1946,6 @@ local function NotifySpeechFrame(event, soundData)
     end
 end
 
-local function GetCurrentSound()
-    return addon.activeSound
-end
-
 -- The one place a clip is looked up, for all three playback paths. Returns
 -- the file name, its full path, and the clip's length -- which is the value
 -- SoundLengths stores against each file, and the only thing that can tell
@@ -2762,18 +2757,43 @@ end
 -- trimmed. No case folding: Lua's lower() is ASCII-only and would disagree
 -- with the Python side on accented names.
 local PLAYER_NAME_SPOKEN = "adventurer"
-local gossipPlayerNamePattern = nil
+
+-- Whole-word, plain-text swap of `word` for `replacement`. The player's name has to be swapped the way the
+-- Harvester stored the corpus (Detokenize, whole words only), or a short name like "Co" turns "Come" into
+-- "adventurerme" and the live text never matches. Bytes >= 128 count as letters, so an accented name is one word.
+-- Shared with Harvester.lua, which loads after this file.
+local function IsWordByte(b)
+    return b ~= nil and (b >= 128 or (b >= 65 and b <= 90) or (b >= 97 and b <= 122)
+        or (b >= 48 and b <= 57) or b == 95)
+end
+local function ReplaceWholeWord(text, word, replacement)
+    local wordLen = #word
+    if wordLen == 0 then return text end
+    local out, pos, last = nil, 1, 1
+    while true do
+        local s, e = text:find(word, pos, true)
+        if not s then break end
+        if not IsWordByte(text:byte(s - 1)) and not IsWordByte(text:byte(e + 1)) then
+            out = out or {}
+            out[#out + 1] = text:sub(last, s - 1)
+            out[#out + 1] = replacement
+            last = e + 1
+            pos = e + 1
+        else
+            pos = s + 1
+        end
+    end
+    if not out then return text end
+    out[#out + 1] = text:sub(last)
+    return table.concat(out)
+end
+addon.ReplaceWholeWord = ReplaceWholeWord
 
 local function DetokenizePlayerName(text)
     if not text or text == "" then return text end
-    if not gossipPlayerNamePattern then
-        local name = UnitName("player")
-        if not name or name == "" then return text end
-        local ok, escaped = pcall(function() return (name:gsub("(%W)", "%%%1")) end)
-        if not (ok and escaped) then return text end
-        gossipPlayerNamePattern = escaped
-    end
-    local ok, res = pcall(function() return (text:gsub(gossipPlayerNamePattern, PLAYER_NAME_SPOKEN)) end)
+    local name = UnitName("player")
+    if type(name) ~= "string" or name == "" or IsSecret(name) then return text end
+    local ok, res = pcall(ReplaceWholeWord, text, name, PLAYER_NAME_SPOKEN)
     return (ok and res) or text
 end
 
@@ -2805,9 +2825,6 @@ function addon.GossipClipAutoplayState(npcID)
     return "legacy"
 end
 
--- "Creature-0-<server>-<instance>-<zone>-<creatureID>-<spawn>"
--- Mirrors the harvester's own copy: the two never load together, so sharing
--- code between them is not an option without a third file just for this.
 -- Whether this NPC's live greeting is one already matched to a voiced clip.
 -- The harvester asks, so it doesn't keep recording text the corpus has.
 -- Greetings that name the player's class or race ("Welcome, druid") are
@@ -2938,6 +2955,7 @@ function addon.GossipTextKnown(npcID, text)
     return LookupGossipVariant(known, text, SpeakStone_GossipTranscribed and SpeakStone_GossipTranscribed[npcID]) ~= nil
 end
 
+-- "Creature-0-<server>-<instance>-<zone>-<creatureID>-<spawn>". Harvester.lua uses this one too.
 local function CreatureIDFromGUID(guid)
     if not guid or IsSecret(guid) or type(guid) ~= "string" then
         return nil
@@ -3088,7 +3106,10 @@ end
 
 -- skipDelay: a play button, not the window opening. Plays now, and plays a
 -- blind-tier greeting again even if this window already heard it.
-local function PlayGossipAudio(skipDelay)
+-- `greeting` (optional): the text of a quest-giver's greeting window (QUEST_GREETING, GetGreetingText), which the
+-- Harvester files as that NPC's gossip from 6.4. It plays only on an exact text match, never the blind gossip1
+-- guess: an NPC with no text on file may have a gossip greeting that is not this one.
+local function PlayGossipAudio(skipDelay, greeting)
     local guid = UnitGUID("npc")
     if not guid or IsSecret(guid) then
         return
@@ -3113,14 +3134,17 @@ local function PlayGossipAudio(skipDelay)
     --
     -- All three only govern AUTOPLAY. Every clip stays reachable by hand
     -- from the Audio Library's Gossip tab, which bypasses this.
-    local liveText
-    do
+    local liveText = greeting
+    if not greeting then
         local ok, text = pcall(C_GossipInfo.GetText)
         if ok then
             liveText = text
         end
     end
     local variant, tier = ResolveGossipVariant(npcID, liveText)
+    if greeting and tier ~= "matched" then
+        return
+    end
     if tier == "nomatch" then
         local key = "gossip-nomatch-" .. npcID
         if not addon.reportedMissing[key] then
@@ -3177,7 +3201,9 @@ local function PlayGossipAudio(skipDelay)
         npcGUID = guid,
         npcName = UnitName("npc"),
     }
-    do
+    if greeting then
+        soundData.text = greeting
+    else
         local ok, text = pcall(C_GossipInfo.GetText)
         if ok and type(text) == "string" and not IsSecret(text) and text ~= "" then
             soundData.text = text
@@ -3931,6 +3957,7 @@ questEventFrame:RegisterEvent("QUEST_PROGRESS")
 questEventFrame:RegisterEvent("QUEST_COMPLETE")
 questEventFrame:RegisterEvent("QUEST_FINISHED")
 questEventFrame:RegisterEvent("GOSSIP_SHOW")
+questEventFrame:RegisterEvent("QUEST_GREETING")
 questEventFrame:RegisterEvent("GOSSIP_CLOSED")
 questEventFrame:RegisterEvent("ITEM_TEXT_READY")
 questEventFrame:RegisterEvent("ITEM_TEXT_CLOSED")
@@ -3998,6 +4025,15 @@ local function OnQuestEvent(self, event, ...)
         UpdateBookButton()
         if AutoPlayAllowed("autoPlayItemText") then
             PlayItemAudio()
+        end
+        return
+    elseif event == "QUEST_GREETING" then
+        -- A quest giver offering several quests opens this window instead of gossip.
+        if AutoPlayAllowed("autoPlayGossip") and not QuestQueueHolds() then
+            local ok, text = pcall(GetGreetingText)
+            if ok and type(text) == "string" and text ~= "" and not IsSecret(text) then
+                PlayGossipAudio(nil, text)
+            end
         end
         return
     elseif event == "ITEM_TEXT_CLOSED" then
@@ -4116,11 +4152,13 @@ local function HashText(text)
 end
 addon.HashText = HashText
 
-local voicedNamePattern
+local voicedName
 
+-- Whole words only (ReplaceWholeWord): BroadcastText has "$n" only where the name goes, so a player called "Storm"
+-- must not turn "Stormwind" into "$nwind".
 local function VoicedLineHash(text)
-    if voicedNamePattern then
-        text = text:gsub(voicedNamePattern, "$n")
+    if voicedName then
+        text = ReplaceWholeWord(text, voicedName, "$n")
     end
     text = text:gsub("[ \t\r\n]+", " "):gsub("^ ", ""):gsub(" $", "")
     return HashText(text)
@@ -4138,10 +4176,10 @@ local function IsKnownVoicedLine(text)
         or type(text) ~= "string" or IsSecret(text) or text == "" then
         return false
     end
-    if not voicedNamePattern then
+    if not voicedName then
         local name = UnitName("player")
-        if name and not IsSecret(name) and name ~= "" then
-            voicedNamePattern = name:gsub("(%W)", "%%%1")
+        if type(name) == "string" and not IsSecret(name) and name ~= "" then
+            voicedName = name
         end
     end
     if text == lastVoicedText then
