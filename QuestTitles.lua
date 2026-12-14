@@ -41352,6 +41352,7 @@ SpeakStone_QuestTitles = {
 [98970]="The Eyes of the Spire",
 [98974]="The Eyes of the Spire",
 [98977]="Mossheart the Elder",
+[98979]="The Weight of the World",
 [98981]="The Weight of the World",
 [98983]="Frostleaf the Elder",
 [99004]="The Weight of the World",
