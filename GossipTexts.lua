@@ -3180,7 +3180,8 @@ SpeakStone_GossipTexts = {
   ["Lots to do, lots to do. The Union's given us deadlines and they're not the sort you want to miss."]=6,
 },
 [3446]={ -- Mebok Mizzyrix
-  ["Yes yes yes! You're just the traveler I'm looking for! Sit! We have much to discuss!!"]=2,
+  ["Yes yes yes! You're just the traveler I'm looking for! Sit! We have much to discuss!!"]=1,
+  ["Yes yes yes! You're just the $r I'm looking for! Sit! We have much to discuss!!"]=1,
   ["Yes yes yes! You're just the skyborne I'm looking for! Sit! We have much to discuss!!"]=5,
 },
 [3448]={ -- Tonga Runetotem
@@ -11327,8 +11328,8 @@ SpeakStone_GossipTranscribed = {
   ["Shut inside this little house, I dream of joining the battles that rage outside the city walls. Still, duty compels me to share my knowledge with others who fight in my stead... for now."]=1,
   ["You are beyond my limited abilities. Seek out the night elf Ainethil in the Craftsmen's Terrace of Darnassus. She can teach you more. I only wish that I could go with you."]=2,
   ["My teachings would be too advanced for you at this stage. If you wish to learn more of potions, speak with Tel'Athir here instead."]=3,
-  ["Listen carefully, adventurer, for I have much knowledge to impart."]=4,
   ["Listen carefully adventurer, for I have much knowledge to impart."]=4,
+  ["Listen carefully, adventurer, for I have much knowledge to impart."]=4,
 },
 [5500]={
   ["You must choose a more experienced teacher. For you have surpassed my abilities. I advise you to speak with Lalicia Knightbreeze here. She has much knowledge to offer."]=3,
