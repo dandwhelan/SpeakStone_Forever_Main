@@ -3139,6 +3139,9 @@ SpeakStone_GossipTexts = {
 [3419]={ -- Apothecary Zamah
   ["For our people to survive, we must study the ways of nature and learn its secrets."]=1,
 },
+[3428]={ -- Korran
+  ["The dust of the Barrens parches my throat more and more every day, adventurer. But it is worth the sacrifice to remain here if it helps the Horde and the warchief."]=1,
+},
 [3429]={ -- Thork
   ["Welcome to the Crossroads, $c. My name is Thork--I lead the defenses here in the name of the Warchief. Please, feel free to make yourself at home. As long as you mind your business, no one should have any problem with you taking up some space. There are many threats to our safety here. If you've already become familiar with the lay of the land, speak to the others here--perhaps they have tasks for you to do."]=1,
   ["Welcome to the Crossroads, druid. My name is Thork--I lead the defenses here in the name of the Warchief. Please, feel free to make yourself at home. As long as you mind your business, no one should have any problem with you taking up some space. There are many threats to our safety here. If you've already become familiar with the lay of the land, speak to the others here--perhaps they have tasks for you to do."]=1,
@@ -3703,8 +3706,6 @@ SpeakStone_GossipTexts = {
   ["I'm sorry lad but ye just don't have the foundation to learn what I have to teach. But don't fret, go speak with my student Rotgath, he'll help ye out."]=3,
   ["I'm sorry lass but ye just don't have the foundation to learn what I have to teach. But don't fret, go speak with my student Rotgath, he'll help ye out."]=3,
   ["Welcome to the Great Forge adventurer. It may be cold outside but we keep it nice and hot down 'ere. Grab a hammer, strike that anvil and show me ye've got what it takes to be a Blacksmith of the Great Forge!"]=4,
-  ["Welcome to the Great Forge lad. It may be cold outside but we keep it nice and hot down 'ere. Grab a hammer, strike that anvil and show me ye've got what it takes to be a Blacksmith of the Great Forge!"]=4,
-  ["Welcome to the Great Forge lass. It may be cold outside but we keep it nice and hot down 'ere. Grab a hammer, strike that anvil and show me ye've got what it takes to be a Blacksmith of the Great Forge!"]=4,
 },
 [4262]={ -- Darnassus Sentinel
   ["Oh, the ever-present obsession with material wealth. Well, fortune smiles on you, as you can find the auction house in the Tradesman's Terrace."]=1,
@@ -8810,7 +8811,7 @@ SpeakStone_GossipTexts = {
   ["Priest, we have a great need for your help in Warsong Gulch against the Silverwing Sentinels. And there is even greater honor and reputation with the Warsong Outriders to be gained as well! Do you have the courage to enter battle?"]=2,
   ["hero, we have a great need for your help in Warsong Gulch against the Silverwing Sentinels. And there is even greater honor and reputation with the Warsong Outriders to be gained as well! Do you have the courage to enter battle?"]=3,
 },
-[15106]={ -- Frostwolf Emissary
+[15106]={ -- Frostwolf Envoy
   ["You need to be stronger, $c before you can help us in Alterac Valley."]=1,
   ["hero, we could use more help out at Darkspear Islands against the Theramore Expeditionary Force. Are you willing to join in?"]=2,
   ["Hail, hero. There is a great need and even greater honor and renown to be had in Alterac Valley at this time. Will you join our fight against the Stormpike Guard?"]=2,
@@ -11344,8 +11345,8 @@ SpeakStone_GossipTranscribed = {
   ["Shut inside this little house, I dream of joining the battles that rage outside the city walls. Still, duty compels me to share my knowledge with others who fight in my stead... for now."]=1,
   ["You are beyond my limited abilities. Seek out the night elf Ainethil in the Craftsmen's Terrace of Darnassus. She can teach you more. I only wish that I could go with you."]=2,
   ["My teachings would be too advanced for you at this stage. If you wish to learn more of potions, speak with Tel'Athir here instead."]=3,
-  ["Listen carefully, adventurer, for I have much knowledge to impart."]=4,
   ["Listen carefully adventurer, for I have much knowledge to impart."]=4,
+  ["Listen carefully, adventurer, for I have much knowledge to impart."]=4,
 },
 [5500]={
   ["You must choose a more experienced teacher. For you have surpassed my abilities. I advise you to speak with Lalicia Knightbreeze here. She has much knowledge to offer."]=3,

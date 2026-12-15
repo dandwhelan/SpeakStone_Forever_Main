@@ -1021,7 +1021,6 @@ SpeakStone_GiverDisplay = {
   ["Monty"]=123620,
   ["Moon Priestess Amara"]=1681,
   ["Mor'rogal"]=11795,
-  ["Mor'vek"]=11667,
   ["Mor'zul Bloodbringer"]=14565,
   ["Morgan Pestle"]=5082,
   ["Morgan Stern"]=4826,
