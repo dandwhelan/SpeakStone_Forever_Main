@@ -2062,6 +2062,7 @@ SpeakStone_GossipTexts = {
   ["Enchanting has run in our family for generations. I learned at an early age, just as my son is doing now."]=1,
   ["There is one whose knowledge exceeds my own. You are ready to seek her out. Go to Sun Rock Retreat in Stonetalon Mountains. Find Hgarth, and continue your training."]=2,
   ["Surely Mot didn't send you to me? He knows better. You are not yet capable of understanding what I would teach you. See my son Mot, just outside there, and finish training with him."]=3,
+  ["I will teach you... soon. I require a demonstration of your loyalty, first."]=4,
 },
 [3026]={ -- Aska Mistrunner
   ["Cooking is a life long pursuit and I see we share the same passion!"]=1,
@@ -7219,6 +7220,7 @@ SpeakStone_GossipTexts = {
   ["Even slight alterations to a potion's ingredients can change it fundamentally. Patience and precision, young one: they will serve you well in all walks of life."]=1,
   ["My skill at creating potions is inferior to yours. You are ready to speak with Ainethil, just over there. She will understand that you are ready for further instruction."]=2,
   ["Ah, to be young again, and to have discovered potions for the first time. Thank you for refreshing my memory, adventurer. Now go share that youthful enthusiasm with Milla Fairancora over there."]=3,
+  ["I have learned much of potions over the long years, adventurer, and that knowledge is at your disposal. You have only to ask."]=4,
 },
 [11044]={ -- Doctor Martin Felben
   ["Very well. Cut another lump of flesh from one of these specimens. Let us test what you've learned so far, and we can progress from there."]=2,
@@ -7331,6 +7333,7 @@ SpeakStone_GossipTexts = {
 [11071]={ -- Mot Dawnstrider
   ["What I wouldn't give to be out on the open plains on a day like this... but, my duty binds me."]=1,
   ["I cannot teach you anything you don't already know. However, the knowledge of my father far surpasses my own. Go inside and speak to him. Good luck!"]=2,
+  ["There are many secrets that may be unlocked with patience and determination. Now, let us begin..."]=3,
 },
 [11072]={ -- Kitta Firewind
   ["What brings you to the Tower?"]=1,
@@ -8754,6 +8757,8 @@ SpeakStone_GossipTexts = {
 },
 [15006]={ -- Deze Snowbane
   ["I am sorry $c, but you need to be more powerful before I can allow you to enter Arathi Basin."]=1,
+  ["The humans and their so-called League of Arathor think to push us out of Arathi Basin. I think not hero! Are you ready to be sent there and demonstrate that it is they, and not The Defilers, that will be leaving soon?"]=2,
+  ["The humans and their so-called League of Arathor think to push us out of Arathi Basin. I think not $c! Are you ready to be sent there and demonstrate that it is they, and not The Defilers, that will be leaving soon?"]=2,
 },
 [15008]={ -- Lady Hoteshem
   ["I am sorry $c, but you need to be more powerful before I can allow you to enter Arathi Basin."]=1,
@@ -10028,6 +10033,7 @@ SpeakStone_GossipTexts = {
 [254345]={ -- Syriel Nightrain
   ["Gales greetings, friend. Is there something I can help you with?"]=1,
   ["Nostyec Regenthor, mod. E wirsh ador eynes re an tiras an lo vil va novaedi E gol melka ras re y bor rothas aelgestron."]=2,
+  ["Another Herbalist, hmm. I doubt your skill is as great as my own so perhaps I can train you in a few proper techniques."]=2,
 },
 [254411]={ -- Quel'dora Quickgale
   ["You've come for training in order to pass it on to your pets?"]=1,
@@ -10241,6 +10247,7 @@ SpeakStone_GossipTexts = {
   ["I hope that your interruption is for a good cause, I was in the middle of some important work."]=1,
   ["Winds tidings. What can I help you with?"]=2,
   ["Nostyec Aetwinter, mod. E wirsh ador eynes re an tiras an lo vil va novaedi E gol melka ras re y bor rothas aelgestron."]=3,
+  ["Another Alchemist, hmm. I doubt your skill is as great as my own so perhaps I can train you in a few proper techniques."]=3,
   ["Gales greetings, friend. Is there something I can help you with?"]=4,
   ["Nandige Firalaine, mod. A melka agol gloin va se regen se ru bor ko vassild A bur algos nud va i vil skilde vastrungen."]=8,
 },
@@ -10278,6 +10285,7 @@ SpeakStone_GossipTexts = {
 [257019]={ -- Nyassa Swiftdraught
   ["Winds tidings. What can I help you with?"]=1,
   ["Nostyec Aetwinter, mod. E wirsh ador eynes re an tiras an lo vil va novaedi E gol melka ras re y bor rothas aelgestron."]=2,
+  ["Another Alchemist, hmm. I doubt your skill is as great as my own so perhaps I can train you in a few proper techniques."]=2,
   ["Gales greetings, friend. Is there something I can help you with?"]=3,
   ["I hope that your interruption is for a good cause. I was in the middle of some important work."]=4,
   ["Ah, hello. You look as though you have a question for me."]=5,
@@ -10348,6 +10356,7 @@ SpeakStone_GossipTexts = {
 },
 [257597]={ -- Bruegs Kindleborn
   ["Out of the hottest fire comes the strongest steel."]=1,
+  ["To give light, one must burn."]=2,
 },
 [257655]={ -- Deathguard Billmuth
   ["<Deathguard Billmuth absentmindedly fidgets as he looks around nervously. He is clearly very uncomfortable being here.>"]=1,
@@ -10378,6 +10387,9 @@ SpeakStone_GossipTexts = {
 [258130]={ -- Jorel Windsinger
   ["<Before you lies the corpse Jorel Windsinger. Deep lacerations are cut into his legs, and lightning burns scorch his fur. It is clear he put up a fight before succombing to his wounds.>"]=1,
   ["Before you lies the corpse of Jorel Windsinger. Deep lacerations are cut into his legs, and lightning burns scorch his fur. It is clear he put up a fight before succumbing to his wounds."]=1,
+},
+[258203]={ -- Hervdana Saegrund
+  ["Welcome to our humble home. Rest by the fire if ye need to dry off."]=1,
 },
 [258317]={ -- Benjy Wheeler
   ["Howdy, hero!"]=1,
@@ -10719,6 +10731,7 @@ SpeakStone_GossipTexts = {
 },
 [267007]={ -- Stormwind Harbor Guard
   ["What do you need directions to?"]=1,
+  ["Go to the Mage Quarter and seek out Fyrenz Stargazer, just northwest of the mage tower."]=2,
 },
 [267008]={ -- Leonid Barthalomew the Revered
   ["They named it Bandarion Keep. I wonder what Garek would make of that?"]=1,
@@ -10885,6 +10898,9 @@ SpeakStone_GossipTexts = {
 },
 [269152]={ -- Tylana Clawhoof
   ["You are not known to my people. A kodo is a mighty steed, and it is the product of love and care by my people; such is not given onto strangers. Until the elders of Thunder Bluff consider you to be exalted, I cannot offer you the sale of a kodo."]=1,
+},
+[269153]={ -- Mountaineer Ylva
+  ["The mountaineer clearly fought bravely before meeting her end at the weapons of the troggs."]=1,
 },
 [269647]={ -- Mus'hale
   ["Greetings, adventurer. You will have to forgive me for not being able to rise and introduce myself properly. I am still recovering from a recent encounter. I am Mus'hale, an adventurer much like yourself, with a desire to learn of all the various cultures I encounter on my travels."]=2,
@@ -11328,8 +11344,8 @@ SpeakStone_GossipTranscribed = {
   ["Shut inside this little house, I dream of joining the battles that rage outside the city walls. Still, duty compels me to share my knowledge with others who fight in my stead... for now."]=1,
   ["You are beyond my limited abilities. Seek out the night elf Ainethil in the Craftsmen's Terrace of Darnassus. She can teach you more. I only wish that I could go with you."]=2,
   ["My teachings would be too advanced for you at this stage. If you wish to learn more of potions, speak with Tel'Athir here instead."]=3,
-  ["Listen carefully adventurer, for I have much knowledge to impart."]=4,
   ["Listen carefully, adventurer, for I have much knowledge to impart."]=4,
+  ["Listen carefully adventurer, for I have much knowledge to impart."]=4,
 },
 [5500]={
   ["You must choose a more experienced teacher. For you have surpassed my abilities. I advise you to speak with Lalicia Knightbreeze here. She has much knowledge to offer."]=3,
