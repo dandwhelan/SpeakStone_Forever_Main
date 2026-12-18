@@ -4027,6 +4027,7 @@ SpeakStone_GossipTexts = {
 [4702]={ -- Tamed Kodo
   ["How do the goblins ever manage to secure packs to these beasts? Kodos are ten times the size!"]=1,
   ["Why is it that small creatures such as goblins are always fascinated with larger creatures?"]=2,
+  ["This kodo sure looks nothing like the beast I originally lured! I wonder if the kombobulator can be used on me."]=3,
 },
 [4722]={ -- [Deprecated for 4.x]Rau Cliffrunner
   ["Yes? What is it?"]=1,
@@ -4623,8 +4624,14 @@ SpeakStone_GossipTexts = {
   ["Priest trainer? You go to outer ring of War Quarter and look for them there."]=26,
   ["Arthur Moore in Rogues' Quarter inner ring is one who teach leatherworking."]=27,
 },
+[5638]={ -- Kreldig Ungor
+  ["I've got a lot going on out here in Desolace, adventurer. Roetten wants us to pick up some reagents for one of our clients as well as fetch some of these lost items. Seein' as you're here to help out, why don't we get started?"]=1,
+},
 [5641]={ -- Takata Steelblade
   ["The main threat Thrall wishes dealt with is the Burning Blade--members of the Horde that have given their loyalty to the demons. They seek to practice their dark magic and care little for Thrall's vision of the Horde's future here in Kalimdor."]=1,
+},
+[5642]={ -- Vahlarriel Demonslayer
+  ["Watch your back while roaming the Desolace."]=1,
 },
 [5675]={ -- Carendin Halgar
   ["Yes, $c?"]=1,
@@ -5028,6 +5035,7 @@ SpeakStone_GossipTexts = {
 [6566]={ -- Estelle Gendry
   ["How can I help you, handsome ?"]=1,
   ["How can I help you, gorgeous?"]=1,
+  ["How can I help you, handsome?"]=1,
   ["With the sanction of Lord Varimathras, the Deathstalkers' numbers grow. More blades to strike at our enemies when they least expect it."]=1,
 },
 [6568]={ -- Vizzklick
@@ -6303,6 +6311,9 @@ SpeakStone_GossipTexts = {
 },
 [8153]={ -- Narv Hidecrafter
   ["The strongest hides come from those kodo that have laid themselves to rest in this wasteland."]=1,
+},
+[8256]={ -- Curator Thorius
+  ["Greetings, adventurer."]=1,
 },
 [8306]={ -- Duhng
   ["Cooking is a life long pursuit and I see we share the same passion!"]=1,
@@ -8332,11 +8343,17 @@ SpeakStone_GossipTexts = {
   ["Yeah, sure, go ahead and tell ol' Greatfather Winter what you'd like for this Winter's Veil. Ho ho hurry up."]=1,
   ["No... you can't sit on my lap."]=2,
   ["I have a pretty good idea what ol' Greatfather Winter's gonna be doing when this shift is over. I got a bottle of Winter Veil cheer right here in my bag, and I intend to get to the bottom of it."]=3,
+  ["A wondrous Winter's Veil to you... uh... little boy. Good children get special, um, discounts at any local Smokywood Pastures vendor. Yum."]=4,
+  ["A wondrous Winter Veil to you... uh... little boy. Good children get special, um, discounts at any local Smokywood Pastures vendor. Yum."]=4,
+  ["A wondrous Winter's Veil to you... uh... little girl. Good children get special, um, discounts at any local Smokywood Pastures vendor. Yum."]=4,
 },
 [13445]={ -- Great-father Winter
   ["Yeah, sure, go ahead and tell ol' Greatfather Winter what you'd like for this Winter's Veil. Ho ho hurry up."]=1,
   ["No... you can't sit on my lap."]=2,
   ["I have a pretty good idea what ol' Greatfather Winter's gonna be doing when this shift is over. I got a bottle of Winter Veil cheer right here in my bag, and I intend to get to the bottom of it."]=3,
+  ["A wondrous Winter's Veil to you... uh... little boy. Good children get special, um, discounts at any local Smokywood Pastures vendor. Yum."]=4,
+  ["A wondrous Winter Veil to you... uh... little boy. Good children get special, um, discounts at any local Smokywood Pastures vendor. Yum."]=4,
+  ["A wondrous Winter's Veil to you... uh... little girl. Good children get special, um, discounts at any local Smokywood Pastures vendor. Yum."]=4,
 },
 [13447]={ -- Corporal Noreg Stormpike
   ["adventurer, it's good to see veterans like you in the field! I'm sorry to report that our supplies are currently too low to launch any large ground assaults against the Horde.$B$BSpeak with our quartermaster; he has supply missions available."]=1,
@@ -8476,6 +8493,10 @@ SpeakStone_GossipTexts = {
 },
 [14394]={ -- Major Mattingly
   ["I live only to serve our King."]=1,
+},
+[14437]={ -- Gorzeeki Wildeyes
+  ["Do you have any spiders or beetles, $c? They scurry fast, but if you're faster then you'll find them quite a treat!"]=1,
+  ["Do you have any spiders or beetles, hero? They scurry fast, but if you're faster then you'll find them quite a treat!"]=1,
 },
 [14450]={ -- Orphan Matron Nightingale
   ["There are costs with war, $c... ones often overlooked. Those costs are the orphans - children who have lost their parents to the far-too-numerous conflicts that rage across Azeroth. Those children who have no one else to turn to often come here to live until they are old enough to fend for themselves.$B$BOne week out of the year during the Spring, the Alliance takes time to give something back to these innocents. This time is called Children's Week."]=1,
@@ -8781,7 +8802,8 @@ SpeakStone_GossipTexts = {
 },
 [15076]={ -- Zandalarian Emissary
   ["We, the Zandalarian trolls, traveled here from distant islands, for we cannot ignore the threat that now faces our world.$B$BThe leader of our expedition, Molthor, brought us to the Yojamba Isle, along the northern coasts of Stranglethorn, and even now recruits brave heroes to venture into the ancient troll city... Zul'Gurub."]=1,
-  ["We, the Zandalarian trolls, traveled here from distant islands, for we cannot ignore the threat that now faces our world."]=1,
+  ["We, the Zandalarian trolls, traveled here from distant islands, for we cannot ignore the threat that now faces our world."]=2,
+  ["We, the Zandalarian trolls, traveled here from distant islands, for we cannot ignore the threat that now faces our world. The leader of our expedition, Molthor, brought us to the Yojamba Isle, along the northern coasts of Stranglethorn, and even now recruits brave heroes to venture into the ancient troll city... Zul'Gurub."]=2,
 },
 [15077]={ -- Riggle Bassbait
   ["Welcome to the Booty Bay fishing contest where each week we choose the finest fisherman to be the Master Angler! Between 2pm and 4pm schools of tastyfish will appear up and down the coast of Stranglethorn. While fishing if your fishing bobber lands in a tastyfish school then you will catch something from the school rather than the normal stranglethorn fishing fare."]=1,
@@ -10456,6 +10478,8 @@ SpeakStone_GossipTexts = {
 },
 [259695]={ -- Renalard
   ["In order to change one's station one must be willing to outwit their opponents! Thankfully in this case, demons aren't nearly as clever as we are so that shouldn't be a problem. They are, however, extremely fun to torment."]=1,
+  ["Ah, is it gossip hour already? Come, come, I have much to share! Who would you like to know more about?"]=2,
+  ["Ah, yes. Jereman is our little trickster on the mountain. She fashions herself so clever, but she can be rather obvious in her trickery. She does so love you mortals though, always disguising herself in various forms so she can interact with you. It seems like far more effort than it's worth, in my humble opinion. Though I will say mortals make the most interesting tools and contraptions! Quite the wonder."]=3,
 },
 [259901]={ -- Igthar Forgefury
   ["We ought not to speak, skyborne. But, eh. I think we're fine for a chat out here."]=1,
@@ -10532,6 +10556,9 @@ SpeakStone_GossipTexts = {
 },
 [260661]={ -- Suma Mossmane
   ["If you wish to learn, show us how you are here to help."]=1,
+},
+[260825]={ -- Phoebe Highfeather
+  ["Greetings, friend. It is good to see new faces on the mountain again, though I wish I could say times were less dire. I would be grateful for any help you can lend, if you are offering aid."]=1,
 },
 [260857]={ -- Tazzik
   ["Nothin' like a good view of the port so you can call first dibs on shipments."]=1,
@@ -10611,6 +10638,9 @@ SpeakStone_GossipTexts = {
 },
 [263645]={ -- Gruga Bloodblade
   ["I am sorry, $c, but you are not experienced enough yet to enter Darkspear Islands."]=1,
+},
+[263647]={ -- Borook Gallfist
+  ["Well, well... are you ready to fight for the Horde in Darkspear Islands?"]=1,
 },
 [263664]={ -- Raan Wildwind
   ["Greetings, traveler."]=1,
@@ -10877,6 +10907,14 @@ SpeakStone_GossipTexts = {
 [268044]={ -- Loren Ravenlock
   ["I have neither the desire nor the patience for idle chatter, $c. If you cannot be of service to me, you may run along now."]=1,
 },
+[268047]={ -- Theramore Emissary
+  ["hero, come help out at Darkspear Islands against the Darkspear Raiders. We really could use more troops out there."]=1,
+  ["$c, come help out at Darkspear Islands against the Darkspear Raiders. We really could use more troops out there."]=1,
+},
+[268048]={ -- Darkspear Emissary
+  ["hero, we could use more help out at Darkspear Islands against the Theramore Expeditionary Force. Are you willing to join in?"]=1,
+  ["$c, we could use more help out at Darkspear Islands against the Theramore Expeditionary Force. Are you willing to join in?"]=1,
+},
 [268568]={ -- Roy Lewells
   ["Literacy should be celebrated and shared."]=1,
 },
@@ -11080,6 +11118,9 @@ SpeakStone_GossipTexts = {
 },
 [619896]={ -- Forgotten Shrine
   ["Carved by mysterious means into an unknown material, this stone's prominent mark is the element of water."]=1,
+},
+[631197]={ -- Well
+  ["The well is crude but functional. The axle squeaks while it's turned, and the rope tends to catch. It could definitely do with an upgrade."]=1,
 },
 }
 SpeakStone_GossipTranscribed = {
