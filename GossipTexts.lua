@@ -11269,6 +11269,9 @@ SpeakStone_GossipTexts = {
 [276805]={ -- Swift Gray Wolf
   ["As you approach this wolf it shakes its great head; its armor glints gently against its ashen fur. It pins its ears against its head and shows its teeth, bringing its head low in a challenge. When you don't back down, it straightens silently. Its strong claws grip the dry ground, and its ears swivel forward as it looks you over. It would seem this wolf is impressed by your strength and the great challenges and creatures you have overcome in your long journey. It respects you and approves of you both as a rider but also a champion."]=1,
 },
+[276832]={ -- Swift Timber Wolf
+  ["Just as the freshly hewed timbers of a cedar tree fade from red to grey, so too has this timber wolf's fur changed with maturity. Its once boisterous personality is focused, and it stands tall and strong, even with the added weight of the armor. Its long tail still wags in familiarity as you approach and lets out a knowing whine. Through the glowing enchantment of the helmet's visor, you see its eyes shine with determination; its thirst for adventure is undiminished. After a moment it lets out an excited growl. You get the sense that this wolf admires your adventurous spirit and is impressed by all the challenges you have surmounted. It would gladly accept you as a rider, friend and champion."]=1,
+},
 [276833]={ -- Swift Brown Wolf
   ["The wolf turns its head to regard you as you draw near. Even through the visor on its helm, you can feel its gaze as it studies you. It sniffs you gently, and after a moment lets out a low but not unfriendly growl in recognition. It stands up straighter, seemingly to show off the heavy armor adorning its body. The freshly polished metal gleams, even under a coat of Durotar dust kicked up by the hot winds. Something within you stirs and you sense that this wolf approves of your bravery and would be proud to bear you as its friend, champion and rider."]=1,
 },
