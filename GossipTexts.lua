@@ -89,6 +89,7 @@ SpeakStone_GossipTexts = {
   ["There's a great cook who works at the Pig and Whistle Tavern in Old Town. I've watched him use a knife when he cooks. And just between you and me, I don't think he's always been a cook. Don't get me wrong if you still want to learn. He's the best we have."]=80,
   ["What do you need directions to?"]=83,
   ["Go to the Mage Quarter and seek out Fyrenz Stargazer, just northwest of the mage tower."]=84,
+  ["Shamanism? We don't do that here. Try Ironforge."]=85,
 },
 [167]={ -- Morhan Coppertongue
   ["Greetings."]=1,
@@ -161,6 +162,13 @@ SpeakStone_GossipTexts = {
   ["Love tokens are small messages of affection you can give to amorous town and city folk. Such people will reward you with a gift of adoration. Or, if you are already adored by another, then at the least they'll give you a gift of friendship."]=5,
   ["When you give love tokens to townsfolk, you'll receive different gifts in return. Some of those you'll want to keep and use, but others can be bundled together and given to your favorite hero! Visit Kwee Q. Peddlefeet to turn them in. Kwee can be found near Bolvar, Magni, or Tyrande."]=6,
 },
+[302]={ -- Blind Mary
+  ["The memory of my beauty makes its loss unbearable!"]=1,
+},
+[313]={ -- Theocritus
+  ["Welcome to the Tower of Azora, young hero. I am Theocritus. Do you have business with me? Or...do I have business with you, perhaps?"]=1,
+  ["Welcome to the Tower of Azora, young $c. I am Theocritus. Do you have business with me? Or...do I have business with you, perhaps?"]=1,
+},
 [328]={ -- Zaldimar Wefhellt
   ["Greetings mage. Shall I provide you with further insight into the world of magic?"]=1,
   ["Well met, $c. My advice to you is this: As you travel the world, be wary of magic for it will burn the untrained."]=2,
@@ -176,6 +184,10 @@ SpeakStone_GossipTexts = {
 [332]={ -- Master Mathias Shaw
   ["Welcome to SI:7 headquarters, adventurer."]=1,
   ["adventurer, this came for you this morning."]=2,
+},
+[341]={ -- Foreman Oslow
+  ["I don't have much time for idle talk, PARDRU. I've got to get this bridge rebuilt before the rains come. I've finished every project on-time and under budget and I'm not about to start slipping now."]=1,
+  ["I don't have much time for idle talk, PARDU. I've got to get this bridge rebuilt before the rains come. I've finished every project on-time and under budget and I'm not about to start slipping now."]=2,
 },
 [342]={ -- Martie Jainrose
   ["Hail, adventurer! Welcome to my humble garden. The weather has been perfect lately. Let us hope it holds steady for a ripe harvest."]=1,
@@ -460,6 +472,9 @@ SpeakStone_GossipTexts = {
 },
 [1070]={ -- Deputy Feldon
   ["You'll find the town of Lakeshire yonder, across the bridge. But you'll not find it a peaceful place. If you're here for adventure, lad, then mark me--you've found it!"]=1,
+},
+[1077]={ -- Prospector Whelgar
+  ["Oh my, this is quite historical. A monumental find. But these wretched beasts! Merrin seems to be handling the situation quite well. Now if I could just piece together this complicated puzzle. . . ."]=1,
 },
 [1103]={ -- Eldrin
   ["I can tell that your wardrobe is in dire need of care."]=1,
@@ -4500,6 +4515,7 @@ SpeakStone_GossipTexts = {
   ["Welcome, my brother . If you are here to train, then I would be delighted to train you. There will be a time soon where the call of the Emerald Dream will take hold in you. You will hibernate for many years and walk amongst the purest of forms. It is there and then that your ultimate training will take place."]=3,
   ["Welcome, my sister. If you are here to train, then I would be delighted to train you. There will be a time soon where the call of the Emerald Dream will take hold in you. You will hibernate for many years and walk amongst the purest of forms. It is there and then that your ultimate training will take place."]=3,
   ["Welcome my brother, if you are here to train, then I would be delighted to train you. There will be a time soon where the call of the Emerald Dream will take hold in you. You will hibernate for many years and walk amongst the purest of forms. It is there and then that your ultimate training will take place."]=3,
+  ["If you desire, in addition to training, I have it within my power to erase the knowledge of your talents from your mind. Be warned that every time you undergo this procedure the more difficult it is to perform, and therefore the more expensive it becomes."]=4,
 },
 [5505]={ -- Theridran
   ["Even within cold, stone walls such as the ones that shelter this town, one may find tranquility and peace. In fact, you may find them everywhere you are... simply look inside yourself for such balance."]=1,
@@ -5004,6 +5020,9 @@ SpeakStone_GossipTexts = {
 [6122]={ -- Gakin the Darkbinder
   ["Yes, warlock?"]=1,
   ["Yes, $c?"]=1,
+},
+[6251]={ -- Strahad Farsan
+  ["The arcane only corrupts those who are weak. Keep up on your training, or you may find a similar fate."]=1,
 },
 [6252]={ -- Acolyte Magaz
   ["Listen to your elders, adventurer. If you are strong of will and dedicated, there is no power you cannot control."]=1,
@@ -8303,6 +8322,7 @@ SpeakStone_GossipTexts = {
 },
 [13018]={ -- Nipsy
   ["You'll find no finer rat kabob this side of Khaz Modan!"]=1,
+  ["You look like you could use some work, fella. You should board the tram and visit my brother, Monty, at the Ironforge Deeprun Tram depot. I'm sure he has something you could do."]=2,
 },
 [13020]={ -- Vaelastrasz the Corrupt
   ["I perform one final service. I pray it is sufficient..."]=1,
@@ -10647,6 +10667,9 @@ SpeakStone_GossipTexts = {
   ["We ought not to speak, skyborne. But, eh. I think we're fine for a chat out here."]=1,
   ["We ought not to speak, traveler. But, eh. I think we're fine for a chat out here."]=1,
 },
+[259909]={ -- Or'kug
+  ["What are you doing here? Leave me alone."]=1,
+},
 [259961]={ -- Wharfmaster Whizzbuzz
   ["Lemme tell ya, kid. It ain't easy bein' a wharfmaster. If you heard all the logistics involved in gettin' something as simple as a crate of apples shipped across the sea, it'd make your head spin."]=1,
 },
@@ -10801,6 +10824,9 @@ SpeakStone_GossipTexts = {
 [263645]={ -- Gruga Bloodblade
   ["I am sorry, $c, but you are not experienced enough yet to enter Darkspear Islands."]=1,
   ["Well, well... are you ready to fight for the Horde in Darkspear Islands?"]=2,
+},
+[263646]={ -- Rugbul Boomfirst
+  ["Well, well... are you ready to fight for the Horde in Darkspear Islands?"]=1,
 },
 [263647]={ -- Borook Gallfist
   ["Well, well... are you ready to fight for the Horde in Darkspear Islands?"]=1,
@@ -11569,8 +11595,8 @@ SpeakStone_GossipTranscribed = {
   ["Shut inside this little house, I dream of joining the battles that rage outside the city walls. Still, duty compels me to share my knowledge with others who fight in my stead... for now."]=1,
   ["You are beyond my limited abilities. Seek out the night elf Ainethil in the Craftsmen's Terrace of Darnassus. She can teach you more. I only wish that I could go with you."]=2,
   ["My teachings would be too advanced for you at this stage. If you wish to learn more of potions, speak with Tel'Athir here instead."]=3,
-  ["Listen carefully adventurer, for I have much knowledge to impart."]=4,
   ["Listen carefully, adventurer, for I have much knowledge to impart."]=4,
+  ["Listen carefully adventurer, for I have much knowledge to impart."]=4,
 },
 [5500]={
   ["You must choose a more experienced teacher. For you have surpassed my abilities. I advise you to speak with Lalicia Knightbreeze here. She has much knowledge to offer."]=3,
