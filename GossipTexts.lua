@@ -10288,6 +10288,7 @@ SpeakStone_GossipTexts = {
 [255693]={ -- Kala'th
   ["Do not trouble me, mundane one!"]=1,
   ["Be quick about your questions! I have no time to dally."]=2,
+  ["<Kala'th flicks one of her ears in irritation.> Yes, yes, the BELOVED Jereman. Her antics are nothing short of irritating, and she wastes her time with silly little pranks. There are far more important things to do than always squawking for the affection of you mortals. She makes a fool of herself doing so. Truly I can't understand what she sees in you."]=3,
   ["Kala'th flicks one of her ears in irritation. Yes, yes, the BELOVED Jereman. Her antics are nothing short of irritating, and she wastes her time with silly little pranks. There are far more important things to do than always squawking for the affection of you mortals. She makes a fool of herself doing so. Truly I can't understand what she sees in you."]=3,
   ["Pure violence incarnate! She encapsulates the very problem my followers and I face. She sits there on her hill and watches all who fall prey to her children's claws with a sickening grin! Mark my words, mortal. Someday the tables will turn and SHE will be the prey."]=4,
 },
