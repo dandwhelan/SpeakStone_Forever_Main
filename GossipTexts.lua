@@ -2210,6 +2210,8 @@ SpeakStone_GossipTexts = {
 [3047]={ -- Archmage Shymm
   ["Greetings. I'm an undead mage trainer, and you're a mage."]=1,
   ["Well met, $c. My advice to you is this: As you travel the world, be wary of magic for it will burn the untrained."]=2,
+  ["The Dual Talent Specialization allows you to keep two active talent sets. You will be able to easily switch between these two specializations. When you switch between sets, you will also gain access to a second set of action bars. Switching cannot be performed while in combat, and will consume your available resources."]=3,
+  ["Congratulations, your mind has been expanded."]=4,
 },
 [3048]={ -- Ursyn Ghull
   ["Greetings. I'm an undead mage trainer, and you're a mage."]=1,
@@ -11122,6 +11124,8 @@ SpeakStone_GossipTexts = {
 [268606]={ -- Thera Duskwhisper
   ["We wardens have kept watch over the Barrow Deeps for thousands of years, yet they were lost in a matter of days. A single crack in our defenses was enough to let corruption spread like a virus. It is time we cut the virus out. So do not waste my time with talk, human. It is unwise to interrupt a warden on the hunt."]=1,
   ["We wardens have kept watch over the Barrow Deeps for thousands of years, yet they were lost in a matter of days. A single crack in our defenses was enough to let corruption spread like a virus. It is time we cut the virus out. So do not waste my time with talk, traveler. It is unwise to interrupt a warden on the hunt."]=1,
+  ["We wardens have kept watch over the Barrow Deeps for thousands of years, yet they were lost in a matter of days. A single crack in our defenses was enough to let corruption spread like a virus. It is time we cut the virus out. So do not waste my time with talk, hero. A kaldorei should know better than anyone not to interrupt a warden on the hunt."]=2,
+  ["We wardens have kept watch over the Barrow Deeps for thousands of years, yet they were lost in a matter of days. A single crack in our defenses was enough to let corruption spread like a virus. It is time we cut the virus out. So do not waste my time with talk, $c. A kaldorei should know better than anyone not to interrupt a warden on the hunt."]=2,
 },
 [268679]={ -- Brazier of Eternal Flame
   ["The Brazier of Eternal Flame awaits your offering."]=1,
