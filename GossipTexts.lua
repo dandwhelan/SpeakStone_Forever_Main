@@ -4603,6 +4603,9 @@ SpeakStone_GossipTexts = {
   ["A fine display of worthiness. Your instruction may now continue."]=2,
   ["You are beyond my level of expertise. Georgio Bolero, the master of Duncan's Textiles around the corner could help you advance your skills."]=3,
 },
+[5570]={ -- Bruuk Barleybeard
+  ["Hey there. What can I get for you?"]=1,
+},
 [5591]={ -- Dar
   ["This sty's a little shy of comfy, but it has history, so Stonard must be important to someone. I'd wager that's why we stay here. It sure isn't for the view--it doesn't even look like home."]=1,
 },
@@ -6359,9 +6362,9 @@ SpeakStone_GossipTexts = {
 },
 [7954]={ -- Binjy Featherwhistle
   ["You need to be exalted with the gnomes of the Gnomeregan Exiles before I will teach you how to pilot a Mechanostrider, shaman."]=1,
-  ["You need to be exalted with the gnomes of the Gnomeregan Exiles before I will teach you how to pilot a Mechanostrider, $c."]=1,
   ["I'd be wasting both your gold and my time if I were to teach you how to pilot a Mechanostrider, $c. You're just too large!"]=2,
   ["You need to be exalted with the gnomes of the gnomer egan exiles before I will teach you how to pilot a mechanostrider, hero!"]=3,
+  ["You need to be exalted with the gnomes of the Gnomeregan Exiles before I will teach you how to pilot a Mechanostrider, $c."]=3,
 },
 [7955]={ -- Milli Featherwhistle
   ["Um... I think you're a little too big to ride a Mechano-strider there, mister. You'd likely crush the finely tuned servo-balancers!"]=1,
@@ -7755,6 +7758,7 @@ SpeakStone_GossipTexts = {
   ["We're not really rude people, stranger, it's just that everyone is in a rush, trying to make sure that everything is perfect for Uther's arrival. It's not often that the Lightbringer comes to town."]=2,
   ["Welcome to Caer Darrow, stranger."]=3,
   ["Have you tried our bread? Baker Masterson must be the most gifted chef to have ever lived!"]=4,
+  ["Can't you see we're trying to prepare for Uther's visit? Now get out of my way, I have much work to do!"]=5,
 },
 [11279]={ -- Caer Darrow Guardsman
   ["There's no loitering, pan handling, cursing, fighting, or anything else you're thinking about doing, allowed in Caer Darrow."]=1,
@@ -8189,9 +8193,9 @@ SpeakStone_GossipTexts = {
 [12757]={ -- Karang Amakkar
   ["Greetings $c - welcome to the front lines in our conquest of Ashenvale! If you are looking for something to do, then you've come to the right place. I'm always looking for able-bodied individuals to help bring glory to the Horde!"]=1,
   ["Greeting druid - welcome to the front lines in our conquest of Ashenvale! If you are looking for something to do, then you've come to the right place. I'm always looking for able-bodied individuals to help bring glory to the Horde!"]=1,
+  ["Greeting $c - welcome to the front lines in our conquest of Ashenvale! If you are looking for something to do, then you've come to the right place. I'm always looking for able-bodied individuals to help bring glory to the Horde!"]=1,
   ["Greeting hero - welcome to the front lines in our conquest of Ashenvale! If you are looking for something to do, then you've come to the right place. I'm always looking for able-bodied individuals to help bring glory to the Horde!"]=1,
   ["Greetings hero - welcome to the front lines in our conquest of Ashenvale. If you are looking for something to do, then you've come to the right place. I'm always looking for able-bodied individuals to help bring glory to the Horde."]=1,
-  ["Greeting $c - welcome to the front lines in our conquest of Ashenvale! If you are looking for something to do, then you've come to the right place. I'm always looking for able-bodied individuals to help bring glory to the Horde!"]=1,
 },
 [12776]={ -- Hraug
   ["Want to make your demons more powerful? It'll cost you, but you've come to the right place."]=1,
