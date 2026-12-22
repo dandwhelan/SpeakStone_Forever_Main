@@ -2,6 +2,7 @@
 -- Greetings are hashes of the line as the server shows it (LocaleHash in SpeakStone_Main.lua), player
 -- tokens kept as $n/$c/$r; books map the title in this language to the clip base. Sources: TrinityCore 12.1 BroadcastText, wago.tools ItemSparse build 1.60.1.71542, TrinityCore gameobject_template_locale.
 if GetLocale() ~= "zhCN" then return end
+assert(loadstring([==[
 SpeakStone_LocaleTexts = {
   gossip = {
     [68]={[33696162]=71,[140906762]=12,[193254901]=26,[319794731]=35,[413676609]=42,[465812954]=22,[531864838]=56,[534933698]=2,[688572979]=38,[691126991]=13,[903919437]=77,[1058759637]=70,[1080225410]=16,[1112799339]=6,[1146587459]=39,[1238079675]=24,[1261347112]=50,[1279011652]=20,[1306053419]=33,[1447577844]=52,[1487034583]=68,[1537727328]=18,[1634773139]=83,[1642954539]=69,[1699942201]=48,[1794297092]=5,[1871088297]=56,[1880068414]=4,[1955425911]=19,[2018825189]=51,[2035842358]=59,[2223185360]=78,[2382614599]=72,[2458066991]=79,[2470329243]=34,[2569126478]=40,[2643120110]=46,[2711018319]=58,[2725642377]=61,[2775410595]=14,[2777487783]=41,[3039272462]=54,[3107842239]=17,[3119807366]=36,[3423412855]=57,[3460505355]=74,[3481461634]=75,[3607522138]=80,[3740991681]=23,[3768657102]=76,[3769236746]=47,[4029256885]=55,[4067381905]=43,[4080219086]=32,[4190079544]=15},
@@ -644,7 +645,7 @@ SpeakStone_LocaleTexts = {
     [6568]={[2968032757]=1},
     [6579]={[2914128338]=1},
     [6586]={[2985135083]=1},
-    [6626]={[3960251349]=2},
+    [6626]={[552524859]=1,[3960251349]=2},
     [6669]={[2814810034]=1,[2888335712]=1},
     [6706]={[1851227826]=1},
     [6707]={[5904875]=1},
@@ -1525,6 +1526,7 @@ SpeakStone_LocaleTexts = {
     ["泰瑞纳斯·米奈希尔二世在此长眠"]="item_here_lies_king_terenas_menethil_ii",
     ["洛丹伦的天灾"]="item_the_scourge_of_lordaeron",
     ["洛丹伦联盟"]="item_the_alliance_of_lordaeron",
+    ["洛格玛报告"]="item_rogmar_report",
     ["洛迦里斯手稿"]="item_lorgalis_manuscript",
     ["流沙之战"]="item_the_war_of_the_shifting_sands",
     ["海军上将巴利·韦斯温"]="item_admiral_barean_westwind",
@@ -1583,6 +1585,7 @@ SpeakStone_LocaleTexts = {
     ["索里奥斯的证明信"]="item_proof_of_deed",
     ["紧急信件"]="item_urgent_message",
     ["红色穿孔卡片"]="item_red_punch_card",
+    ["纪念碑"]="item_monument_of_remembrance",
     ["纳特·帕格的钓鱼技巧完全攻略"]="item_nat_pagles_guide_to_extreme_anglin",
     ["给格瑞林·白须的信"]="item_a_letter_to_grelin_whitebeard",
     ["维克多·奈法里奥斯桌上的物品"]="item_from_the_desk_of_lord_victor_nefarius",
@@ -1714,3 +1717,4 @@ SpeakStone_LocaleTexts = {
     ["黑铁手稿"]="item_dark_iron_script",
   },
 }
+]==]))()

@@ -2,6 +2,7 @@
 -- Greetings are hashes of the line as the server shows it (LocaleHash in SpeakStone_Main.lua), player
 -- tokens kept as $n/$c/$r; books map the title in this language to the clip base. Sources: TrinityCore 12.1 BroadcastText, wago.tools ItemSparse build 1.60.1.71542, TrinityCore gameobject_template_locale.
 if GetLocale() ~= "deDE" then return end
+assert(loadstring([==[
 SpeakStone_LocaleTexts = {
   gossip = {
     [68]={[34476678]=58,[113098587]=6,[144419383]=26,[152034086]=74,[230731339]=72,[270092506]=70,[320945687]=59,[364113535]=35,[427682859]=75,[432642379]=19,[653750760]=61,[702448854]=13,[731660966]=4,[788206981]=5,[909063695]=41,[955847087]=34,[1045431060]=2,[1069666428]=38,[1081034348]=40,[1164331720]=51,[1214287054]=83,[1266149931]=68,[1318440206]=33,[1325762914]=16,[1481429433]=36,[1490628510]=76,[1591481083]=50,[1766228494]=17,[1979389961]=80,[2012104922]=32,[2170008265]=39,[2364378986]=79,[2484360012]=47,[2574443302]=20,[2598133899]=23,[2686142379]=43,[2734530353]=55,[2751055344]=56,[2858051793]=78,[2863626789]=42,[2872327602]=15,[3023715185]=83,[3091965211]=36,[3398943275]=57,[3500958057]=22,[3553327771]=77,[3600765441]=46,[3829687434]=12,[3833935970]=24,[3922038743]=69,[4009879845]=52,[4028357894]=54,[4029903904]=48,[4042501600]=18,[4237475995]=71,[4281979959]=14},
@@ -644,7 +645,7 @@ SpeakStone_LocaleTexts = {
     [6568]={[3018918559]=1},
     [6579]={[2967851904]=1},
     [6586]={[2827684570]=1,[2989411722]=1},
-    [6626]={[1234657307]=2},
+    [6626]={[1234657307]=2,[2918971121]=1},
     [6669]={[559761773]=1,[3338375243]=1},
     [6706]={[3487666076]=1},
     [6707]={[4053726684]=1},
@@ -1351,6 +1352,7 @@ SpeakStone_LocaleTexts = {
     ["Berater Emersons Anweisungen"]="item_advisor_emersons_instructions",
     ["Berater Nazgrels Anweisungen"]="item_advisor_nazgrels_instructions",
     ["Bericht von Langläuferin Malah"]="item_longwalker_malahs_report",
+    ["Bericht von Rog'mar"]="item_rogmar_report",
     ["Bericht über die Bruderschaft der Defias"]="item_report_on_the_defias_brotherhood",
     ["Besitznachweis"]="item_proof_of_deed",
     ["Besudelte Rolle"]="item_tainted_scroll",
@@ -1608,6 +1610,7 @@ SpeakStone_LocaleTexts = {
     ["Modriger Brief"]="item_musty_letter",
     ["Modriges Pergament"]="item_musty_parchment",
     ["Modriges Schreiben"]="item_musty_missive",
+    ["Monument der Erinnerung"]="item_monument_of_remembrance",
     ["Mor'zuls Anweisungen"]="item_morzuls_instructions",
     ["Mysteriöse Befehle"]="item_mysterious_orders",
     ["Mythologie der Titanen"]="item_mythology_of_the_titans",
@@ -1714,3 +1717,4 @@ SpeakStone_LocaleTexts = {
     ["Übersetzter Brief des Einbalsamierers"]="item_translated_letter_from_the_embalmer",
   },
 }
+]==]))()

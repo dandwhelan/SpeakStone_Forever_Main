@@ -2,6 +2,7 @@
 -- Greetings are hashes of the line as the server shows it (LocaleHash in SpeakStone_Main.lua), player
 -- tokens kept as $n/$c/$r; books map the title in this language to the clip base. Sources: TrinityCore 12.1 BroadcastText, wago.tools ItemSparse build 1.60.1.71542, TrinityCore gameobject_template_locale.
 if GetLocale() ~= "koKR" then return end
+assert(loadstring([==[
 SpeakStone_LocaleTexts = {
   gossip = {
     [68]={[81190953]=56,[173992072]=4,[206622207]=35,[231713155]=20,[279264614]=32,[297300466]=58,[425078523]=22,[463180097]=71,[632080721]=69,[658539904]=36,[787555598]=15,[806608167]=39,[827781657]=56,[883747089]=83,[1018183141]=26,[1077764008]=72,[1150919692]=40,[1222036065]=16,[1238885347]=18,[1314554170]=79,[1322000362]=41,[1358222429]=80,[1443009111]=68,[1564305485]=75,[1589529083]=5,[1591874242]=20,[1736679030]=42,[1761691996]=38,[1767465781]=2,[1905740141]=80,[1907010402]=6,[1920967819]=23,[2006263006]=51,[2035791099]=83,[2247174334]=59,[2313675007]=34,[2437898603]=55,[2440325438]=24,[2458521294]=12,[2641575335]=33,[2772995980]=79,[2832270533]=17,[3095983915]=12,[3154587920]=54,[3194533447]=13,[3203012314]=46,[3246689072]=74,[3293705439]=76,[3323034930]=19,[3374362164]=57,[3527220996]=77,[3661311838]=47,[3722489731]=52,[3773295787]=48,[3787791962]=61,[3801812924]=70,[3976280076]=50,[3977512556]=78,[3986878349]=51,[4007008231]=14,[4029287446]=43},
@@ -644,7 +645,7 @@ SpeakStone_LocaleTexts = {
     [6568]={[3041257041]=1},
     [6579]={[4257548461]=1},
     [6586]={[551312752]=1,[2213731533]=1},
-    [6626]={[416247035]=2},
+    [6626]={[416247035]=2,[1697563762]=1},
     [6669]={[3448973612]=1,[3968791930]=1},
     [6706]={[3338597361]=1},
     [6707]={[281771240]=1,[4262545141]=1},
@@ -1391,6 +1392,7 @@ SpeakStone_LocaleTexts = {
     ["글이 새겨진 서판"]="item_etched_tablet",
     ["글이 새겨진 양피지"]="item_etched_parchment",
     ["기계공학 설명서"]="item_manual_of_engineering_disciplines",
+    ["기념비"]="item_monument_of_remembrance",
     ["기원의 화로: 설명서"]="item_brazier_of_invocation_users_manual",
     ["긴급 전갈"]="item_urgent_message",
     ["까마귀 언덕 고서"]="item_raven_hill_tome",
@@ -1424,6 +1426,7 @@ SpeakStone_LocaleTexts = {
     ["레어드의 답장"]="item_lairds_response",
     ["레이크샤이어의 상황"]="item_the_state_of_lakeshire",
     ["렉사르의 유서"]="item_rexxars_testament",
+    ["로그마 보고서"]="item_rogmar_report",
     ["로데론의 스컬지"]="item_the_scourge_of_lordaeron",
     ["로데론의 얼라이언스"]="item_the_alliance_of_lordaeron",
     ["로르갈리스 초본"]="item_lorgalis_manuscript",
@@ -1710,3 +1713,4 @@ SpeakStone_LocaleTexts = {
     ["힐스브래드 마을의 기록부"]="item_hillsbrad_town_registry",
   },
 }
+]==]))()

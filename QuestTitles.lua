@@ -40809,6 +40809,7 @@ SpeakStone_QuestTitles = {
 ]==],
 [==[
 
+[96769]="The Darkened Glaive",
 [96770]="The Witch Doctor's Head",
 [96771]="Vengeance of the Highborne",
 [96772]="The Dragon's Journal",

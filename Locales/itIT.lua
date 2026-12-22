@@ -2,6 +2,7 @@
 -- Greetings are hashes of the line as the server shows it (LocaleHash in SpeakStone_Main.lua), player
 -- tokens kept as $n/$c/$r; books map the title in this language to the clip base. Sources: TrinityCore 12.1 BroadcastText, wago.tools ItemSparse build 1.60.1.71542, TrinityCore gameobject_template_locale.
 if GetLocale() ~= "itIT" then return end
+assert(loadstring([==[
 SpeakStone_LocaleTexts = {
   gossip = {
     [68]={[84428710]=48,[99941719]=78,[109041225]=47,[266504197]=4,[477412665]=17,[574780581]=42,[765926264]=33,[892331889]=56,[1035691775]=24,[1299116692]=34,[1307860307]=83,[1525030777]=55,[1547420811]=54,[1610273847]=76,[1679091096]=2,[1679856155]=50,[1686984707]=18,[1719174016]=61,[1893902596]=32,[1902660066]=15,[1918814956]=46,[1954388644]=35,[2011303529]=69,[2033864927]=77,[2039755731]=22,[2063234176]=58,[2136918786]=14,[2151769929]=12,[2239650784]=26,[2320217033]=40,[2358959059]=41,[2398243381]=36,[2472111822]=68,[2564864424]=56,[2627169688]=38,[2774783527]=79,[2929745976]=5,[2957074052]=13,[3009836680]=43,[3064784881]=70,[3115299552]=52,[3227928040]=56,[3277443163]=16,[3407299859]=71,[3497273189]=19,[3860601606]=51,[3878872002]=80,[3923426131]=6,[3962374511]=23,[3992595413]=75,[4010100243]=20,[4073938647]=72,[4093803120]=74,[4163492289]=57,[4276461561]=59,[4278407234]=39},
@@ -644,7 +645,7 @@ SpeakStone_LocaleTexts = {
     [6568]={[21294248]=1},
     [6579]={[634213052]=1,[3117238256]=1},
     [6586]={[105418650]=1},
-    [6626]={[1552571560]=2},
+    [6626]={[1552571560]=2,[2200057052]=1},
     [6669]={[1332416499]=1,[2791250124]=1},
     [6706]={[1825518718]=1},
     [6707]={[2664463377]=1},
@@ -1580,6 +1581,7 @@ SpeakStone_LocaleTexts = {
     ["Report on the Defias Brotherhood"]="item_report_on_the_defias_brotherhood",
     ["Rexxar's Testament"]="item_rexxars_testament",
     ["Ripped Note"]="item_ripped_note",
+    ["Rog'mar Report"]="item_rogmar_report",
     ["Rune-Inscribed Note"]="item_runeinscribed_note",
     ["Rune-Inscribed Parchment"]="item_runeinscribed_parchment",
     ["Rune-Inscribed Tablet"]="item_runeinscribed_tablet",
@@ -1678,3 +1680,4 @@ SpeakStone_LocaleTexts = {
     ["Zizplink's Grocery List"]="item_zizplinks_grocery_list",
   },
 }
+]==]))()

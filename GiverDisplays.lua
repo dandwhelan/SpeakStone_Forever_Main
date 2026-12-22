@@ -1537,6 +1537,7 @@ SpeakStone_GiverDisplay = {
   ["Wharfmaster Lozgil"]=7106,
   ["Whiskey Slim"]=4717,
   ["Whulwert Copperpinch"]=13348,
+  ["Wild Chicken"]=304,
   ["Wilder Thistlenettle"]=2363,
   ["Wiley the Black"]=1741,
   ["William Pestle"]=5038,

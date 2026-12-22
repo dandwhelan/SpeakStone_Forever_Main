@@ -2,6 +2,7 @@
 -- Greetings are hashes of the line as the server shows it (LocaleHash in SpeakStone_Main.lua), player
 -- tokens kept as $n/$c/$r; books map the title in this language to the clip base. Sources: TrinityCore 12.1 BroadcastText, wago.tools ItemSparse build 1.60.1.71542, TrinityCore gameobject_template_locale.
 if GetLocale() ~= "frFR" then return end
+assert(loadstring([==[
 SpeakStone_LocaleTexts = {
   gossip = {
     [68]={[27000118]=51,[143684943]=69,[304349416]=34,[439691066]=16,[495141315]=47,[501446790]=61,[711285717]=52,[826989274]=17,[872888419]=50,[893878551]=5,[956012689]=71,[1059823629]=15,[1089380193]=15,[1184877638]=78,[1281451585]=14,[1424155039]=40,[1488273007]=80,[1535022836]=57,[1553172754]=57,[1645112708]=76,[1779638397]=59,[1837649011]=54,[1933216352]=83,[1948030283]=19,[1960965024]=48,[2105766881]=46,[2171462331]=43,[2239167629]=18,[2284795043]=56,[2291198075]=41,[2355017521]=39,[2604007610]=6,[2656704692]=38,[2769158740]=35,[2803825883]=2,[2847702738]=33,[2993657850]=4,[3027695251]=75,[3041278857]=20,[3337917244]=56,[3343211308]=71,[3382619223]=36,[3408859934]=79,[3513165355]=4,[3521758348]=32,[3530737062]=72,[3536025597]=22,[3549732156]=26,[3709652758]=58,[3879106448]=77,[3915743706]=41,[4030277285]=42,[4044847299]=12,[4147104406]=68,[4190058796]=74,[4194728006]=23,[4214500359]=24,[4222799661]=13,[4261011393]=70,[4268686312]=55},
@@ -644,7 +645,7 @@ SpeakStone_LocaleTexts = {
     [6568]={[2842184187]=1},
     [6579]={[1011687601]=1},
     [6586]={[2629800235]=1,[3065892287]=1},
-    [6626]={[720473575]=2},
+    [6626]={[720473575]=2,[2608281413]=1},
     [6669]={[407414177]=1,[2938825229]=1},
     [6706]={[1933216352]=1,[2355309780]=1},
     [6707]={[4078161021]=1},
@@ -1551,6 +1552,7 @@ SpeakStone_LocaleTexts = {
     ["Message urgent"]="item_urgent_message",
     ["Missive du Syndicat"]="item_syndicate_missive",
     ["Mode d'emploi du brasero d'invocation"]="item_brazier_of_invocation_users_manual",
+    ["Monument du souvenir"]="item_monument_of_remembrance",
     ["Monument à Grom Hurlenfer"]="item_monument_to_grom_hellscream",
     ["Musty Missive"]="item_musty_missive",
     ["Mythologie des Titans"]="item_mythology_of_the_titans",
@@ -1626,6 +1628,7 @@ SpeakStone_LocaleTexts = {
     ["Rapport de Gordo"]="item_gordos_report",
     ["Rapport de Grelin"]="item_grelins_report",
     ["Rapport de Neeka"]="item_neekas_report",
+    ["Rapport de Rog’mar"]="item_rogmar_report",
     ["Rapport de Senir"]="item_senirs_report",
     ["Rapport de Shaw"]="item_shaws_report",
     ["Rapport de la longue-marche Malah"]="item_longwalker_malahs_report",
@@ -1709,3 +1712,4 @@ SpeakStone_LocaleTexts = {
     ["Œuf fossilisé"]="item_fossilized_egg",
   },
 }
+]==]))()

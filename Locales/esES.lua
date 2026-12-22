@@ -2,6 +2,7 @@
 -- Greetings are hashes of the line as the server shows it (LocaleHash in SpeakStone_Main.lua), player
 -- tokens kept as $n/$c/$r; books map the title in this language to the clip base. Sources: TrinityCore 12.1 BroadcastText, wago.tools ItemSparse build 1.60.1.71542, TrinityCore gameobject_template_locale.
 if GetLocale() ~= "esES" then return end
+assert(loadstring([==[
 SpeakStone_LocaleTexts = {
   gossip = {
     [68]={[8435550]=40,[224698936]=43,[280275001]=68,[342787276]=48,[412277209]=70,[414755354]=35,[419205276]=52,[459540439]=14,[461317407]=17,[478552407]=42,[484334755]=12,[616566037]=80,[702252351]=47,[807137726]=19,[835597718]=38,[937885846]=76,[1071215421]=23,[1100294018]=41,[1101688347]=2,[1269035088]=56,[1459236715]=36,[1576232979]=78,[1585177071]=72,[1631226729]=34,[1661431477]=54,[1728637874]=36,[1751341354]=57,[1764543093]=15,[1966824969]=79,[1976305188]=39,[1996588036]=18,[2023322537]=4,[2255870897]=12,[2286950296]=6,[2375807147]=55,[2440808883]=69,[2444764618]=46,[2449985991]=6,[2452549136]=22,[2504458233]=70,[2817466097]=5,[2903291053]=83,[2925857506]=16,[3002151576]=24,[3138560528]=32,[3160521152]=51,[3194684855]=17,[3270966531]=15,[3388732220]=77,[3437866520]=59,[3460000016]=77,[3512930160]=33,[3532490411]=50,[3568018006]=39,[3639284273]=20,[3748558839]=26,[3755747287]=75,[3756179750]=70,[3804698245]=71,[3880082311]=58,[3895830801]=13,[4072463969]=61,[4123476870]=74,[4161490540]=70},
@@ -644,7 +645,7 @@ SpeakStone_LocaleTexts = {
     [6568]={[273764301]=1},
     [6579]={[3740257469]=1},
     [6586]={[2072953205]=1,[3264268692]=1},
-    [6626]={[4121171076]=2},
+    [6626]={[713847526]=1,[4121171076]=2},
     [6669]={[4247151842]=1,[4262462877]=1},
     [6706]={[1049649211]=1},
     [6707]={[1148486122]=1},
@@ -1463,6 +1464,7 @@ SpeakStone_LocaleTexts = {
     ["Informe de Grelin"]="item_grelins_report",
     ["Informe de Mortacechador"]="item_deathstalker_report",
     ["Informe de Neeka"]="item_neekas_report",
+    ["Informe de Rog'mar"]="item_rogmar_report",
     ["Informe de Senir"]="item_senirs_report",
     ["Informe de Shaw"]="item_shaws_report",
     ["Informe de cerveza de tontos"]="item_fools_stout_report",
@@ -1570,6 +1572,7 @@ SpeakStone_LocaleTexts = {
     ["Misiva mohosa"]="item_musty_missive",
     ["Mitología de los titanes"]="item_mythology_of_the_titans",
     ["Monumento a Grom Grito Infernal"]="item_monument_to_grom_hellscream",
+    ["Monumento para el recuerdo"]="item_monument_of_remembrance",
     ["Más allá de El Portal Oscuro"]="item_beyond_the_dark_portal",
     ["Niebla del Amanecer"]="item_mists_of_dawn",
     ["Nota arrugada"]="item_crumpled_note",
@@ -1713,3 +1716,4 @@ SpeakStone_LocaleTexts = {
     ["Órdenes misteriosas"]="item_mysterious_orders",
   },
 }
+]==]))()

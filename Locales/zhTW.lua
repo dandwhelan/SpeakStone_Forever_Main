@@ -2,6 +2,7 @@
 -- Greetings are hashes of the line as the server shows it (LocaleHash in SpeakStone_Main.lua), player
 -- tokens kept as $n/$c/$r; books map the title in this language to the clip base. Sources: TrinityCore 12.1 BroadcastText, wago.tools ItemSparse build 1.60.1.71542, TrinityCore gameobject_template_locale.
 if GetLocale() ~= "zhTW" then return end
+assert(loadstring([==[
 SpeakStone_LocaleTexts = {
   gossip = {
     [68]={[139668372]=61,[157252795]=22,[215609714]=54,[224482796]=58,[281019458]=18,[318495661]=47,[353047370]=69,[362718593]=57,[595464986]=71,[605070861]=41,[634408964]=83,[996679262]=68,[1261250967]=20,[1285235183]=77,[1299534319]=40,[1320746797]=14,[1580993062]=42,[1740296687]=26,[1837698539]=43,[1842570530]=56,[2012628463]=51,[2019844930]=79,[2048427904]=70,[2084863189]=50,[2102678554]=46,[2182526954]=19,[2291337045]=36,[2340824577]=59,[2380845195]=5,[2505876638]=33,[2506138245]=55,[2511043823]=48,[2615745864]=17,[2683339972]=13,[2727131322]=34,[2831984458]=2,[2832229805]=15,[2890291239]=16,[2913195111]=75,[3144173024]=80,[3154967647]=72,[3168288933]=6,[3239259187]=12,[3275070296]=76,[3298165681]=32,[3309069810]=39,[3315778098]=74,[3401202336]=78,[3455978617]=24,[3490528721]=52,[3529828812]=4,[3575612872]=83,[3590189397]=35,[4027782936]=23,[4211487255]=56,[4239295697]=38},
@@ -644,7 +645,7 @@ SpeakStone_LocaleTexts = {
     [6568]={[172614218]=1},
     [6579]={[2605948805]=1,[3200063952]=1},
     [6586]={[1074095562]=1},
-    [6626]={[1631061569]=2},
+    [6626]={[1631061569]=2,[3393143022]=1},
     [6669]={[753250200]=1,[3406476098]=1},
     [6706]={[2819313353]=1},
     [6707]={[3082808395]=1},
@@ -1563,6 +1564,7 @@ SpeakStone_LocaleTexts = {
     ["簡短的便箋"]="item_a_short_note",
     ["簡要的信件"]="item_simple_letter",
     ["精靈貴族星盤"]="item_highborne_astrolabe",
+    ["紀念碑"]="item_monument_of_remembrance",
     ["紅色穿孔卡片"]="item_red_punch_card",
     ["納特·帕格的釣魚技巧完全攻略"]="item_nat_pagles_guide_to_extreme_anglin",
     ["索恩格瑞姆的命令"]="item_thungrims_instructions",
@@ -1577,6 +1579,7 @@ SpeakStone_LocaleTexts = {
     ["緊急信件"]="item_urgent_message",
     ["羅德隆的天譴軍團"]="item_the_scourge_of_lordaeron",
     ["羅德隆聯盟"]="item_the_alliance_of_lordaeron",
+    ["羅格瑪報告"]="item_rogmar_report",
     ["翻譯好的信件"]="item_translated_letter",
     ["翻譯好的藏屍者信件"]="item_translated_letter_from_the_embalmer",
     ["翻譯過的伊拉萊故事"]="item_translated_tale_of_ilalai",
@@ -1714,3 +1717,4 @@ SpeakStone_LocaleTexts = {
     ["黑鐵手稿"]="item_dark_iron_script",
   },
 }
+]==]))()

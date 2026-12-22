@@ -5026,6 +5026,9 @@ SpeakStone_GossipTexts = {
   ["Yes, warlock?"]=1,
   ["Yes, $c?"]=1,
 },
+[6134]={ -- Lord Arkkoroc
+  ["I am Arkkoroc, lord of these oceans."]=1,
+},
 [6251]={ -- Strahad Farsan
   ["The arcane only corrupts those who are weak. Keep up on your training, or you may find a similar fate."]=1,
 },
@@ -5158,6 +5161,7 @@ SpeakStone_GossipTexts = {
   ["What's a young warrior like you out visiting an old farmer like me?"]=1,
 },
 [6626]={ -- "Plucky" Johnson
+  ["Hey! Are you on an errand for Tirth? If I were you I'd get as far away from him as I could! His mind's been pickled from too much drink but his magic's as strong as ever!"]=1,
   ["Sure, I'll tell you the phrase. As long as I don't have to go anywhere near Tirth!"]=2,
 },
 [6669]={ -- The Threshwackonator 4100
@@ -10278,6 +10282,7 @@ SpeakStone_GossipTexts = {
 },
 [255678]={ -- Quolga the Wise
   ["Why traveler approach Quolga? Go away before I call guards! *SNORT!*"]=1,
+  ["Why traveler approach Quolga? Go away before I call guards! <Snort.>"]=1,
   ["Why $r approach Quolga? Go away before I call guards! *SNORT!*"]=1,
 },
 [255683]={ -- Shalla'kal
@@ -10891,6 +10896,7 @@ SpeakStone_GossipTexts = {
 },
 [265472]={ -- Riding Striped Dawnsaber
   ["This saber lets out a long, indifferent yawn as you near. Its eyes follow you; though it is relaxed, its gaze is sharp and alert. The saber peers at you, seemingly curious. It stretches its long legs, displaying deadly sharp claws, and seems to watch for your reaction. With one last great yawn, it lets out a chuff of acknowledgement. It seems this saber senses your determination and approves. It will accept you as a worthy rider, should you choose it."]=1,
+  ["The saber lifts its head to sniff you, then lays its head on its paws watching you with interest."]=4,
 },
 [265654]={ -- Faladriaal Featherfall
   ["Welcome to the guild registrar of Valanaar. How may I assist you today?"]=1,
@@ -10987,13 +10993,17 @@ SpeakStone_GossipTexts = {
 },
 [267158]={ -- Jereman
   ["If it isn't my--I mean, my follower's underwing! What can the 'Queen of Corvids' do for you, hmm?"]=1,
+  ["Oh, that little title? It simply refers to my ability to assume many forms. I believe you mortals coined it for me! Quite the creative lot you are. <Jereman's eyes gleam with mirth.>"]=2,
   ["Oh, that little title? It simply refers to my ability to assume many forms. I believe you mortals coined it for me! Quite the creative lot you are. Jereman's eyes gleam with mirth."]=2,
   ["Interested in my fellows, hmm? Who would you like to know more about, dirtwalker?"]=3,
+  ["Oh, that old grumpy featherlump? Don't let him fool you, he actually enjoys the company. His decor skills could use some work though. Imagine having all of those bones and doing nothing with them! <Jereman gesticulates with one of her claws.> Why, you could make a lovely nest! Or even sculptures! Or, what do you mortals call it...a thoon? No, it's similar to stone... ah, THRONE. Yes. That. A BONE Throne. <Jereman laughs, seemingly amused by the wordplay.>"]=4,
   ["Oh, that old grumpy featherlump? Don't let him fool you, he actually enjoys the company. His decor skills could use some work though. Imagine having all of those bones and doing nothing with them! Jereman gesticulates with one of her claws. Why, you could make a lovely nest! Or even sculptures! Or, what do you mortals call it...a thoon? No, it's similar to stone... ah, THRONE. Yes. That. A BONE Throne. Jereman laughs, seemingly amused by the wordplay."]=4,
+  ["<Jereman sighs.> Kala'th is a good-natured god, normally. Dramatic? Yes. But still, she is one to fight against injustices on the mountain. This isn't the first time she has sought to upend the cycle. The first three times were quite amusing, but now it is just causing chaos. Normally I love chaos, but at the moment the mountain could use a bit more... well, not whatever Kala'th is doing."]=5,
   ["Jereman sighs. Kala'th is a good-natured god, normally. Dramatic? Yes. But still, she is one to fight against injustices on the mountain. This isn't the first time she has sought to upend the cycle. The first three times were quite amusing, but now it is just causing chaos. Normally I love chaos, but at the moment the mountain could use a bit more... well, not whatever Kala'th is doing."]=5,
   ["The rogue! Yes, Renalard is quite clever, though a bit full of himself at times. Still, it is endearing to listen to him squawk on about all your mortal contraptions and tools. He has always been fascinated by them."]=6,
   ["Ah, Shalla'kal! Yes, she is quite interesting. A bit on the murderous side for my taste but always amusing! Her children are always getting into trouble, but I do so love to accompany them on their little adventures. They keep things lively on the mountain. Though lately the mountain doesn't need any more interesting events to happen."]=7,
   ["Ah, well naturally many are slumbering. They are more powerful than I, which is probably why I am still awake. Of course, I did my part in the battle both for Mount Hyjal and when you silly mortals split the world with your glowing pool. But I am happy to stay in the footnotes of such things. If you have too many responsibilities, you aren't allowed to have much fun anymore!"]=8,
+  ["<Jereman fall silent for a long moment bows her head.> Velician. She was one of the few on this mountain that was a constant voice of reason. One that always sought to find answers when questions arose. I suspect she caught on to the cult long before any of us and went to investigate herself. Which is probably what ultimately led to her demise. I... do not know if her spirit will be in the Dream. I do not know what happens to those once their power is taken. I hope she heals and is able to remanifest herself as the rest of us do when we die."]=9,
   ["Jereman fall silent for a long moment bows her head. Velician. She was one of the few on this mountain that was a constant voice of reason. One that always sought to find answers when questions arose. I suspect she caught on to the cult long before any of us and went to investigate herself. Which is probably what ultimately led to her demise. I... do not know if her spirit will be in the Dream. I do not know what happens to those once their power is taken. I hope she heals and is able to remanifest herself as the rest of us do when we die."]=9,
 },
 [267279]={ -- Cadoc Winterheart
@@ -11604,8 +11614,8 @@ SpeakStone_GossipTranscribed = {
   ["Shut inside this little house, I dream of joining the battles that rage outside the city walls. Still, duty compels me to share my knowledge with others who fight in my stead... for now."]=1,
   ["You are beyond my limited abilities. Seek out the night elf Ainethil in the Craftsmen's Terrace of Darnassus. She can teach you more. I only wish that I could go with you."]=2,
   ["My teachings would be too advanced for you at this stage. If you wish to learn more of potions, speak with Tel'Athir here instead."]=3,
-  ["Listen carefully, adventurer, for I have much knowledge to impart."]=4,
   ["Listen carefully adventurer, for I have much knowledge to impart."]=4,
+  ["Listen carefully, adventurer, for I have much knowledge to impart."]=4,
 },
 [5500]={
   ["You must choose a more experienced teacher. For you have surpassed my abilities. I advise you to speak with Lalicia Knightbreeze here. She has much knowledge to offer."]=3,
