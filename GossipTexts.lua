@@ -212,6 +212,7 @@ SpeakStone_GossipTexts = {
 [376]={ -- High Priestess Laurena
   ["I trust the Light is with you, adventurer. Is there something that I can I help you with?"]=1,
   ["Do not turn your back on the Light, $c, it may be the one thing that saves you some day."]=2,
+  ["If you desire, in addition to training, I have it within my power to erase the knowledge of your talents from your mind. Be warned that every time you undergo this procedure the more difficult it is to perform, and therefore the more expensive it becomes."]=3,
 },
 [377]={ -- Priestess Josetta
   ["I trust the Light is with you, adventurer. Is there something that I can I help you with?"]=1,
@@ -1496,6 +1497,8 @@ SpeakStone_GossipTexts = {
   ["The Cathedral of Light is the center of all the healing practices of Stormwind. There you can find Shaina Fuller to help you learn this craft."]=8,
   ["If you are looking to become a great cook, venture over to the Pig and Whistle Tavern in Old Town and talk to Stephen Ryback. That man knows how to cook up a rack of ribs like no other. Man... now you got me hungry for some of his famous ribs. Don't count on him teaching you that recipe though!"]=9,
   ["Go to the Mage Quarter and seek out Fyrenz Stargazer, just northwest of the mage tower."]=10,
+  ["Which class trainer are you looking for?"]=11,
+  ["The Cathedral of Light in Cathedral Square is home to the priests of Stormwind. There you will find High Priestess Laurena."]=12,
 },
 [2055]={ -- Master Apothecary Faranell
   ["It is so nice to see the Undercity returned to the calming wheezes and gas-expulsions of the abominations. The orcs smelled far worse."]=1,
@@ -9535,6 +9538,9 @@ SpeakStone_GossipTexts = {
 [16032]={ -- Falrin Treeshaper
   ["What now? Can't you see I'm rather busy?"]=1,
 },
+[16033]={ -- Bodley
+  ["You can see me? Do you know how much I'm ignored up here just because no one can see me? How refreshing to finally have someone to talk to! So, you must have been sent by some living member of my former mercenary company, am I right? Of course I am! But enough idle chit-chat, there's a great deal of work for you and I if you're going to put things right and return Lord Valthalak's spirit to him!"]=1,
+},
 [16227]={ -- Bragok
   ["Where would you like to fly?"]=1,
   ["Where would you like to fly to?"]=1,
@@ -10679,6 +10685,10 @@ SpeakStone_GossipTexts = {
   ["We ought not to speak, skyborne. But, eh. I think we're fine for a chat out here."]=1,
   ["We ought not to speak, traveler. But, eh. I think we're fine for a chat out here."]=1,
 },
+[259908]={ -- Naia Moonsong
+  ["And I would love to teach you. But I am afraid I have other things keeping me occupied at the moment, and without my usual supplies handy I would only be able to teach high-level theory--which I am sure you are well acquainted with. Another time, perhaps."]=1,
+  ["What brings you so far off the beaten path?"]=2,
+},
 [259909]={ -- Or'kug
   ["What are you doing here? Leave me alone."]=1,
 },
@@ -10971,6 +10981,9 @@ SpeakStone_GossipTexts = {
   ["What do you need directions to?"]=1,
   ["Go to the Mage Quarter and seek out Fyrenz Stargazer, just northwest of the mage tower."]=2,
   ["You can find Stormwind Harbor if you head through the Canals, between the Cathedral District and the Park. Were you looking for a specific destination?"]=3,
+  ["Which profession trainer are you looking for?"]=4,
+  ["Which class trainer are you looking for?"]=5,
+  ["I would suggest looking in the Cathedral of Light in Cathedral Square."]=6,
 },
 [267008]={ -- Leonid Barthalomew the Revered
   ["They named it Bandarion Keep. I wonder what Garek would make of that?"]=1,
@@ -11340,6 +11353,9 @@ SpeakStone_GossipTexts = {
 },
 [278680]={ -- Gabbi Goodwhistle
   ["What can I do for ya?"]=1,
+},
+[281400]={ -- Fallen Warden
+  ["No...not yet..."]=1,
 },
 [581822]={ -- Bloodstained Satchel
   ["A dusty but high-quality satchel lies in the dirt."]=1,
