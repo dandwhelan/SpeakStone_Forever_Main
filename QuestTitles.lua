@@ -41499,7 +41499,11 @@ SpeakStone_QuestTitles = {
 "",
 "",
 "",
-"",
+[==[
+
+[100246]="Delivering the News",
+[100282]="Again Into the Great Ossuary",
+]==],
 [==[
 
 [100360]="You're Hired!",
