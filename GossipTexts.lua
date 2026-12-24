@@ -4028,6 +4028,9 @@ SpeakStone_GossipTexts = {
   ["I will instruct you when the time is right. That time is not now. You have much more to learn first."]=4,
   ["Good! I can tell that my efforts will not be wasted!"]=5,
 },
+[4578]={ -- Josephine Lister
+  ["Between the light and the dark, there is shadow... and those shadows have powers you have yet to see."]=1,
+},
 [4582]={ -- Carolyn Ward
   ["With the sanction of Lord Varimathras, the Deathstalkers' numbers grow. More blades to strike at our enemies when they least expect it."]=1,
   ["I can not train you. You need to talk to your class trainer."]=2,
@@ -4185,6 +4188,9 @@ SpeakStone_GossipTexts = {
 },
 [4791]={ -- Nazeer Bloodpike
   ["We may not be in open war with the Alliance, but blood is still shed between us."]=1,
+},
+[4794]={ -- Morgan Stern
+  ["Researching in Theramore is an interesting job, but it's sure hard to find a soft bed in this town!"]=1,
 },
 [4877]={ -- Jandia
   ["Hail, friend. Can I interest you in any of my trade supplies?"]=1,
@@ -9698,6 +9704,10 @@ SpeakStone_GossipTexts = {
   ["Ah, so it's you. I have done as your masters asked, and apostatized. Please accept me into your fold. Let me join the Cult of the Damned."]=3,
   ["I cannot do that. I walk a different path; one in direct opposition to your own. If you are still faithful to the Light, then you and I are enemies, as far as I'm concerned."]=4,
 },
+[205278]={ -- Brother Romulus
+  ["Oh, sister Ada, where have you gone?"]=1,
+  ["A young paladin, Ada Gelhardt, has gone missing. She disappeared last night, and no one has been able to find her. She was last seen in the catacombs of this cathedral. Some of the brothers claim Ada had been acting strangely in the days before her disappearance; more shifty and withdrawn. I'm afraid that's all we know. May the Light protect her, wherever she be."]=2,
+},
 [205729]={ -- Boarton Shadetotem
   ["adventurer, my would-be protege. I'm afraid there is nothing more I can teach you. Perhaps our paths will cross again someday."]=2,
   ["Most impressive that you have noticed me, traveler. You may have a talent for the shadows. I am Boarton Shadetotem, a master of the arts of stealth and subtlety. You may find the idea of a traveler rogue implausible, even impossible. For many years I took pride that my skills were mine alone. But I have seen my people face unimaginable challenges, and I now feel a duty to share my knowledge with the tribe."]=3,
@@ -10263,6 +10273,9 @@ SpeakStone_GossipTexts = {
 [254081]={ -- Naeluna Swiftmend
   ["If you have the aptitude for the druidic arts, I can train you."]=1,
 },
+[254082]={ -- Aarnor Galestrike
+  ["The spirits of the wind may have left us, but the power of the elements is not entirely out of reach for those with the patience to seek them out. If you are initiated in the ways of the shaman, I can help you grasp them."]=1,
+},
 [254084]={ -- Elayaa Easewind
   ["The hunters and rangers of Zephras have never been more needed. The winds grow ever harsher, and the magic that sustains our island is fading. The wilds have never been more wild, and people like me are needed to keep our people safe. If you have the proper aptitude as a hunter, I can give you the tools to survive the wilds."]=1,
 },
@@ -10429,6 +10442,15 @@ SpeakStone_GossipTexts = {
 },
 [256438]={ -- Halligan Turner
   ["Ah, nothing beats the smell of fresh air with a hint of sweet sap."]=1,
+},
+[256514]={ -- Contemplative Bandit
+  ["A solitary bandit sits on the edge of the precipice, clearly deep in thought. If he notices you, he doesn't seem interested in attacking you."]=1,
+  ["What do you want?"]=2,
+  ["Just thinking. It's scary out here these days, you know? Any minute this section of the island could drop out from under me and I'd go tumbling... somewhere? Tell me, do you even know what happens to skyborne who fall off the island?"]=3,
+  ["No one does. Because the only people who've done it have never come back. When the skycutters used to run between Valanaar and New Eldranaar or Shen'dramar, sometimes an accident or other misfortune would cause someone to go overboard. When it happened, they wouldn't even slow the ship down. No point. For all we know, anyone who fell off is still out there... tumbling endlessly forever."]=4,
+  ["Look around you. There's so much beauty here. The wind on your face, the blue skies overhead. It's so bright and alive, but yes, it's also quite dark. It feels like a prison. A prison where the guards have all left the prisoners in their cells to fend for themselves."]=5,
+  ["Anyway, I should probably get back to work. Speaking of, do you have any food or valuables that I could lift off of you? Maybe some windstones? Could always use more windstones?"]=6,
+  ["You don't look like much, but something tells me you are right. I think I'll just sit here a bit longer. Thanks for the chat, stranger."]=7,
 },
 [256626]={ -- Fennar Mossmane
   ["Every leaf has a purpose, every root a secret. Will you help me uncover them?"]=1,
@@ -10708,6 +10730,9 @@ SpeakStone_GossipTexts = {
 [258930]={ -- Isaac Chan
   ["Ah friend, I only help hunters and their pets."]=1,
   ["You've come for training in order to pass it on to your pets?"]=2,
+},
+[259011]={ -- Ban'aethal Refugee
+  ["Winds tidings. What can I help you with?"]=1,
 },
 [259012]={ -- Ealaane Nimbuswalker
   ["All of the skyborne islands became destabilized and began to move apart a few years ago. If that wasn't bad enough, now large pieces of Zephras are beginning to fall away. It's hard to imagine your home falling into the sky, but that is my reality now."]=1,
@@ -11717,8 +11742,8 @@ SpeakStone_GossipTranscribed = {
   ["Shut inside this little house, I dream of joining the battles that rage outside the city walls. Still, duty compels me to share my knowledge with others who fight in my stead... for now."]=1,
   ["You are beyond my limited abilities. Seek out the night elf Ainethil in the Craftsmen's Terrace of Darnassus. She can teach you more. I only wish that I could go with you."]=2,
   ["My teachings would be too advanced for you at this stage. If you wish to learn more of potions, speak with Tel'Athir here instead."]=3,
-  ["Listen carefully, adventurer, for I have much knowledge to impart."]=4,
   ["Listen carefully adventurer, for I have much knowledge to impart."]=4,
+  ["Listen carefully, adventurer, for I have much knowledge to impart."]=4,
 },
 [5500]={
   ["You must choose a more experienced teacher. For you have surpassed my abilities. I advise you to speak with Lalicia Knightbreeze here. She has much knowledge to offer."]=3,
