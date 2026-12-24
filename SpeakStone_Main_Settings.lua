@@ -1045,6 +1045,17 @@ local function BuildPadPage(kit)
         { option = "controllerShowPrompt", label = "Remind me which button takes the bar",
           tooltip = "Before you control the bar: a small line under it naming the button that takes it. Needs the button legend on.",
           keywords = "control the speech bar hint prompt reminder" })
+    local rTVChecks3 = MakeCheckPair(p,
+        { option = "controllerLight", label = "PS: light bar follows the voice",
+          tooltip = "PlayStation controllers only. The light bar pulses while a line is read: gold for quests, green for greetings, "
+              .. "blue for books, purple for lore. Dim white while paused.",
+          onChange = function(on) if addon.ControllerLightChanged then addon.ControllerLightChanged(on) end end,
+          keywords = "playstation ps5 dualsense led colour color glow" },
+        { option = "controllerTriggers", label = "PS: feel it in the triggers",
+          tooltip = "PlayStation 5 controllers only. R2 ticks when a quest queues or the next one starts, L2 when you go back, "
+              .. "both when you stop the voice.",
+          onChange = function(on) if on and addon.Rumble then addon.Rumble("stop", true) end end,
+          keywords = "playstation ps5 dualsense vibration haptic rumble l2 r2" })
 
     local rPadActions = CreateFrame("Frame", nil, p)
     rPadActions:SetSize(CONTENT_WIDTH, 30)
@@ -1099,7 +1110,7 @@ local function BuildPadPage(kit)
           end },
     }, "Everything a controller player needs, in one click.")
 
-    FinishPage({ rTitle, hTV, rPadLayout, 4, rTVChecks1, rTVChecks2, 4, rPadActions, 12, hSofa, rSofa })
+    FinishPage({ rTitle, hTV, rPadLayout, 4, rTVChecks1, rTVChecks2, rTVChecks3, 4, rPadActions, 12, hSofa, rSofa })
 end
 
 -- Voice packs page. Returns its status line, which the window fills in.
@@ -2225,6 +2236,7 @@ end
 -- Things the player can do from anywhere: also on the minimap button's menu (QuickSettings.lua).
 function addon.StopEverything()
     local cur = addon.activeSound
+    if addon.Rumble and (cur or addon.pausedSound) then addon.Rumble("stop") end
     if cur and cur.textType == "item" and addon.StopBook then
         addon.StopBook()
     elseif addon.StopCurrentSound then

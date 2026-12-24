@@ -49,6 +49,7 @@ UIKit.lua
 QuickSettings.lua
 SpeechFrame.lua
 Gamepad.lua
+GamepadLight.lua
 Subtitles.lua
 DialogueSync.lua
 DialogueUIVoice.lua
