@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+### New
+
+- PlayStation controllers: the light bar follows the voice. It pulses gold for quests, green for greetings, blue for books and purple for lore, and stays dim white while paused. It goes back to its own colour afterwards.
+- PlayStation 5 controllers: small ticks in the triggers. R2 when a quest queues or the next one starts, L2 when you go back a line, both when you stop the voice.
+- Both are on by default and have their own switch in /ss > Controller & TV.
+
 ## 6.5.3 (2026-12-24)
 
 Voices similar to the in-game characters. Unofficial; not affiliated with Blizzard Entertainment.

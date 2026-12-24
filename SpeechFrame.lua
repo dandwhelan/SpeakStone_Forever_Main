@@ -2656,6 +2656,7 @@ end
 function StopNarration()
     local sd = current
     if sd and not sd.preview then
+        if addon.Rumble and (addon.activeSound == sd or addon.pausedSound) then addon.Rumble("stop") end
         if sd.textType == "item" and addon.StopBook then
             addon.StopBook()
         elseif addon.activeSound == sd then

@@ -23,7 +23,7 @@ quests, their greetings and their books.
 - **Read-along.** The words being spoken are highlighted as the voice reads them.
 - **Pause and Resume** pick up from where you stopped.
 - **Controller and TV support.** Xbox and PlayStation button prompts, big text for playing from the sofa, a rumble when
-  a quest is queued, and a tutorial you can finish without a mouse.
+  a quest is queued, a PlayStation light bar that follows the voice, and a tutorial you can finish without a mouse.
 - **Dialogue UI support.** Its play button plays SpeakStone, its text follows the voice, and quests queue or wait in combat.
 - **Dyslexia-friendly fonts** (Atkinson Hyperlegible, Lexend, Andika, OpenDyslexic and more) and Parchment, Stone and
   Midnight themes.

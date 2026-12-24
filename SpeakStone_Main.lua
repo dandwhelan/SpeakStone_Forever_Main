@@ -456,6 +456,9 @@ local defaultSettings = {
     speechCombat = "show",
     speechHideOnTaxi = false,
     controllerRumble = true,
+    -- PlayStation controllers only: ticks in the triggers, and the light bar following the voice.
+    controllerTriggers = true,
+    controllerLight = true,
     controllerShowLegend = true,
     -- The "Control the speech bar" reminder before the bar is held: off unless asked for (owner, 2026-12-23).
     controllerShowPrompt = false,
@@ -1380,6 +1383,10 @@ local function NotifySpeechFrame(event, soundData)
             geterrorhandler()(err)
         end
     end
+    -- Before the Spoken check below: the light bar follows a line whoever plays it.
+    if (event == "start" or event == "pause") and addon.ControllerLightWake then
+        addon.ControllerLightWake()
+    end
     if not addon.SpeechFrameNotify then
         return
     end
@@ -1883,7 +1890,7 @@ function addon.PlayPreviousQueued()
     end
     addon.queuePos = #addon.speechHistory + 1
     addon.queueTotal = addon.queuePos + #addon.speechQueue
-    if addon.Rumble then addon.Rumble("next") end
+    if addon.Rumble then addon.Rumble("previous") end
     previous.isPlaying = false
     previous.soundHandle = nil
     previous.player = nil

@@ -428,14 +428,29 @@ events:SetScript("OnEvent", function(_, event, arg)
     end
 end)
 
--- A short buzz: "queue" when a quest joins the queue, "next" when a queued quest starts.
-function addon.Rumble(kind)
-    if not (Layout() and addon.padActive and DB().controllerRumble ~= false) then return end
+-- A short buzz when the queue moves or the voice is stopped. rumble: the pad's motor (controllerRumble). triggers: a
+-- tick in the triggers themselves, PlayStation only (controllerTriggers); right = forward, left = back.
+local BUZZES = {
+    queue    = { pulses = 1, rumble = true, triggers = { "RTrigger" } },
+    next     = { pulses = 2, rumble = true, triggers = { "RTrigger" } },
+    previous = { pulses = 2, rumble = true, triggers = { "LTrigger" } },
+    stop     = { pulses = 1, triggers = { "LTrigger", "RTrigger" } },
+}
+
+-- anyDevice: also while the mouse is in use (trying the setting out).
+function addon.Rumble(kind, anyDevice)
+    local buzz = BUZZES[kind]
+    if not (buzz and Layout() and (addon.padActive or anyDevice)) then return end
     if not (C_GamePad and C_GamePad.SetVibration) then return end
-    local pulses = kind == "next" and 2 or 1
-    for i = 1, pulses do
+    local motors = {}
+    if buzz.rumble and DB().controllerRumble ~= false then motors[1] = "Low" end
+    if Layout() == "PS" and DB().controllerTriggers ~= false then
+        for _, trigger in ipairs(buzz.triggers) do motors[#motors + 1] = trigger end
+    end
+    if #motors == 0 then return end
+    for i = 1, buzz.pulses do
         C_Timer.After((i - 1) * 0.25, function()
-            pcall(C_GamePad.SetVibration, "Low", 0.6)
+            for _, motor in ipairs(motors) do pcall(C_GamePad.SetVibration, motor, 0.6) end
             C_Timer.After(0.12, function() pcall(C_GamePad.StopVibration) end)
         end)
     end
