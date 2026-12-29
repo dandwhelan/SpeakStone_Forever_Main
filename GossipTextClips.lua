@@ -17,6 +17,7 @@ SpeakStone_GossipTextClips = {
   ["<The tag on the mechanostrider reads: H4z4rd Flashdasher 3X 4000. Now with new radiation sensors, and decontamination misters!>"]="bt327783",
   ["<The wolf stands tall and strong, even with the added weight of the armor.>"]="bt327806",
   ["<The wolf turns its head to regard you as you draw near. Even through the visor on its helm, you can feel its gaze as it studies you. It sniffs you gently, and after a moment lets out a low but not unfriendly growl in recognition. It stands up straighter, seemingly to show off the heavy armor adorning its body. The freshly polished metal gleams, even under a coat of Durotar dust kicked up by the hot winds. Something within you stirs and you sense that this wolf approves of your bravery and would be proud to bear you as its friend and rider.>"]="bt327804_text1",
+  ["<This lab is stocked with common materials that can assist in the creation of potions, phials, and other alchemical wonders.>"]="bt233222",
   ["<This strider swivels its head to regard you. A small light on its tailpipe lights up and blinks as you near, then the vents on its neck and legs open to emit a faint mist. The tag on the mechanostrider reads: H4z4rd Flashdasher 3X 4000. Now with new radiation sensors, and decontamination misters!>"]="bt327784",
   ["<Upon walking up to this kodo, it stands tall and proud next to its kin. Its strong legs cause the earth to shake slightly as it stamps them into the ground. The kodo grunts happily when you near. It would seem this once timid kodo has found its confidence and is proud of both its strength and fearlessness. It is clear your presence here excites it, and it would be proud to bear you into the grand world as its rider and champion.>"]="bt327799",
   ["Ah, need a wee trim do ye? It's been a bit fer me as well. I might head that way after my shift! Ye can find the barber northwest from the entrance to Ironforge."]="bt328220",
@@ -26,5 +27,9 @@ SpeakStone_GossipTextClips = {
   ["Priest trainer? You go to outer ring of War Quarter and look for them there."]="bt5852",
   ["Ruled by the child king Anduin Wrynn, the people of Stormwind remain steadfast in their commitment to the Grand Alliance."]="bt329312",
   ["Scattered across the lands, the wandering tribes were united only by their common hatred for their sworn enemy--the marauding centaur."]="bt329336",
+  ["The console appears ancient though there is no sign of dilapidation or decay. A single slot appears to fit large circular discs."]="bt33745",
   ["The vicious trolls that populate the numerous jungle isles of the South Seas are renowned for their cruelty and dark mysticism."]="bt329343",
+}
+-- Clips whose words more than one speaker says: played only in these instances (instance map IDs).
+SpeakStone_GossipTextClipPlaces = {
 }

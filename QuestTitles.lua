@@ -32644,6 +32644,7 @@ SpeakStone_QuestTitles = {
 [72803]="Ravine River Run - Reverse",
 [72805]="Emerald Gardens Ascent - Reverse",
 [72807]="River Rapids Route - Reverse",
+[72809]="Insert Coin",
 [72810]="A Shattered Path Through Time",
 [72831]="Creative Solutions",
 ]==],
@@ -38961,6 +38962,7 @@ SpeakStone_QuestTitles = {
 [==[
 
 [92544]="Al'Aketh Thugs",
+[92545]="Ravenlock's Quest",
 [92550]="Havoc in the Highlands",
 [92551]="Stolen Supplies",
 [92553]="Restocking the Larders",
@@ -40189,6 +40191,7 @@ SpeakStone_QuestTitles = {
 [95070]="Permafrosted Keystone",
 [95071]="Enchanted Naga Scroll",
 [95073]="The Cloud of Darkness",
+[95087]="A Fungus Among Them",
 ]==],
 [==[
 
@@ -40305,10 +40308,12 @@ SpeakStone_QuestTitles = {
 [95328]="Whispering Horror Residue",
 [95329]="Out in the Field",
 [95330]="Love Thy Neighbor",
+[95333]="Smoldering Hide of the Beast",
 [95336]="Frenzied Fossicking",
 [95349]="The Earthen Ring",
 [95350]="Welcome to Azeroth",
 [95355]="The Messenger",
+[95357]="Letter of Recommendation: Blacksmithing",
 ]==],
 [==[
 
@@ -40858,6 +40863,7 @@ SpeakStone_QuestTitles = {
 [96913]="Field of Honor: Week 2",
 [96916]="Field of Honor: Week 5",
 [96918]="Field of Honor: Week 7",
+[96919]="Field of Honor: Week 8",
 [96930]="The Capricious Corvid",
 [96931]="Heading Up the Mountain",
 [96936]="Accolades for the Umbral Contender",
@@ -41181,6 +41187,8 @@ SpeakStone_QuestTitles = {
 [97987]="Stormwind's High Order",
 [97988]="Orgrimmar's Windshapers",
 [98013]="Swelling Forces",
+[98015]="Nebulous Voidcores: Voidlight Marl",
+[98016]="Nebulous Voidcores: Gold",
 [98021]="Journey to Sentinel Hill",
 [98024]="Journey to the Crossroads",
 [98025]="WANTED: Jai'vhanel",

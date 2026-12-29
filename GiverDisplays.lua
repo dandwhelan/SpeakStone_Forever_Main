@@ -1147,6 +1147,7 @@ SpeakStone_GiverDisplay = {
   ["Priestess Anetta"]=3344,
   ["Priestess Josetta"]=1295,
   ["Primal Torntusk"]=32984,
+  ["Primalist Thurloga"]=13478,
   ["Princess Moira Bronzebeard"]=8705,
   ["Princess Poobah"]=2178,
   ["Private Draxlegauge"]=15445,
