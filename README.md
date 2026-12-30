@@ -1,3 +1,5 @@
+<img src="docs/icon.png" alt="SpeakStone icon: a gold exclamation mark and sound bars rising from an open book" width="128">
+
 # SpeakStone Forever: WoW Forever addon that reads quests aloud
 
 **SpeakStone Forever is a free WoW Forever addon that reads quest text, NPC gossip and books aloud**, in voices similar
