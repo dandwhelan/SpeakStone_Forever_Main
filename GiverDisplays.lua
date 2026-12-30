@@ -1371,6 +1371,7 @@ SpeakStone_GiverDisplay = {
   ["Storm Shadowhoof"]=9776,
   ["Stormpike Explosives Expert"]=13671,
   ["Stormpike Quartermaster"]=13384,
+  ["Stormpike Ram Rider Commander"]=13714,
   ["Stormpike Stable Master"]=13669,
   ["Strahad Farsan"]=4940,
   ["Strange Snowman"]=38845,

@@ -30719,6 +30719,7 @@ SpeakStone_QuestTitles = {
 [65080]="Anima, Diverted",
 [65084]="The Froststone Vault",
 [65087]="The Prize Inside",
+[65090]="Return More Lost Souls",
 [65096]="Your Death Or Mine",
 [65097]="Run!",
 [65098]="The Consequence of Courage",
