@@ -40218,6 +40218,7 @@ SpeakStone_QuestTitles = {
 [95147]="The Lost Scout",
 [95148]="Southern Watch Gnoll Report",
 [95156]="Stuff 'Em and Stick 'Em",
+[95160]="A Ritual Candle",
 [95161]="Remember That I Love You",
 [95162]="Paletusk Harvesting",
 [95163]="Drive Them Back",

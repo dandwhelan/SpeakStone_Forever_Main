@@ -429,6 +429,8 @@ local defaultSettings = {
     loreNarrateZones = true,
     loreNarrateAreas = true,
     loreNarrateDungeons = true,
+    loreNarrateRaids = true,
+    loreNarrateDelves = true,
     loreNarrateBosses = true,
     -- Tell a zone, area or dungeon's story again each time you come back to it (Lore.lua RepeatDue). Off: once.
     loreRepeat = false,
@@ -674,6 +676,14 @@ local function InitializeAddonDB()
     if SpeakStone_ForeverMainDB.voiceChannel == nil and SpeakStone_ForeverMainDB.muteGossip == false
         and SpeakStone_ForeverMainDB.stopDialogueOnClose then
         SpeakStone_ForeverMainDB.voiceChannel = "Dialog"
+    end
+
+    -- Raids and delves were part of the Dungeons lore switch until 2026-12-31: a player who had it off keeps them off.
+    -- Before the defaults, for the same reason as above.
+    if SpeakStone_ForeverMainDB.loreNarrateDungeons == false then
+        for _, option in ipairs({ "loreNarrateRaids", "loreNarrateDelves" }) do
+            if SpeakStone_ForeverMainDB[option] == nil then SpeakStone_ForeverMainDB[option] = false end
+        end
     end
 
     for option, default in pairs(defaultSettings) do

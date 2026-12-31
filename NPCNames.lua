@@ -18921,6 +18921,7 @@ SpeakStone_NPCNames = {
 [251379]="Dorii Brightwhisper",
 [251389]="Akeri Duskblade",
 [251405]="Sheri",
+[251408]="Quarelestra",
 [251487]="Ventaari Brightwish",
 [251493]="Captain McManus",
 [251507]="Josephine Carson",
