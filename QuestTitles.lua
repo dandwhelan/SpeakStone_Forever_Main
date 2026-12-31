@@ -19389,6 +19389,7 @@ SpeakStone_QuestTitles = {
 [37536]="Morale Booster",
 [37538]="Round 1, Fight!",
 [37542]="No Time for Tryouts",
+[37561]="Essence of the Iron Vanquisher",
 [37563]="The Frostwolves Stand Ready",
 [37564]="Your First Blacksmithing Work Order",
 [37565]="The Right Weapon for the Job",
@@ -39393,6 +39394,7 @@ SpeakStone_QuestTitles = {
 ]==],
 [==[
 
+[93314]="The Gods of the Summit",
 [93317]="Crab Season",
 [93318]="WANTED: Vulgara the Insatiable",
 [93319]="Pilfered Windstones",
@@ -40319,6 +40321,7 @@ SpeakStone_QuestTitles = {
 [==[
 
 [95373]="A Nebulous Endeavour",
+[95374]="Hexxed Cloth",
 [95378]="The Hydra's Head",
 [95379]="A Revenge So Sweet",
 [95380]="A Prolific Source",
@@ -40865,6 +40868,7 @@ SpeakStone_QuestTitles = {
 [96916]="Field of Honor: Week 5",
 [96918]="Field of Honor: Week 7",
 [96919]="Field of Honor: Week 8",
+[96920]="Field of Honor: Week 9",
 [96930]="The Capricious Corvid",
 [96931]="Heading Up the Mountain",
 [96936]="Accolades for the Umbral Contender",

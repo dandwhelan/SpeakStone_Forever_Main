@@ -4083,6 +4083,7 @@ SpeakStone_GossipTexts = {
 },
 [4607]={ -- Father Lankester
   ["Yes, $c?"]=1,
+  ["Yes, hero?"]=1,
   ["What can this insignificant servant do for you, adventurer? Training perhaps?"]=2,
   ["If you desire, in addition to training, I have it within my power to erase the knowledge of your talents from your mind. Be warned that every time you undergo this procedure the more difficult it is to perform, and therefore the more expensive it becomes."]=3,
 },
@@ -8716,6 +8717,9 @@ SpeakStone_GossipTexts = {
 [14529]={ -- Franklin the Friendly
   ["Lava? Pay no mind to all of that, friend. Look around you. Take in the joys that nature has to offer."]=1,
 },
+[14531]={ -- Artorius the Amiable
+  ["How wonderful to see another person in this remote region of the world. Come, walk with me. Let our bodies keep each other warm."]=1,
+},
 [14536]={ -- Nelson the Nice
   ["I come to Silithus every year around this time. The weather is phenomenal for my bunions. You should take a stroll with me, friend. Enjoy the sights and what not."]=1,
 },
@@ -10928,6 +10932,9 @@ SpeakStone_GossipTexts = {
 [263399]={ -- Sam Sarsaparilla
   ["Howdy there, traveler!"]=1,
 },
+[263569]={ -- Bryanna Embreeze
+  ["Greetings, traveler! I am Bryanna Embreeze. I am the main supplier for the Theramore Expeditionary Force. As you improve your standing with the Theramore Expeditionary Force, I can offer you an additional selection of goods that you can use inside Darkspear Islands."]=1,
+},
 [263570]={ -- Creeg Bothunk
   ["Greetings, traveler! I am Creeg Bothunk, the main supplier for the Darkspear Raiders. As you improve your standing with the Darkspear Raiders, I will be able to provide a variety of goods that you can use inside Darkspear Islands. Should you find yourself in need of item repair, I also provide those services."]=1,
 },
@@ -11000,6 +11007,16 @@ SpeakStone_GossipTexts = {
 },
 [264936]={ -- Earthseer Farsen
   ["On a clear day, you can even see Blackrock Mountain from here. It's both beautiful and terrifying at the same time."]=1,
+},
+[265346]={ -- Aurian Highgrove
+  ["Care to try some of our house specialties? Aetherstill Spirits are complimentary, courtesy of the Firebrews."]=1,
+},
+[265347]={ -- Bhalir Firebrew
+  ["Well, what can I do fer ye?"]=1,
+},
+[265348]={ -- Agriel Firebrew
+  ["Welcome. Sit anywhere ye like, but don't be blockin' our way."]=1,
+  ["It's not about the coin. We converted an outlook the kingdom was tired of maintaining, and it's easily been over a year now. 'Course now that word is spreadin', traders and merchants have been itchin' to make deals. They want to get their brews on our shelf, or their jerky on our plates. We're happy mindin' our own business and lettin' the folk come as they may."]=2,
 },
 [265375]={ -- Veteran of the Third War
   ["There is more to put to rest. Conversations to have. Swords to lay down."]=1,
@@ -11080,6 +11097,9 @@ SpeakStone_GossipTexts = {
 [266881]={ -- Pa'zula
   ["What business do you have in the Echo Isles, hero?"]=1,
 },
+[266892]={ -- Ofalo Stonesnow
+  ["Aye, not many visitors to this part of the north. If you want to take a rest and enjoy some good company the fire is warm an' Bock will keep us safe. If ye stick around there be mighty fine fishin if yer willin to risk the ice."]=1,
+},
 [266901]={ -- Pexmit
   ["You there, $r! You look smart! Smarter than my dung-for-brains master, anyway. He got his hands on a bunch of useful scrolls and became so frustrated trying to make sense of them that he almost burned them all to a crisp! Glad I was around! I gave him a good ol' whack in the back of the head and ran off with 'em! Now I'm in a rush to sell these off before he wakes up and summons me back. I am in for a world of trouble if I don't make that headache of his worth it, so you should definitely buy a scroll, either because you want the knowledge or because you feel bad for me. Whaddya say, huh?"]=1,
 },
@@ -11128,6 +11148,11 @@ SpeakStone_GossipTexts = {
   ["<Jereman fall silent for a long moment bows her head.> Velician. She was one of the few on this mountain that was a constant voice of reason. One that always sought to find answers when questions arose. I suspect she caught on to the cult long before any of us and went to investigate herself. Which is probably what ultimately led to her demise. I... do not know if her spirit will be in the Dream. I do not know what happens to those once their power is taken. I hope she heals and is able to remanifest herself as the rest of us do when we die."]=9,
 },
 [267279]={ -- Cadoc Winterheart
+  ["Hello, adventurer! Have you considered taking up a tradeskill? I would be happy to answer any questions you might have, or point you toward the local trainers. If this feels overwhelming, that's okay! You can always return here or visit trainers in capital cities to get started on your crafting journey at any time."]=1,
+  ["Of course! Which profession would you like me to guide you towards? I will mark your map with the location of a local trainer of your choice. Remember that you can visit trainers in capital cities for more thorough training."]=2,
+  ["Great choice. I have marked that location on your map."]=3,
+},
+[267287]={ -- Sylassa Moonglow
   ["Hello, adventurer! Have you considered taking up a tradeskill? I would be happy to answer any questions you might have, or point you toward the local trainers. If this feels overwhelming, that's okay! You can always return here or visit trainers in capital cities to get started on your crafting journey at any time."]=1,
   ["Of course! Which profession would you like me to guide you towards? I will mark your map with the location of a local trainer of your choice. Remember that you can visit trainers in capital cities for more thorough training."]=2,
   ["Great choice. I have marked that location on your map."]=3,
