@@ -4197,6 +4197,7 @@ SpeakStone_GossipTexts = {
 [4926]={ -- Krog
   ["The humans claimed much of the Dustwallow Marsh for themselves, but the Stonemaul clan, with our help, has been able to push them back."]=1,
   ["The humans built an inn on the edge of the Barrens. The Shady Rest, they called it. Weeks ago, it was burned down. The Warchief told us to leave the humans alone, so long as they didn't cross our borders, but it appears someone violated his wishes. He has put me in charge of getting to the bottom of it. If you wish to provide assistance, go to the remains of the Shady Rest Inn and return any clues you find to me."]=2,
+  ["If Reethe is somehow involved with the burning of the Shady Rest Inn, you'll have to find him and get some answers out of him. I sent Ogron to track him down. He was headed off to the southeast. Meet up with Ogron and then go find Reethe."]=3,
 },
 [4944]={ -- Captain Garran Vimes
   ["The guards of Theramore are the finest group of Alliance soldiers based in Kalimdor. It is our duty to uphold the laws of the Alliance even so far away from our homes."]=1,
@@ -6312,6 +6313,8 @@ SpeakStone_GossipTexts = {
   ["Sul'thraze... the first time I heard the word uttered I was around your age. It meant nothing to me then, as it means nothing to you now. It was not until a warband of trolls coming from Zul'Farrak laid waste to the land that I understood... and feared. Many will tell you that the Splitblade of Suffering does not exist. That it's a myth; a rumor started to scare children 'straight.' But believe me, $r, it exists. <Trenton loses focus as he runs his hand across the jagged scar on his face.>"]=1,
   ["Sul'thraze... the first time I heard the word uttered I was around your age. It meant nothing to me then, as it means nothing to you now. It was not until a warband of trolls coming from Zul'Farrak laid waste to the land that I understood... and feared. Many will tell you that the Splitblade of Suffering does not exist. That it's a myth; a rumor started to scare children 'straight.' But believe me, skyborne, it exists. <Trenton loses focus as he runs his hand across the jagged scar on his face.>"]=2,
   ["Sul'thraze... the first time I heard the word uttered I was around your age. It meant nothing to me then, as it means nothing to you now. It was not until a warband of trolls coming from Zul'Farrak laid waste to the land that I understood... and feared. Many will tell you that the Splitblade of Suffering does not exist. That it's a myth; a rumor started to scare children 'straight.' But believe me, $r, it exists. Trenton loses focus as he runs his hand across the jagged scar on his face."]=2,
+  ["Split in two to form the one. The twin blades are bound to Zul'Farrak. Sul'thraze reborn when the twins are found."]=3,
+  ["Split in two to form the one. The twin blades are bound to Zul'Farrak. Sul'thraze will be reborn when the twins are found."]=3,
 },
 [7823]={ -- Bera Stonehammer
   ["Where would you like to fly to?"]=1,
@@ -9027,6 +9030,7 @@ SpeakStone_GossipTexts = {
 },
 [15116]={ -- Grinkle
   ["Hey Hey Hey! I am here to promote a fabulous fishing tournament in Stranglethorn but you need to be tough enough to survive there and have enough skill in fishing to fish those waters. Come back later when you are more qualified!"]=1,
+  ["Heya Heya Heya! If you want to test your fishing skills then I have just the place for you! This Sunday we have a fishing tournament in Stranglethorn!"]=2,
 },
 [15119]={ -- Barrus
   ["Greetings! I am here to promote a tournament to test your fishing skill in Stranglethorn. To participate you need enough might to survive there and have enough skill in fishing to coax the fish from the water. Come back later when you are more qualified!"]=1,
@@ -9540,6 +9544,7 @@ SpeakStone_GossipTexts = {
   ["I heard that, after the fireworks show, goblets will be brought to the tables. Fine toasts we shall raise!"]=2,
   ["The kegs are filled with strong brew! Drink, friend, and celebrate!"]=3,
   ["Starting at 6PM, they will show fireworks from the highest bluff!"]=4,
+  ["Hah! This tauren wants a kiss!"]=5,
 },
 [15908]={ -- Orgrimmar Reveler
   ["Hail, $c! Welcome to the celebration!"]=1,
@@ -9668,6 +9673,7 @@ SpeakStone_GossipTexts = {
 },
 [180747]={ -- Gaily Wrapped Present
   ["There is a pile of wrapped gifts here."]=1,
+  ["The tag on this present reads: 'For ages 20 and up.'"]=2,
 },
 [180748]={ -- Ticking Present
   ["There is a pile of wrapped gifts here."]=1,
@@ -11273,6 +11279,13 @@ SpeakStone_GossipTexts = {
 },
 [268044]={ -- Loren Ravenlock
   ["I have neither the desire nor the patience for idle chatter, $c. If you cannot be of service to me, you may run along now."]=1,
+  ["Loren chuckles to himself. Very well then, hero. Naive though it may be, your worldview is yours alone and it is not for me to judge. At any rate, thank you for indulging me. About this corrupted item you carry--there is something wondrous here, lurking under the grime and rot. Cleansing the corruption will help me better understand it. I happen to have an affinity for such cleansing and purification rituals, but my services will not come for free, I am afraid."]=2,
+  ["<Loren chuckles to himself.> Very well then, $c. Naive though it may be, your worldview is yours alone and it is not for me to judge. At any rate, thank you for indulging me. About this corrupted item you carry--there is something wondrous here, lurking under the grime and rot. Cleansing the corruption will help me better understand it. I happen to have an affinity for such cleansing and purification rituals, but my services will not come for free, I am afraid."]=2,
+  ["Most excellent. Now, let's speak on what must be done."]=3,
+  ["Oh just a bit of your time. A trifling thing for an adventurer such as you. I am not here at the top of the world on holiday. I am on something of a quest myself, and I require aid to complete my work. If you would help me, I will see that the artifact you carry--and any others like it that you recover--are restored to their former power and glory. What say you?"]=4,
+  ["What corrupted armaments and curios do you have for me today?"]=5,
+  ["You there... yes, you hero. That twisted piece of ruined armor you carry. Let me see it. Loren studies the twisted hunk of ruined armor you hold before you. Very interesting. This artifact may yet be restored to its true form and power. Before we begin, tell me--what has more power to move the hearts of mortals? Redemption.... or retribution?"]=6,
+  ["You there... yes, you $c. That twisted piece of ruined armor you carry. Let me see it. <Loren studies the twisted hunk of ruined armor you hold before you.> Very interesting. This artifact may yet be restored to its true form and power. Before we begin, tell me--what has more power to move the hearts of mortals? Redemption.... or retribution?"]=6,
 },
 [268047]={ -- Theramore Emissary
   ["hero, come help out at Darkspear Islands against the Darkspear Raiders. We really could use more troops out there."]=1,
@@ -11804,8 +11817,8 @@ SpeakStone_GossipTranscribed = {
   ["Shut inside this little house, I dream of joining the battles that rage outside the city walls. Still, duty compels me to share my knowledge with others who fight in my stead... for now."]=1,
   ["You are beyond my limited abilities. Seek out the night elf Ainethil in the Craftsmen's Terrace of Darnassus. She can teach you more. I only wish that I could go with you."]=2,
   ["My teachings would be too advanced for you at this stage. If you wish to learn more of potions, speak with Tel'Athir here instead."]=3,
-  ["Listen carefully, adventurer, for I have much knowledge to impart."]=4,
   ["Listen carefully adventurer, for I have much knowledge to impart."]=4,
+  ["Listen carefully, adventurer, for I have much knowledge to impart."]=4,
 },
 [5500]={
   ["You must choose a more experienced teacher. For you have surpassed my abilities. I advise you to speak with Lalicia Knightbreeze here. She has much knowledge to offer."]=3,
